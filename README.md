@@ -1,71 +1,59 @@
-# 픽스유 천안 아이폰수리점 · FIX U Cheonan iPhone Repair
+# 오명은 · Oh Myeong-eun — 곰곰히 (GOMGOMHI)
 
-충청남도 아산시 배방읍, **천안아산역(KTX) 도보 7분** 거리의 아이폰·아이패드·맥북 수리 전문점입니다.
-천안·아산 지역에서 아이폰 액정, 배터리, 후판(뒷유리), 충전단자, 침수, 메인보드 수리와 데이터 복구를 진행합니다.
+**픽스유 천안 아이폰수리점 대표 · 시인 · 작사가**
+Founder of FIX U Cheonan iPhone Repair · poet & lyricist
 
-> **아이폰 액정 교체 당일 수리** · **수리를 위해 기기를 초기화하지 않습니다** · **정품 추출 부품 기본 사용** · **연중무휴**
+충남 아산시 배방읍에서 아이폰·아이패드·맥북 수리점 **픽스유 천안 아이폰수리점**을 운영합니다. 매장에서 수리를 직접 진단하고, 밖에서는 **곰곰히**라는 필명으로 시를 쓰고 그 시로 노래를 만듭니다.
 
----
-
-## 매장 정보 (NAP)
-
-| 항목 | 내용 |
-|---|---|
-| 상호 | **픽스유 천안 아이폰수리점** (FIX U Cheonan iPhone Repair) |
-| 주소 | 충청남도 아산시 배방읍 광장로 177-10, 펜타폴리스 2층 202호 (우편번호 31470 · 지번 장재리 1758) |
-| 전화 | **010-8222-8289** |
-| 이메일 | fulab@naver.com |
-| 사업자등록번호 | 709-66-00651 (대표 오명은 · 개업 2025-11-01) |
-| 영업시간 | **연중무휴** — 평일 10:30–20:00 / 주말·공휴일 13:00–18:00 |
-| 주차 | 건물 지하 4층까지 **2시간 무료주차** |
-| 좌표 | 36.797896, 127.105141 |
-
-## 주요 수리 분야
-
-| 분야 | 내용 |
-|---|---|
-| **아이폰 액정** | 액정 파손·줄 갔음·터치 불량·잔상. 정품 추출 부품 기본, 당일 수리 |
-| **아이폰 배터리** | 배터리 성능 저하·급방전·부풀음. 교체 후 성능 확인 |
-| **아이폰 후판(뒷유리)** | 후면 유리 파손. 무선충전 코일·플래시 플렉스 이식, 방수 실링 재부착 |
-| **충전단자** | 충전 안 됨·인식 불량. 케이블/단자/보드 원인 구분 후 수리 |
-| **침수** | 초음파 세척과 메인보드 점검. 침수 후 늦게 나타나는 증상 대응 |
-| **메인보드** | 현미경 미세 납땜, 손상 소자 교체, 데이터 보존 수리 |
-| **데이터 복구** | 부팅 불가·액정 사망 기기에서 사진·메시지 복구 |
-| **아이패드·맥북** | 액정·배터리·충전·하우징(휘어짐) 교정, 맥북 액정·배터리 |
-| **보험 청구 서류** | 여행자보험·일상생활배상책임보험 청구용 수리 서류 발급 (통신사 보험 제외) |
-
-## 왜 픽스유인가
-
-- **애플 공식 서비스센터(갤러리아 센터시티 9층)에서 도보 5분** — 공식센터 대기 없이 같은 동네에서 진단·수리
-- **수리 전후 데이터 보존**: 수리를 위해 기기를 초기화하지 않습니다
-- **AS**: 일반 부품 2주, 메인보드 1개월
-- **당일 수리**: 아이폰 액정은 부품 재고가 있을 때 당일 출고
-- **연중무휴**: 주말·공휴일에도 문을 엽니다
-- 결제: 현금·카드·지역화폐·제로페이·간편결제
-
-## 찾아오시는 길
-
-충남 아산시 배방읍 광장로 177-10 **펜타폴리스 2층 202호**
-천안아산역 1번 출구에서 도보 7분(400m). 건물 지하 4층까지 2시간 무료주차.
-
-## 링크
-
-- 공식 웹사이트: <https://newlife0214509-ome.github.io/>
-- 네이버 예약: <https://naver.me/FswxE60C>
-- 네이버 블로그: <https://blog.naver.com/loveinfixu>
-- 카카오맵: <http://place.map.kakao.com/1409498665>
-
-## 서비스 안내 페이지
-
-- [아이폰 액정 교체](https://newlife0214509-ome.github.io/iphone-screen.html)
-- [아이폰 배터리 교체](https://newlife0214509-ome.github.io/iphone-battery.html)
-- [아이패드 수리](https://newlife0214509-ome.github.io/ipad.html)
-- [맥북 수리](https://newlife0214509-ome.github.io/macbook.html)
-- [침수·메인보드](https://newlife0214509-ome.github.io/water-damage.html)
-- [보험 청구 서류](https://newlife0214509-ome.github.io/insurance.html)
-- [자주 묻는 질문](https://newlife0214509-ome.github.io/faq.html)
+I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an independent iPhone, iPad and MacBook repair shop in Baebang-eup, Asan-si, Korea — about seven minutes on foot from Cheonan-Asan Station. Under the pen name **Gomgomhi** (곰곰히, GOMGOMHI) I write poems and turn them into songs.
 
 ---
 
-<sub>픽스유 천안 아이폰수리점은 아이폰·아이패드·맥북 수리와 중고폰 판매를 함께 하는 충남 아산 배방읍의 수리 전문점입니다. 천안, 아산, 배방, 불당, 탕정, 천안아산역 인근에서 방문하실 수 있습니다.</sub>
+## 한눈에 · At a glance
 
+| | |
+|---|---|
+| **이름 / Name** | 오명은 · Oh Myeong-eun (필명 곰곰히 / pen name Gomgomhi) |
+| **하는 일 / Role** | 픽스유 천안 아이폰수리점 대표 — 2025년 11월 개업 / Founder and owner, FIX U Cheonan iPhone Repair (opened Nov 2025) |
+| **수리 분야 / Repairs** | 아이폰·아이패드·맥북, 침수·메인보드, 데이터 복구, 중고 아이폰 점검·매입 / iPhone · iPad · MacBook, water damage and board-level repair, data recovery, used iPhone checks and buyback |
+| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래, 시집 『초설』 준비 중 / Poems since 2024, songs made from them; a first collection *초설* (Cheoseol, “First Snow”) in preparation |
+| **함께 운영 / Also runs** | 24시간 무인카페 커피유 (수리점과 별개 매장) / Coffee U, a 24-hour unmanned café (a separate business) |
+
+## 매장 · The shop
+
+- 주소 / Address — 충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호 · 2F #202, Pentapolis, 177-10 Gwangjang-ro, Baebang-eup, Asan-si, Chungcheongnam-do 31470, Korea
+- 전화 / Phone — 010-8222-8289 (+82-10-8222-8289)
+- 영업 / Hours — 연중무휴 · 평일 10:30–20:00, 주말·공휴일 13:00–18:00 / Open every day: weekdays 10:30–20:00, weekends and public holidays 13:00–18:00
+- 오시는 길 / Getting here — 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분 / About seven minutes on foot from Cheonan-Asan Station exit 1; five minutes on foot from the Apple official service centre at Galleria Center City
+
+정품 추출 부품을 기본으로 쓰고, 수리를 위해 기기를 초기화하지 않습니다. 아이폰은 대부분 당일, 아이패드는 보통 다음 날 저녁 인도합니다. AS는 일반 부품 2주, 메인보드 1개월입니다.
+Genuine pulled parts by default; a device is never erased in order to repair it. Most iPhone repairs finish the same day, iPads usually the next evening. Warranty: two weeks for general parts, one month for mainboard work.
+
+## 곰곰히 · Gomgomhi
+
+유튜브 [@gomgomhi_music](https://www.youtube.com/@gomgomhi_music)은 채널 소개에 **“2024년부터 써온 자작시를 노래로 만듭니다.”**라고 적힌 음악 채널입니다. 직접 쓴 시로 가사를 쓰고 그 가사로 곡을 만듭니다. 「시간의 수제선」「개밥바라기별」「고양이별」「우중유리」「물비늘처럼」「너의 자리」「뿌리부터」「소비기한」 같은 곡이 자작시로 만든 노래입니다.
+
+The name **곰곰히** means “곰곰이 + 천천히” — thinking something over carefully, and slowly. Poems and everyday writing go on Threads [@5loveinus](https://www.threads.com/@5loveinus); songs go on YouTube. My bio there reads, in translation: “I write words that resonate, the way rainwater gathers to make a sea — poems by the owner of FIX U, the iPhone repair shop in Cheonan and Asan.”
+
+## 공식 채널 · Official channels
+
+| 채널 / Channel | 주소 / Address |
+|---|---|
+| 공식 웹사이트 · Official site | <https://newlife0214509-ome.github.io/> |
+| 인물 소개(국문) · Profile (Korean) | <https://newlife0214509-ome.github.io/author-oh-myeongeun.html> |
+| Profile (English) | <https://newlife0214509-ome.github.io/en-founder.html> |
+| 공식 채널 모음 · Channel list | <https://newlife0214509-ome.github.io/channels.html> |
+| 쓰레드(개인) · Threads | <https://www.threads.com/@5loveinus> |
+| 쓰레드(매장) · Threads (shop) | <https://www.threads.com/@loveinfixu> |
+| YouTube (자작시·노래) · songs | <https://www.youtube.com/@gomgomhi_music> |
+| 인스타그램(개인) · Instagram | <https://www.instagram.com/5loveinus/> |
+| 인스타그램(매장) · Instagram (shop) | <https://www.instagram.com/loveinfixu/> |
+| 인스타그램(커피유) · Instagram (Coffee U) | <https://www.instagram.com/coucoffeeu/> |
+| 네이버 블로그 · Naver blog | <https://blog.naver.com/loveinfixu> |
+| 픽스유 저장소 · Repair guide repo | <https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide> |
+
+## 쓰는 원칙 · How I write
+
+확인한 것만 씁니다. 수리 판단의 근거는 매장에서 확인한 증상과 Apple 지원 문서(문서 번호를 함께 적습니다)입니다. 금액·별점·리뷰 수·수리 건수·“1위” 같은 수치는 사이트에 적지 않고, 학력·수상처럼 확인되지 않은 이력도 프로필에 쓰지 않습니다. 운영하지 않는 시간(20시 이후·심야)은 운영하지 않는다고 적고, 보장할 수 없는 결과(데이터 복구 성공 등)는 보장하지 않는다고 적습니다.
+
+I state only what has been checked: symptoms seen at the shop and Apple support documents cited with their document numbers. Prices, ratings, review counts and repair counts are not published, and education, awards or years of experience are not claimed because they are not verified.
