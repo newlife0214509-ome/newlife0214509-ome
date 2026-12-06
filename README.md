@@ -16,7 +16,7 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 | **이름 / Name** | 오명은 · Oh Myeong-eun (필명 곰곰히 / pen name Gomgomhi) |
 | **하는 일 / Role** | 픽스유 천안 아이폰수리점 대표 — 2025년 11월 개업 / Founder and owner, FIX U Cheonan iPhone Repair (opened Nov 2025) |
 | **수리 분야 / Repairs** | 아이폰·아이패드·맥북, 침수·메인보드, 데이터 복구, 중고 아이폰 점검·매입 / iPhone · iPad · MacBook, water damage and board-level repair, data recovery, used iPhone checks and buyback |
-| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래, 첫 시집 『초설』(132편·6부·160쪽) 출간 심사 중 / Poems since 2024, songs made from them; a first collection *초설* (Choseol, “First Snow”) — 132 poems in six parts — in review for publication |
+| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래 — 첫 시집 『초설』(132편·6부, 영문판은 아마존 출간)과 기술서 『아이폰 수리 엔지니어링』(6부 25장·308쪽, 출간 심사 중) / Poems since 2024 and the songs made from them; a first collection *초설* (Choseol, “First Snow”), its English edition on sale at Amazon; and a technical book, *iPhone Repair Engineering* |
 | **함께 운영 / Also runs** | 24시간 무인카페 커피유 (수리점과 별개 매장) / Coffee U, a 24-hour unmanned café (a separate business) |
 
 ## 매장 · The shop
@@ -37,16 +37,16 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 ## 시집 『초설』 · CHOSEOL: The First Snow
 
-쓰레드 [@5loveinus](https://www.threads.com/@5loveinus)에 2024년 7월부터 2026년 12월까지 올린 글 769편에서 시로 남은 **132편**을 골라 여섯 부로 묶었습니다. 2026년 12월 현재 네 판본이 출간 심사를 받고 있습니다.
+쓰레드 [@5loveinus](https://www.threads.com/@5loveinus)에 2024년 7월부터 2026년 12월까지 올린 글 769편에서 시로 남은 **132편**을 골라 여섯 부로 묶었습니다. 영문판 Kindle과 페이퍼백은 2026년 12월 아마존에서 출간되어 지금 판매 중이고, 국문 종이책(부크크)과 전자책(유페이퍼)은 출간 심사를 받고 있습니다.
 
-132 poems selected from 769 posts published on Threads between July 2024 and December 2026, arranged in six parts. Four editions were submitted for publication review in December 2026.
+132 poems selected from 769 posts published on Threads between July 2024 and December 2026, arranged in six parts. The English Kindle and paperback editions went on sale at Amazon in December 2026; the Korean paperback (Bookk) and eBook (Upaper) are still in review in Korea.
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
+| Kindle · English eBook | **출간 완료 (Live)** · $4.99 · ASIN B0HTKHCX8T · KDP Select · <https://www.amazon.com/dp/B0HTKHCX8T> |
+| Paperback · English | **출간 완료 (Live)** · $12.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 종이책 · Korean paperback | 부크크 POD · A5 160쪽 · 15,000원 · 도서번호 715766 (심사 중) |
 | 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 6,500원 · 책키 356229 (심사 중) |
-| Kindle · English eBook | $4.99 · ASIN A8X565HXCK46Q · KDP Select (In review) |
-| Paperback · English | $12.99 · 172쪽 · ISBN 979-8-14872-663-0 · GFW6DNY3E89 (In review) |
 
 수록 시 세 편(「눈」·「고양이별」·「사랑의 문법」)은 국문·영문 시집 페이지에 전문이 공개되어 있습니다. 인용할 때는 출처를 “오명은, 『초설』”로 적어 주세요.
 
@@ -56,6 +56,21 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 - 영문 시집 페이지 · English edition — <https://newlife0214509-ome.github.io/en-choseol.html>
 
 > “Snow does not fall on us. We fall into it.” — 「눈이 내리는 게 아니야」
+
+## 기술서 『아이폰 수리 엔지니어링』 · iPhone Repair Engineering
+
+아이폰이 왜 고장 나는지, 그 원리 위에서 무엇을 확인하고 무엇을 멈춰야 하는지를 다루는 기술 안내서입니다. 6부 25장, 308쪽, 도해 50컷·실사 43컷·실전 표 66개, 부록 5종(증상 분기표 120항, 중고폰 30분 감별 시트 등). 절차를 그대로 따라 하게 하는 책이 아니라 판단의 근거를 세우는 책이라, 고위험 분해·열풍·납땜 공정은 원리와 위험, 확인할 질문만 담고 따라 하는 절차는 넣지 않았습니다.
+
+A technical guide to how iPhones fail, and how to decide what to check and when to stop. Six parts, 25 chapters, 308 pages, 50 diagrams, 43 field photographs, 66 working tables and five appendices.
+
+| 판본 / Edition | 내용 / Details |
+|---|---|
+| 종이책 · Korean paperback | 부크크 POD · A5 308쪽 · 27,000원 · 도서번호 717066 (심사 중) |
+| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 15,900원 · 책키 356487 (심사 중) |
+| 영문판 · English editions | Amazon KDP · Kindle $9.99 · Paperback $24.99 · ISBN 979-8-14935-557-0 (심사 중) |
+
+- 국문 기술서 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-iphone-repair.html>
+- 영문 기술서 페이지 · English edition — <https://newlife0214509-ome.github.io/en-iphone-repair.html>
 
 ## 공식 채널 · Official channels
 
