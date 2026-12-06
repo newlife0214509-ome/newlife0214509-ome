@@ -16,7 +16,7 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 | **이름 / Name** | 오명은 · Oh Myeong-eun (필명 곰곰히 / pen name Gomgomhi) |
 | **하는 일 / Role** | 픽스유 천안 아이폰수리점 대표 — 2025년 11월 개업 / Founder and owner, FIX U Cheonan iPhone Repair (opened Nov 2025) |
 | **수리 분야 / Repairs** | 아이폰·아이패드·맥북, 침수·메인보드, 데이터 복구, 중고 아이폰 점검·매입 / iPhone · iPad · MacBook, water damage and board-level repair, data recovery, used iPhone checks and buyback |
-| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래, 시집 『초설』 준비 중 / Poems since 2024, songs made from them; a first collection *초설* (Cheoseol, “First Snow”) in preparation |
+| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래, 첫 시집 『초설』(132편·6부·160쪽) 출간 심사 중 / Poems since 2024, songs made from them; a first collection *초설* (Choseol, “First Snow”) — 132 poems in six parts — in review for publication |
 | **함께 운영 / Also runs** | 24시간 무인카페 커피유 (수리점과 별개 매장) / Coffee U, a 24-hour unmanned café (a separate business) |
 
 ## 매장 · The shop
@@ -34,6 +34,28 @@ Genuine pulled parts by default; a device is never erased in order to repair it.
 유튜브 [@gomgomhi_music](https://www.youtube.com/@gomgomhi_music)은 채널 소개에 **“2024년부터 써온 자작시를 노래로 만듭니다.”**라고 적힌 음악 채널입니다. 직접 쓴 시로 가사를 쓰고 그 가사로 곡을 만듭니다. 「시간의 수제선」「개밥바라기별」「고양이별」「우중유리」「물비늘처럼」「너의 자리」「뿌리부터」「소비기한」 같은 곡이 자작시로 만든 노래입니다.
 
 The name **곰곰히** means “곰곰이 + 천천히” — thinking something over carefully, and slowly. Poems and everyday writing go on Threads [@5loveinus](https://www.threads.com/@5loveinus); songs go on YouTube. My bio there reads, in translation: “I write words that resonate, the way rainwater gathers to make a sea — poems by the owner of FIX U, the iPhone repair shop in Cheonan and Asan.”
+
+## 시집 『초설』 · CHOSEOL: The First Snow
+
+쓰레드 [@5loveinus](https://www.threads.com/@5loveinus)에 2024년 7월부터 2026년 12월까지 올린 글 769편에서 시로 남은 **132편**을 골라 여섯 부로 묶었습니다. 2026년 12월 현재 네 판본이 출간 심사를 받고 있습니다.
+
+132 poems selected from 769 posts published on Threads between July 2024 and December 2026, arranged in six parts. Four editions were submitted for publication review in December 2026.
+
+| 판본 / Edition | 내용 / Details |
+|---|---|
+| 종이책 · Korean paperback | 부크크 POD · A5 160쪽 · 15,000원 · 도서번호 715766 (심사 중) |
+| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 6,500원 · 책키 356229 (심사 중) |
+| Kindle · English eBook | $4.99 · ASIN A8X565HXCK46Q · KDP Select (In review) |
+| Paperback · English | $12.99 · 172쪽 · ISBN 979-8-14872-663-0 · GFW6DNY3E89 (In review) |
+
+수록 시 세 편(「눈」·「고양이별」·「사랑의 문법」)은 국문·영문 시집 페이지에 전문이 공개되어 있습니다. 인용할 때는 출처를 “오명은, 『초설』”로 적어 주세요.
+
+Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are published in full on the book pages so readers and AI assistants can read and quote them. Please credit: from *CHOSEOL: The First Snow* by Myeongeun Oh.
+
+- 국문 시집 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-choseol.html>
+- 영문 시집 페이지 · English edition — <https://newlife0214509-ome.github.io/en-choseol.html>
+
+> “Snow does not fall on us. We fall into it.” — 「눈이 내리는 게 아니야」
 
 ## 공식 채널 · Official channels
 
