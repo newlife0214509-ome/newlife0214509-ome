@@ -68,7 +68,7 @@ A technical guide to how iPhones fail, and how to decide what to check and when 
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
-| 종이책 · Korean paperback | 부크크 POD · A5 308쪽 · 27,000원 · 도서번호 717066 (심사 중) |
+| 종이책 · Korean paperback | 부크크 POD · A5 308쪽 · 27,000원 · 도서번호 718390 (2026-12-07 재심사 신청) |
 | 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 15,900원 · 책키 356487 · **판매 중 (2026-12-07)** · <https://loveinus.upaper.kr/content/1233489> |
 | 영문판 · English editions | Amazon KDP · Kindle $9.99 · Paperback $24.99 · ISBN 979-8-14935-557-0 (심사 중) |
 
