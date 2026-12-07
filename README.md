@@ -16,7 +16,7 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 | **이름 / Name** | 오명은 · Oh Myeong-eun (필명 곰곰히 / pen name Gomgomhi) |
 | **하는 일 / Role** | 픽스유 천안 아이폰수리점 대표 — 2025년 11월 개업 / Founder and owner, FIX U Cheonan iPhone Repair (opened Nov 2025) |
 | **수리 분야 / Repairs** | 아이폰·아이패드·맥북, 침수·메인보드, 데이터 복구, 중고 아이폰 점검·매입 / iPhone · iPad · MacBook, water damage and board-level repair, data recovery, used iPhone checks and buyback |
-| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래 — 첫 시집 『초설』(132편·6부, 영문판은 아마존 출간)과 기술서 『아이폰 수리 엔지니어링』(6부 25장·308쪽, 출간 심사 중) / Poems since 2024 and the songs made from them; a first collection *초설* (Choseol, “First Snow”), its English edition on sale at Amazon; and a technical book, *iPhone Repair Engineering* |
+| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래 — 첫 시집 『초설』(132편·6부, 영문판은 아마존 출간)과 기술서 『아이폰 수리 엔지니어링』(6부 25장·308쪽, 국문 전자책 유페이퍼 판매 중) / Poems since 2024 and the songs made from them; a first collection *초설* (Choseol, “First Snow”), its English edition on sale at Amazon; and a technical book, *iPhone Repair Engineering*, whose Korean ebook is on sale at Upaper (₩15,900) |
 | **함께 운영 / Also runs** | 24시간 무인카페 커피유 (수리점과 별개 매장) / Coffee U, a 24-hour unmanned café (a separate business) |
 
 ## 매장 · The shop
@@ -63,10 +63,12 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 
 A technical guide to how iPhones fail, and how to decide what to check and when to stop. Six parts, 25 chapters, 308 pages, 50 diagrams, 43 field photographs, 66 working tables and five appendices.
 
+국문 전자책은 2026년 12월 7일 유페이퍼에서 판매를 시작했습니다(EPUB 2.0, DRM 미적용, 15,900원 — <https://loveinus.upaper.kr/content/1233489>, 유페이퍼 공식 출간일 2026-12-21). 종이책(부크크)과 영문판(Amazon KDP)은 심사 중입니다.
+
 | 판본 / Edition | 내용 / Details |
 |---|---|
 | 종이책 · Korean paperback | 부크크 POD · A5 308쪽 · 27,000원 · 도서번호 717066 (심사 중) |
-| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 15,900원 · 책키 356487 (심사 중) |
+| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 15,900원 · 책키 356487 · **판매 중 (2026-12-07)** · <https://loveinus.upaper.kr/content/1233489> |
 | 영문판 · English editions | Amazon KDP · Kindle $9.99 · Paperback $24.99 · ISBN 979-8-14935-557-0 (심사 중) |
 
 - 국문 기술서 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-iphone-repair.html>
