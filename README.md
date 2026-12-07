@@ -54,6 +54,7 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 
 - 국문 시집 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-choseol.html>
 - 영문 시집 페이지 · English edition — <https://newlife0214509-ome.github.io/en-choseol.html>
+- 영문판 무료 도서 디렉토리 등재 · free listing — <https://www.skriuwer.com/books/choseol-the-first-snow-a-collection-of-poems>
 
 > “Snow does not fall on us. We fall into it.” — 「눈이 내리는 게 아니야」
 
