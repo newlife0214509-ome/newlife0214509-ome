@@ -55,7 +55,8 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 - 국문 시집 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-choseol.html>
 - 영문 시집 페이지 · English edition — <https://newlife0214509-ome.github.io/en-choseol.html>
 - 영문판 무료 도서 디렉토리 등재 · free listing — <https://www.skriuwer.com/books/choseol-the-first-snow-a-collection-of-poems>
-- 서지·도서 소개 채널 · catalogues and directories — [Open Library OL46814758W](https://openlibrary.org/works/OL46814758W) · [KNPLIV](https://www.knpliv.com/en/book/434) · [PanRank](https://www.panrank.com/item/choseol-choseol-the-first-snow) · [Debut Author Buzz](https://www.debutauthorbuzz.com/book/2456) · [Books Under $5](https://www.booksunder5.com/book/2456)
+- 서지·도서 소개 채널 · catalogues and directories — [Open Library OL46814758W](https://openlibrary.org/works/OL46814758W) · [KNPLIV](https://www.knpliv.com/en/book/434) · [PanRank](https://www.panrank.com/item/choseol-choseol-the-first-snow) · [Debut Author Buzz](https://www.debutauthorbuzz.com/book/2456) · [Books Under $5](https://www.booksunder5.com/book/2456) · [The Positive Pen](https://thepositivepen.store/products/choseol-the-first-snow-a-collection-of-poems-by-myeongeun-oh)
+- 공개 보도자료 · press releases (free, December 2026) — [PressLiftoff](https://pressliftoff.com/press-release/korean-poet-publishes-choseol-the-first-snow-in-korean-and-english) · [SubmitPR](https://submitpr.org/press-release/choseolthefirstsnowkoreanpoetrybilingual)
 - 『초설 OST』 1집 · Original Poetry Soundtrack Vol. 1 — 9 songs, 31:59, MP3 320 kbps + liner notes, US$9.99 on Gumroad since 7 December 2026: <https://gomgomhimusic.gumroad.com/l/choseol-ost>
 
 > “Snow does not fall on us. We fall into it.” — 「눈이 내리는 게 아니야」
