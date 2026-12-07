@@ -78,6 +78,20 @@ A technical guide to how iPhones fail, and how to decide what to check and when 
 - 국문 기술서 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-iphone-repair.html>
 - 영문 기술서 페이지 · English edition — <https://newlife0214509-ome.github.io/en-iphone-repair.html>
 
+## 컬러링북 『Hanok Mornings』 · A Korean coloring book
+
+한옥 골목·길거리 음식·조용한 찻집을 굵고 단순한 선으로 그린 어른·청소년용 컬러링북입니다. 48장을 한 장씩 단면으로 인쇄했고, 페이지마다 한국어 단어 하나(발음·영어 뜻)를 넣었습니다. 108쪽·8.5×8.5in, 시리즈 이름은 **Slow Korea Coloring**(Book One).
+
+A Korean coloring book for adults and teens: 48 bold and easy scenes of hanok alleys, street food and quiet cafés, with one Korean word on every page (pronunciation and English meaning). 108 pages, single-sided, 8.5 × 8.5 in — **Slow Korea Coloring, Book One**. Paperback only.
+
+| 판본 / Edition | 내용 / Details |
+|---|---|
+| Paperback · English | **출간 완료 (Live) · 재고 있음** · $9.99 · 108쪽 · ISBN 979-8-14981-591-3 · ASIN B0HV5G8HG6 · <https://www.amazon.com/dp/B0HV5G8HG6> |
+| Amazon UK | Paperback · 재고 있음 · <https://www.amazon.co.uk/dp/B0HV5G8HG6> |
+
+- 컬러링북 페이지 · Book page — <https://newlife0214509-ome.github.io/en-hanok-mornings.html>
+- 카테고리 · Amazon category — Books › Crafts, Hobbies & Home › Crafts & Hobbies › Coloring Books for Grown-Ups › Cities & Architecture
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
