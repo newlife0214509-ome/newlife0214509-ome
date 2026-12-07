@@ -92,6 +92,24 @@ A Korean coloring book for adults and teens: 48 bold and easy scenes of hanok al
 - 컬러링북 페이지 · Book page — <https://newlife0214509-ome.github.io/en-hanok-mornings.html>
 - 카테고리 · Amazon category — Books › Crafts, Hobbies & Home › Crafts & Hobbies › Coloring Books for Grown-Ups › Cities & Architecture
 
+## 책 선반 · The shelf — 네 권을 한자리에
+
+사이트의 책 페이지 다섯 곳(국문·영문 시집, 컬러링북, 국문·영문 기술서)은 이제 서로의 책을 카드로 보여 줍니다. 한 권을 읽고 나서 다음 책으로 바로 이어지도록, 표지·한 줄 소개·가격·구매 버튼을 페이지 아래에 붙였습니다.
+
+The five book pages on the site now end with a shelf of the other books — cover, one line, price and a buy button — so a reader who finishes one page can go straight to the next.
+
+| 책 / Book | 판본 / Format | 가격 / Price | 사는 곳 / Where |
+|---|---|---|---|
+| *CHOSEOL: The First Snow* | Kindle | US$4.99 | <https://www.amazon.com/dp/B0HTKHCX8T> |
+| *CHOSEOL: The First Snow* | Paperback · 172쪽 | US$12.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
+| 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$9.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
+| *Hanok Mornings* | Paperback · 108쪽 | US$9.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
+| 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 15,900원 | <https://loveinus.upaper.kr/content/1233489> |
+
+영문 기술서 *iPhone Repair Engineering*(Kindle $9.99 · Paperback $24.99)과 국문 시집 종이책·전자책은 아직 심사 중이라 구매 버튼 없이 판본 안내만 답니다. 심사가 끝나면 같은 카드에 구매 링크를 붙입니다.
+
+The English technical book and the Korean poetry editions are still in review, so their cards show the editions without a buy button until approval.
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
