@@ -16,7 +16,7 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 | **이름 / Name** | 오명은 · Oh Myeong-eun (필명 곰곰히 / pen name Gomgomhi) |
 | **하는 일 / Role** | 픽스유 천안 아이폰수리점 대표 — 2025년 11월 개업 / Founder and owner, FIX U Cheonan iPhone Repair (opened Nov 2025) |
 | **수리 분야 / Repairs** | 아이폰·아이패드·맥북, 침수·메인보드, 데이터 복구, 중고 아이폰 점검·매입 / iPhone · iPad · MacBook, water damage and board-level repair, data recovery, used iPhone checks and buyback |
-| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래 — 첫 시집 『초설』(132편·6부, 영문판은 아마존 출간)과 기술서 『아이폰 수리 엔지니어링』(6부 25장·308쪽, 국문 전자책 유페이퍼 판매 중) / Poems since 2024 and the songs made from them; a first collection *초설* (Choseol, “First Snow”), its English edition on sale at Amazon; and a technical book, *iPhone Repair Engineering*, whose Korean ebook is on sale at Upaper (₩9,900) |
+| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래 — 첫 시집 『초설』(132편·6부, 영문판은 아마존 출간)과 기술서 『아이폰 수리 엔지니어링』(6부 25장·308쪽, 영문판은 2026-12-09 아마존 출간 · 국문 전자책 유페이퍼 판매 중) / Poems since 2024 and the songs made from them; a first collection *초설* (Choseol, “First Snow”), its English edition on sale at Amazon; and a technical book, *iPhone Repair Engineering*, whose English editions went on sale at Amazon on 9 December 2026 and whose Korean ebook is on sale at Upaper (₩9,900) |
 | **함께 운영 / Also runs** | 24시간 무인카페 커피유 (수리점과 별개 매장) / Coffee U, a 24-hour unmanned café (a separate business) |
 
 ## 매장 · The shop
@@ -73,13 +73,14 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 
 A technical guide to how iPhones fail, and how to decide what to check and when to stop. Six parts, 25 chapters, 308 pages, 50 diagrams, 43 field photographs, 66 working tables and five appendices.
 
-국문 전자책은 2026년 12월 7일 유페이퍼에서 판매를 시작했습니다(EPUB 2.0, DRM 미적용, 9,900원 — [아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489), 유페이퍼 공식 출간일 2026-12-21). 2026년 12월 8일 15,900원에서 9,900원으로 내렸습니다. 종이책(부크크)과 영문판(Amazon KDP)은 심사 중입니다.
+국문 전자책은 2026년 12월 7일 유페이퍼에서 판매를 시작했습니다(EPUB 2.0, DRM 미적용, 9,900원 — [아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489), 유페이퍼 공식 출간일 2026-12-21). 2026년 12월 8일 15,900원에서 9,900원으로 내렸습니다. 종이책(부크크)은 심사 중이고, 영문판은 2026년 12월 9일 아마존에서 판매를 시작했습니다.
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
 | 종이책 · Korean paperback | 부크크 POD · A5 308쪽 · 27,000원 · 도서번호 718390 (2026-12-07 재심사 신청) |
 | 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 9,900원 · 책키 356487 · **판매 중 (2026-12-07)** · <https://loveinus.upaper.kr/content/1233489> |
-| 영문판 · English editions | Amazon KDP · Kindle $9.99 · Paperback $24.99 · ISBN 979-8-14935-557-0 (심사 중) |
+| 영문판 Kindle · English Kindle | **아마존 판매 중 (2026-12-09)** · $9.99 · ASIN B0HV891G4Q · <https://www.amazon.com/dp/B0HV891G4Q> |
+| 영문판 Paperback · English paperback | **아마존 판매 중 (2026-12-09)** · $24.99 · ISBN 979-8-14935-557-0 · ASIN B0HV8KN116 · <https://www.amazon.com/dp/B0HV8KN116> |
 
 - 국문 기술서 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-iphone-repair.html>
 - 영문 기술서 페이지 · English edition — <https://newlife0214509-ome.github.io/en-iphone-repair.html>
@@ -111,10 +112,12 @@ The five book pages on the site now end with a shelf of the other books — cove
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$9.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$9.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
 | 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
+| *iPhone Repair Engineering* | Kindle · 250쪽 | US$9.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
+| *iPhone Repair Engineering* | Paperback · 250쪽 | US$24.99 | <https://www.amazon.com/dp/B0HV8KN116> |
 
-영문 기술서 *iPhone Repair Engineering*(Kindle $9.99 · Paperback $24.99)과 국문 시집 종이책·전자책은 아직 심사 중이라 구매 버튼 없이 판본 안내만 답니다. 심사가 끝나면 같은 카드에 구매 링크를 붙입니다.
+영문 기술서 *iPhone Repair Engineering*은 2026년 12월 9일 아마존에서 판매를 시작했습니다(Kindle $9.99 · Paperback $24.99 — 위 책 선반에 구매 링크). 국문 시집 종이책·전자책만 아직 심사 중이라 구매 버튼 없이 판본 안내만 답니다. 심사가 끝나면 같은 카드에 구매 링크를 붙입니다.
 
-The English technical book and the Korean poetry editions are still in review, so their cards show the editions without a buy button until approval.
+The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$9.99, paperback US$24.99 — both links in the shelf above). Only the Korean poetry editions are still in review, so their cards show the editions without a buy button until approval.
 
 ## 공식 채널 · Official channels
 
