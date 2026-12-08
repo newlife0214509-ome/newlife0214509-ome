@@ -24,7 +24,7 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 - 주소 / Address — 충남 아산시 배방읍 광장로 177-10 펜타폴리스 2층 202호 · 2F #202, Pentapolis, 177-10 Gwangjang-ro, Baebang-eup, Asan-si, Chungcheongnam-do 31470, Korea
 - 전화 / Phone — 010-8222-8289 (+82-10-8222-8289)
 - 영업 / Hours — 연중무휴 · 평일 10:30–20:00, 주말·공휴일 13:00–18:00 / Open every day: weekdays 10:30–20:00, weekends and public holidays 13:00–18:00
-- 오시는 길 / Getting here — 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 5분 / About seven minutes on foot from Cheonan-Asan Station exit 1; five minutes on foot from the Apple official service centre at Galleria Center City
+- 오시는 길 / Getting here — 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분 / About seven minutes on foot from Cheonan-Asan Station exit 1; six minutes on foot from the Apple official service centre at Galleria Center City
 
 정품 추출 부품을 기본으로 쓰고, 수리를 위해 기기를 초기화하지 않습니다. 아이폰은 대부분 당일, 아이패드는 보통 다음 날 저녁 인도합니다. AS는 일반 부품 2주, 메인보드 1개월입니다.
 Genuine pulled parts by default; a device is never erased in order to repair it. Most iPhone repairs finish the same day, iPads usually the next evening. Warranty: two weeks for general parts, one month for mainboard work.
