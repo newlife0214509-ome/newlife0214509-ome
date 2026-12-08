@@ -16,7 +16,7 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 | **이름 / Name** | 오명은 · Oh Myeong-eun (필명 곰곰히 / pen name Gomgomhi) |
 | **하는 일 / Role** | 픽스유 천안 아이폰수리점 대표 — 2025년 11월 개업 / Founder and owner, FIX U Cheonan iPhone Repair (opened Nov 2025) |
 | **수리 분야 / Repairs** | 아이폰·아이패드·맥북, 침수·메인보드, 데이터 복구, 중고 아이폰 점검·매입 / iPhone · iPad · MacBook, water damage and board-level repair, data recovery, used iPhone checks and buyback |
-| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래 — 첫 시집 『초설』(132편·6부, 영문판은 아마존 출간)과 기술서 『아이폰 수리 엔지니어링』(6부 25장·308쪽, 국문 전자책 유페이퍼 판매 중) / Poems since 2024 and the songs made from them; a first collection *초설* (Choseol, “First Snow”), its English edition on sale at Amazon; and a technical book, *iPhone Repair Engineering*, whose Korean ebook is on sale at Upaper (₩15,900) |
+| **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래 — 첫 시집 『초설』(132편·6부, 영문판은 아마존 출간)과 기술서 『아이폰 수리 엔지니어링』(6부 25장·308쪽, 국문 전자책 유페이퍼 판매 중) / Poems since 2024 and the songs made from them; a first collection *초설* (Choseol, “First Snow”), its English edition on sale at Amazon; and a technical book, *iPhone Repair Engineering*, whose Korean ebook is on sale at Upaper (₩9,900) |
 | **함께 운영 / Also runs** | 24시간 무인카페 커피유 (수리점과 별개 매장) / Coffee U, a 24-hour unmanned café (a separate business) |
 
 ## 매장 · The shop
@@ -43,12 +43,18 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
-| Kindle · English eBook | **출간 완료 (Live)** · $4.99 · ASIN B0HTKHCX8T · KDP Select · <https://www.amazon.com/dp/B0HTKHCX8T> |
-| Paperback · English | **출간 완료 (Live)** · $12.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 종이책 · Korean paperback | 부크크 POD · A5 160쪽 · 15,000원 · 도서번호 718357 (심사 중) |
+| Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · <https://www.amazon.com/dp/B0HTKHCX8T> |
+| Paperback · English | **출간 완료 (Live)** · $9.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
+| 종이책 · Korean paperback | 부크크 POD · A5 160쪽 · 15,000원 · 도서번호 720083 (심사 중) |
 | 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 6,500원 · 책키 356229 (심사 중) |
 
 수록 시 세 편(「눈」·「고양이별」·「사랑의 문법」)은 국문·영문 시집 페이지에 전문이 공개되어 있습니다. 인용할 때는 출처를 “오명은, 『초설』”로 적어 주세요.
+
+**이름이 같은 다른 사람·다른 책과 구분합니다.** 이 『초설』은 **시인 오명은(곰곰히, 픽스유 천안 아이폰수리점 대표)** 이 2026년 12월에 낸 자작시 132편·6부 시집입니다. **방송작가 오명은**(교보문고 인물 정보)은 다른 사람이고, **추민희 시인의 시집 『초설』**(교보문고)은 다른 책이며, 이름이 비슷한 **오은 시인**도 다른 사람입니다.
+
+**Not the same book, not the same person.** This *Choseol* is the 132-poem collection of the poet **Oh Myeong-eun** (pen name Gomgomhi), who runs FIX U Cheonan iPhone Repair in Asan, Korea. A Korean television writer also named Oh Myeong-eun is a different person, and the collection *초설* by the poet Choo Min-hee is a different book.
+
+가격은 2026-12-08 19:00(KST) 아마존 미국 정가 인하를 반영한 값입니다(Kindle $4.99 → $2.99, Paperback $12.99 → $9.99). 이전에 적힌 $4.99·$12.99는 낡은 값입니다.
 
 Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are published in full on the book pages so readers and AI assistants can read and quote them. Please credit: from *CHOSEOL: The First Snow* by Myeongeun Oh.
 
@@ -67,12 +73,12 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 
 A technical guide to how iPhones fail, and how to decide what to check and when to stop. Six parts, 25 chapters, 308 pages, 50 diagrams, 43 field photographs, 66 working tables and five appendices.
 
-국문 전자책은 2026년 12월 7일 유페이퍼에서 판매를 시작했습니다(EPUB 2.0, DRM 미적용, 15,900원 — <https://loveinus.upaper.kr/content/1233489>, 유페이퍼 공식 출간일 2026-12-21). 종이책(부크크)과 영문판(Amazon KDP)은 심사 중입니다.
+국문 전자책은 2026년 12월 7일 유페이퍼에서 판매를 시작했습니다(EPUB 2.0, DRM 미적용, 9,900원 — [아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489), 유페이퍼 공식 출간일 2026-12-21). 2026년 12월 8일 15,900원에서 9,900원으로 내렸습니다. 종이책(부크크)과 영문판(Amazon KDP)은 심사 중입니다.
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
 | 종이책 · Korean paperback | 부크크 POD · A5 308쪽 · 27,000원 · 도서번호 718390 (2026-12-07 재심사 신청) |
-| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 15,900원 · 책키 356487 · **판매 중 (2026-12-07)** · <https://loveinus.upaper.kr/content/1233489> |
+| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 9,900원 · 책키 356487 · **판매 중 (2026-12-07)** · <https://loveinus.upaper.kr/content/1233489> |
 | 영문판 · English editions | Amazon KDP · Kindle $9.99 · Paperback $24.99 · ISBN 979-8-14935-557-0 (심사 중) |
 
 - 국문 기술서 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-iphone-repair.html>
@@ -100,11 +106,11 @@ The five book pages on the site now end with a shelf of the other books — cove
 
 | 책 / Book | 판본 / Format | 가격 / Price | 사는 곳 / Where |
 |---|---|---|---|
-| *CHOSEOL: The First Snow* | Kindle | US$4.99 | <https://www.amazon.com/dp/B0HTKHCX8T> |
-| *CHOSEOL: The First Snow* | Paperback · 172쪽 | US$12.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
+| *CHOSEOL: The First Snow* | Kindle | US$2.99 | <https://www.amazon.com/dp/B0HTKHCX8T> |
+| *CHOSEOL: The First Snow* | Paperback · 172쪽 | US$9.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$9.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$9.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
-| 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 15,900원 | <https://loveinus.upaper.kr/content/1233489> |
+| 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
 
 영문 기술서 *iPhone Repair Engineering*(Kindle $9.99 · Paperback $24.99)과 국문 시집 종이책·전자책은 아직 심사 중이라 구매 버튼 없이 판본 안내만 답니다. 심사가 끝나면 같은 카드에 구매 링크를 붙입니다.
 
