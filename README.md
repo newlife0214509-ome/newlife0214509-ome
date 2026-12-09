@@ -45,7 +45,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 |---|---|
 | Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $9.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 종이책 · Korean paperback | 부크크 POD · A5 160쪽 · 15,000원 · 도서번호 720083 (심사 중) |
+| 종이책 · Korean paperback | 부크크 POD · A5 160쪽 · 15,000원 · 도서번호 721226 (심사 중) |
 | 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 6,500원 · 책키 356229 (심사 중) |
 
 수록 시 세 편(「눈」·「고양이별」·「사랑의 문법」)은 국문·영문 시집 페이지에 전문이 공개되어 있습니다. 인용할 때는 출처를 “오명은, 『초설』”로 적어 주세요.
