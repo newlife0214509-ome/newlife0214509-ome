@@ -108,13 +108,14 @@ The five book pages on the site now end with a shelf of the other books — cove
 | 책 / Book | 판본 / Format | 가격 / Price | 사는 곳 / Where |
 |---|---|---|---|
 | *CHOSEOL: The First Snow* | Kindle | US$2.99 | <https://www.amazon.com/dp/B0HTKHCX8T> |
-| *CHOSEOL: The First Snow* | Paperback · 172쪽 | US$9.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
+| *CHOSEOL: The First Snow* | Paperback · 172쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$9.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
-| *Hanok Mornings* | Paperback · 108쪽 | US$9.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
+| *Hanok Mornings* | Paperback · 108쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
 | 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
-| *iPhone Repair Engineering* | Kindle · 250쪽 | US$9.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
-| *iPhone Repair Engineering* | Paperback · 250쪽 | US$24.99 | <https://www.amazon.com/dp/B0HV8KN116> |
-| 『초설 필사 노트』 | PDF · 30편 필사 | 3,900원 | <https://loveinus.upaper.kr/content/1233889> |
+| *iPhone Repair Engineering* | Kindle · 250쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
+| *iPhone Repair Engineering* | Paperback · 250쪽 | US$15.99 | <https://www.amazon.com/dp/B0HV8KN116> |
+| *Used iPhone Field Kit* | Kindle eBook · 62쪽 (2026-12-13 라이브) | US$7.99 | <https://www.amazon.com/dp/B0HTKDMSNT> |
+| 『초설 필사 노트』 | PDF · 30편 필사 | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF · 30 poems | US$3.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF · 100쪽 | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
 
@@ -122,9 +123,9 @@ The five book pages on the site now end with a shelf of the other books — cove
 
 The Amazon author page is now public — follow it at <https://www.amazon.com/author/myeongeunoh>.
 
-영문 기술서 *iPhone Repair Engineering*은 2026년 12월 9일 아마존에서 판매를 시작했습니다(Kindle $9.99 · Paperback $24.99 — 위 책 선반에 구매 링크). 국문 시집 종이책·전자책만 아직 심사 중이라 구매 버튼 없이 판본 안내만 답니다. 심사가 끝나면 같은 카드에 구매 링크를 붙입니다.
+영문 기술서 *iPhone Repair Engineering*은 2026년 12월 9일 아마존에서 판매를 시작했습니다(Kindle $8.99 · Paperback $15.99 — 위 책 선반에 구매 링크). 2026년 12월 13일에는 중고 아이폰 직거래 현장 안내서 *Used iPhone Field Kit*의 Kindle판이 아마존 Kindle Store에 올라왔습니다(US$7.99 · ASIN B0HTKDMSNT). 국문 시집 종이책·전자책만 아직 심사 중이라 구매 버튼 없이 판본 안내만 답니다. 심사가 끝나면 같은 카드에 구매 링크를 붙입니다.
 
-The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$9.99, paperback US$24.99 — both links in the shelf above). Only the Korean poetry editions are still in review, so their cards show the editions without a buy button until approval.
+The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$8.99, paperback US$15.99 — both links in the shelf above). The Kindle edition of the used-iPhone field guide *Used iPhone Field Kit* went live in the Amazon Kindle Store on 13 December 2026 (US$7.99, ASIN B0HTKDMSNT). Only the Korean poetry editions are still in review, so their cards show the editions without a buy button until approval.
 
 ## 공식 채널 · Official channels
 
