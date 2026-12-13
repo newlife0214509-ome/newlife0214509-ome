@@ -61,9 +61,9 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 - 국문 시집 페이지 · Korean edition — <https://newlife0214509-ome.github.io/book-choseol.html>
 - 영문 시집 페이지 · English edition — <https://newlife0214509-ome.github.io/en-choseol.html>
 - 영문판 무료 도서 디렉토리 등재 · free listing — <https://www.skriuwer.com/books/choseol-the-first-snow-a-collection-of-poems>
-- 서지·도서 소개 채널 · catalogues and directories — [Open Library OL46814758W](https://openlibrary.org/works/OL46814758W) · [KNPLIV](https://www.knpliv.com/en/book/434) · [PanRank](https://www.panrank.com/item/choseol-choseol-the-first-snow) · [Debut Author Buzz](https://www.debutauthorbuzz.com/book/2456) · [Books Under $5](https://www.booksunder5.com/book/2456) · [The Positive Pen](https://thepositivepen.store/products/choseol-the-first-snow-a-collection-of-poems-by-myeongeun-oh) · [Motivated Savages 인디 작가 서점 (Poetry)](https://motivatedsavages.com/books-choseol-the-first-snow/) · [Goodreads 작가 페이지](https://www.goodreads.com/gomgomhi)
+- 서지·도서 소개 채널 · catalogues and directories — [Open Library OL46814758W](https://openlibrary.org/works/OL46814758W) · [KNPLIV](https://www.knpliv.com/en/book/434) · [PanRank](https://www.panrank.com/item/choseol-choseol-the-first-snow) · [Debut Author Buzz](https://www.debutauthorbuzz.com/book/2456) · [Books Under $5](https://www.booksunder5.com/book/2456) · [The Positive Pen](https://thepositivepen.store/products/choseol-the-first-snow-a-collection-of-poems-by-myeongeun-oh) · [Motivated Savages 인디 작가 서점 (Poetry)](https://motivatedsavages.com/books-choseol-the-first-snow/) · [Goodreads 레코드 — Kindle판](https://www.goodreads.com/book/show/268520838) · [Goodreads 레코드 — Paperback](https://www.goodreads.com/book/show/268520104) · [Goodreads 작가 페이지](https://www.goodreads.com/gomgomhi)
 - 공개 보도자료 · press releases (free, December 2026) — [PressLiftoff](https://pressliftoff.com/press-release/korean-poet-publishes-choseol-the-first-snow-in-korean-and-english) · [SubmitPR](https://submitpr.org/press-release/choseolthefirstsnowkoreanpoetrybilingual)
-- 『초설 OST』 1집 · Original Poetry Soundtrack Vol. 1 — 9 songs, 31:59, MP3 320 kbps + liner notes, US$9.99 on Gumroad since 7 December 2026: <https://gomgomhimusic.gumroad.com/l/choseol-ost>
+- 『초설 OST』 1집 · Original Poetry Soundtrack Vol. 1 — 9 songs, 31:59, MP3 320 kbps + liner notes, US$6.99 on Gumroad since 7 December 2026: <https://gomgomhimusic.gumroad.com/l/choseol-ost>
 
 > “Snow does not fall on us. We fall into it.” — 「눈이 내리는 게 아니야」
 
@@ -109,7 +109,7 @@ The five book pages on the site now end with a shelf of the other books — cove
 |---|---|---|---|
 | *CHOSEOL: The First Snow* | Kindle | US$2.99 | <https://www.amazon.com/dp/B0HTKHCX8T> |
 | *CHOSEOL: The First Snow* | Paperback · 172쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$9.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
+| 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$6.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
 | 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
 | *iPhone Repair Engineering* | Kindle · 250쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
