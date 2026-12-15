@@ -47,6 +47,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 | Paperback · English | **출간 완료 (Live)** · $8.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 (심사 중) |
+| **DRM-free EPUB + PDF · Pay what you want** | **Gumroad · US$1부터 직접 입력(pay what you want)** — Kindle을 쓰지 않는 독자(Apple Books·Google Play·Kobo·PDF)와 무료 기간이 끝난 뒤 소장용 · <https://gomgomhimusic.gumroad.com/l/choseol-first-snow-pay-what-you-want> |
 
 수록 시 세 편(「눈」·「고양이별」·「사랑의 문법」)은 국문·영문 시집 페이지에 전문이 공개되어 있습니다. 인용할 때는 출처를 “오명은, 『초설』”로 적어 주세요.
 
@@ -115,6 +116,8 @@ The five book pages on the site now end with a shelf of the other books — cove
 | *iPhone Repair Engineering* | Kindle · 250쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
 | *iPhone Repair Engineering* | Paperback · 250쪽 | US$15.99 | <https://www.amazon.com/dp/B0HV8KN116> |
 | *Used iPhone Field Kit* | Kindle eBook · 62쪽 (2026-12-13 라이브) | US$4.99 | <https://www.amazon.com/dp/B0HTKDMSNT> |
+| *Used iPhone Field Kit* | PDF · 62쪽 (Payhip·Gumroad) — **선착순 30명 결제창 코드 `FIRST99`로 US$0.99**(정가 US$13, 2026-12-15 실측) | US$13 | <https://payhip.com/b/8enUt> |
+| 『중고폰 실전 키트』 | PDF · 62쪽 (Payhip) — **선착순 30명 결제창 코드 `KIT99KR`로 US$0.99**(정가 US$9.99, 2026-12-15 실측) | US$9.99 | <https://payhip.com/b/H8aAS> |
 | 『초설 필사 노트』 | PDF · 30편 필사 | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF · 30 poems | US$3.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF · 100쪽 | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
