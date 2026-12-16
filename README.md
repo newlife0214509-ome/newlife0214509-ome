@@ -121,6 +121,8 @@ The five book pages on the site now end with a shelf of the other books — cove
 | 『초설 필사 노트』 | PDF · 30편 필사 | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF · 30 poems | US$3.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF · 100쪽 | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
+| *Learn Hangul & Color with COU Panda* | Paperback · 100쪽 (2026-12-15 출간 · ASIN B0HW6D8JR5) | US$11.99 | <https://www.amazon.com/dp/B0HW6D8JR5> |
+| *CHOSEOL — Six Poems* | 무료 맛보기 PDF · 9쪽 (시 3편 국문 원문 + 영문 번역) | **무료 ($0)** | <https://gomgomhimusic.gumroad.com/l/choseol-six-poems-free> |
 
 아마존 지은이 페이지가 공개되었습니다 — <https://www.amazon.com/author/myeongeunoh> (팔로우하면 새 책이 나올 때 아마존이 알려 줍니다).
 
