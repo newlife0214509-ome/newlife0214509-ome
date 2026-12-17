@@ -43,7 +43,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
-| Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · **2026-12-13 17:00 ~ 12-18 16:59(KST) 무료(US$0.00)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
+| Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · **2026-12-13 17:00 ~ 12-18 16:59(KST) 무료(US$0.00)** · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $8.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 (심사 중) |
