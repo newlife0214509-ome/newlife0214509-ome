@@ -46,7 +46,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 | Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $8.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
-| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · 2026-12-18 14:50 승인·판매 중 |
+| 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
 | **DRM-free EPUB + PDF · Pay what you want** | **Gumroad · US$1부터 직접 입력(pay what you want)** — Kindle을 쓰지 않는 독자(Apple Books·Google Play·Kobo·PDF)를 위한 판본 · 2026-12-17 KDP Select 독점 안전 조치로 비공개 전환 |
 
 수록 시 세 편(「눈」·「고양이별」·「사랑의 문법」)은 국문·영문 시집 페이지에 전문이 공개되어 있습니다. 인용할 때는 출처를 “오명은, 『초설』”로 적어 주세요.
@@ -74,12 +74,17 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 
 A technical guide to how iPhones fail, and how to decide what to check and when to stop. Six parts, 25 chapters, 308 pages, 50 diagrams, 43 field photographs, 66 working tables and five appendices.
 
-국문 전자책은 2026년 12월 7일 유페이퍼에서 판매를 시작했습니다(EPUB 2.0, DRM 미적용, 9,900원 — [아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489), 유페이퍼 공식 출간일 2026-12-21). 2026년 12월 8일 15,900원에서 9,900원으로 내렸습니다. 종이책(부크크)은 2026년 12월 8일 출판되어 판매 중이고, 영문판은 2026년 12월 9일 아마존에서 판매를 시작했습니다.
+국문 전자책은 2026년 12월 7일 유페이퍼에서 판매를 시작했습니다(EPUB 2.0, DRM 미적용, 9,900원 — [아이폰 수리 엔지니어링 전자책 9,900원](https://loveinus.upaper.kr/content/1233489), 유페이퍼 공식 출간일 2026-12-21). 2026년 12월 8일 15,900원에서 9,900원으로 내렸습니다. 종이책(부크크)은 2026년 12월 8일 출판되어 판매 중이고, 영문판은 2026년 12월 9일 아마존에서 판매를 시작했습니다. 같은 국문 전자책이 2026년 12월 18~19일 교보eBook · 알라딘 eBook · 예스24 eBook에도 상용화되어 각 9,900원(10% 쿠폰 8,910원)에 판매 중입니다.
+
+The same Korean ebook went on sale on Kyobo eBook (18 Dec 2026), Aladin eBook (18 Dec 2026) and Yes24 eBook (19 Dec 2026) at ₩9,900 (10% coupon ₩8,910).
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
 | 종이책 · Korean paperback | **판매 중** · 부크크 POD · A5 308쪽 · 27,000원 · ISBN 979-11-12-39421-7 · 도서번호 718390 · <https://bookk.co.kr/bookStore/6b16740d4d859fcafaa265a8> |
 | 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 9,900원 · 책키 356487 · **판매 중 (2026-12-07)** · <https://loveinus.upaper.kr/content/1233489> |
+| 교보eBook · Kyobo eBook | **상용화 (2026-12-18)** · 9,900원(10% 쿠폰 8,910원) · E000013978345 · UCI 1112611098002480 · <https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013978345> |
+| 알라딘 eBook · Aladin eBook | **상용화 (2026-12-18)** · 9,900원 · 상품 410075850 · <https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410075850> |
+| 예스24 eBook · Yes24 eBook | **상용화 (2026-12-19 10:46)** · 9,900원(10% 쿠폰 8,910원) · 상품 206626498 · <https://www.yes24.com/product/goods/206626498> |
 | 영문판 Kindle · English Kindle | **아마존 판매 중 (2026-12-09)** · $8.99 · ASIN B0HV891G4Q · <https://www.amazon.com/dp/B0HV891G4Q> |
 | 영문판 Paperback · English paperback | **아마존 판매 중 (2026-12-09)** · $15.99 · ISBN 979-8-14935-557-0 · ASIN B0HV8KN116 · <https://www.amazon.com/dp/B0HV8KN116> |
 
@@ -112,7 +117,8 @@ The five book pages on the site now end with a shelf of the other books — cove
 | *CHOSEOL: The First Snow* | Paperback · 178쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$6.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
-| 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
+| 『초설』 | 전자책 · EPUB 2.0 (2026-12-18 승인) | 4,900원 | <https://loveinus.upaper.kr/content/1233232> |
+| 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> · [교보eBook](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013978345) · [알라딘 eBook](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410075850) · [예스24 eBook](https://www.yes24.com/product/goods/206626498) |
 | *iPhone Repair Engineering* | Kindle · 250쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
 | *iPhone Repair Engineering* | Paperback · 250쪽 | US$15.99 | <https://www.amazon.com/dp/B0HV8KN116> |
 | *Used iPhone Field Kit* | Kindle eBook · 62쪽 (2026-12-13 라이브) | US$4.99 | <https://www.amazon.com/dp/B0HTKDMSNT> |
@@ -129,6 +135,8 @@ The five book pages on the site now end with a shelf of the other books — cove
 The Amazon author page is now public — follow it at <https://www.amazon.com/author/myeongeunoh>.
 
 영문 기술서 *iPhone Repair Engineering*은 2026년 12월 9일 아마존에서 판매를 시작했습니다(Kindle $8.99 · Paperback $15.99 — 위 책 선반에 구매 링크). 2026년 12월 13일에는 중고 아이폰 직거래 현장 안내서 *Used iPhone Field Kit*의 Kindle판이 아마존 Kindle Store에 올라왔습니다(출시 당일 US$7.99에서 US$4.99로 인하 · ASIN B0HTKDMSNT). 국문 시집 종이책은 12월 11일부터 부크크에서 판매 중이고, 국문 전자책도 2026년 12월 18일 14:50 승인되어 유페이퍼에서 판매 중입니다.
+
+Korean ebooks are also sold through Upaper (12 titles: the two books above, the transcription notebook, and nine COU Hangul workbooks).
 
 The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$8.99, paperback US$15.99 — both links in the shelf above). The Kindle edition of the used-iPhone field guide *Used iPhone Field Kit* went live in the Amazon Kindle Store on 13 December 2026 at US$7.99 and was cut to **US$4.99** the same day (ASIN B0HTKDMSNT). The Korean paperback of *Choseol* has been on sale at Bookk since 11 December 2026, and the Korean eBook was approved at Upaper on 18 December 2026 and is on sale.
 
