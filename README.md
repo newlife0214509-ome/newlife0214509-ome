@@ -181,6 +181,24 @@ Payhip에는 12종 모두 라이브, Gumroad에는 10종이 라이브이며 겨�
 - 이쪽 브라우저 실측 2026-12-19 21:10 KST. 가격·코드는 Payhip 상품 페이지 표시 기준입니다.
 
 
+## 야간 S·A·B 실유입 집중 배포 7건 (2026-12-19 23:16)
+
+2026-12-19 밤 `@ome5` 비서가 실유입 채널에 집중 배포한 7건입니다(이쪽 비로그인 curl 2026-12-19 23:17~23:25 KST 전부 200 재확인).
+
+| 채널 / Channel | 내용 / What | 링크 / Link |
+|---|---|---|
+| Pinterest · 맥북·아이패드 키트 | 「The 30-second check before you buy a used MacBook or iPad: Activation Lock · MDM · stain gate」 · 보드 Used iPhone buying tips → Payhip l27Wb (US$1.99 · 11 checks · 18-page PDF EN·KR) | <https://www.pinterest.com/pin/286823070015436159/> |
+| Pinterest · 쿠우 올인원 메가 번들 | 「Cou Panda All-in-One Mega Bundle: 2027 Digital Planner Coloring & Hangul Sampler 3 Sticker Packs (96 PNGs)」 → payhip.com/b/1quLU (US$9.99 · `MEGA399` → US$3.99) | <https://www.pinterest.com/pin/286823070015436179/> |
+| Pinterest · 쿠우 배경화면 30종 | 「Cou Panda Aesthetic Wallpapers: 30-Pack for iPhone iPad & Desktop 4K」 → payhip.com/b/E76AB (US$2.99 · `WALL99` → US$0.99) | <https://www.pinterest.com/pin/286823070015436209/> |
+| Pinterest · 초설 OST 상업용 BGM | 「Commercial BGM for YouTube and Reels: 9 cinematic Korean ballads · US$4.99 with code BGM499」 → payhip.com/b/RKDTX (정가 US$9.99 · `BGM499` → US$4.99) | <https://www.pinterest.com/pin/286823070015436241/> |
+| note.com 제7기사 (일본어) | 「クウの2027年手帳ができました。56ページのデジタルプランナーと壁紙30枚・オールインワンセットの使い方」 · 2026-12-19 21:13 발행 | <https://note.com/gomgomhi/n/n00d44e4e90a9> |
+| dev.to · 맥북·아이패드 점검 | 「Activation Lock · MDM · stain gate: the 30-second check before you buy a used MacBook or iPad」 · 2026-12-19 21:16 KST · 태그 ipad · security · hardware · tutorial | <https://dev.to/gomgomhi/activation-lock-mdm-stain-gate-the-30-second-check-before-you-buy-a-used-macbook-or-ipad-1em6> |
+| dev.to · B2B 대량 검수·택배수리 | 「Fifteen years in phone distribution: the bulk used-phone intake standard at a Cheonan and Asan repair counter」 · 2026-12-19 21:19 KST · 태그 iphone · hardware · startup · buildinpublic | <https://dev.to/gomgomhi/fifteen-years-in-phone-distribution-the-bulk-used-phone-intake-standard-at-a-cheonan-and-asan-2bf6> |
+
+- 초설 OST: Commercial Creator BGM Pack · Payhip <https://payhip.com/b/RKDTX> · 9곡 31:59 · MP3 320 kbps · 정가 US$9.99 · `BGM499` → US$4.99(선착순 100명) · 상업용 라이선스(ZIP 3파트 + LICENSE.pdf · LICENSE.txt · README.txt)
+- 공식 사이트: <https://newlife0214509-ome.github.io/channels.html#sab-night-1219-2316> · <https://newlife0214509-ome.github.io/cou-stickers.html#cou-pins-1219-2316> · <https://newlife0214509-ome.github.io/book-choseol.html#ost-bgm-1219> · <https://newlife0214509-ome.github.io/en-choseol.html#ost-bgm-1219>
+
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
