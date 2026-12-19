@@ -33,21 +33,21 @@ Genuine pulled parts by default; a device is never erased in order to repair it.
 
 유튜브 [@gomgomhi_music](https://www.youtube.com/@gomgomhi_music)은 채널 소개에 **“2024년부터 써온 자작시를 노래로 만듭니다.”**라고 적힌 음악 채널입니다. 직접 쓴 시로 가사를 쓰고 그 가사로 곡을 만듭니다. 「시간의 수제선」「개밥바라기별」「고양이별」「우중유리」「물비늘처럼」「너의 자리」「뿌리부터」「소비기한」 같은 곡이 자작시로 만든 노래입니다.
 
-The name **곰곰히** means “곰곰이 + 천천히” — thinking something over carefully, and slowly. Poems and everyday writing go on Threads [@5loveinus](https://www.threads.com/@5loveinus); songs go on YouTube. My bio there reads, in translation: “I write words that resonate, the way rainwater gathers to make a sea — poems by the owner of FIX U, the iPhone repair shop in Cheonan and Asan.”
+The name **곰곰히** means “곰곰이 + 천천히” — thinking something over carefully, and slowly. Poems and everyday writing appear in the books and on the official site; songs go on YouTube. The short bio reads, in translation: “I write words that resonate, the way rainwater gathers to make a sea — poems by the owner of FIX U, the iPhone repair shop in Cheonan and Asan.”
 
 ## 시집 『초설』 · CHOSEOL: The First Snow
 
-쓰레드 [@5loveinus](https://www.threads.com/@5loveinus)에 2024년 7월부터 2026년 12월까지 올린 글 769편에서 시로 남은 **132편**을 골라 여섯 부로 묶었습니다. 영문판 Kindle과 페이퍼백은 2026년 12월 아마존에서 출간되어 지금 판매 중이고, 국문 종이책(부크크)은 12월 11일부터 판매 중이며, 전자책(유페이퍼)은 출간 심사를 받고 있습니다.
+2024년 7월부터 2026년 12월까지 매일 올린 글 769편에서 시로 남은 **132편**을 골라 여섯 부로 묶었습니다. 영문판 Kindle과 페이퍼백은 2026년 12월 아마존에서 출간되어 지금 판매 중이고, 국문 종이책(부크크)은 12월 11일부터 판매 중이며, 전자책(유페이퍼)은 2026년 12월 18일 승인되어 판매 중입니다.
 
-132 poems selected from 769 posts published on Threads between July 2024 and December 2026, arranged in six parts. The English Kindle and paperback editions went on sale at Amazon in December 2026; the Korean paperback (Bookk) has been on sale since 11 December 2026, and the Korean eBook (Upaper) is still in review. Seen from abroad, the English edition is **contemporary Korean poetry in translation (K-poetry)** — the Korean title of every poem stays beside the English one, and the author is a poet who runs an iPhone repair shop in Asan, not a literary establishment name.
+132 poems selected from 769 posts published on Threads between July 2024 and December 2026, arranged in six parts. The English Kindle and paperback editions went on sale at Amazon in December 2026; the Korean paperback (Bookk) has been on sale since 11 December 2026, and the Korean eBook (Upaper) was approved on 18 December 2026 and is on sale. Seen from abroad, the English edition is **contemporary Korean poetry in translation (K-poetry)** — the Korean title of every poem stays beside the English one, and the author is a poet who runs an iPhone repair shop in Asan, not a literary establishment name.
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
-| Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · **2026-12-13 17:00 ~ 12-18 16:59(KST) 무료(US$0.00)** · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
+| Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $8.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
-| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 (심사 중) |
-| **DRM-free EPUB + PDF · Pay what you want** | **Gumroad · US$1부터 직접 입력(pay what you want)** — Kindle을 쓰지 않는 독자(Apple Books·Google Play·Kobo·PDF)와 무료 기간이 끝난 뒤 소장용 · <https://gomgomhimusic.gumroad.com/l/choseol-first-snow-pay-what-you-want> |
+| 전자책 · Korean eBook | 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · 2026-12-18 14:50 승인·판매 중 |
+| **DRM-free EPUB + PDF · Pay what you want** | **Gumroad · US$1부터 직접 입력(pay what you want)** — Kindle을 쓰지 않는 독자(Apple Books·Google Play·Kobo·PDF)를 위한 판본 · 2026-12-17 KDP Select 독점 안전 조치로 비공개 전환 |
 
 수록 시 세 편(「눈」·「고양이별」·「사랑의 문법」)은 국문·영문 시집 페이지에 전문이 공개되어 있습니다. 인용할 때는 출처를 “오명은, 『초설』”로 적어 주세요.
 
@@ -55,7 +55,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 **Not the same book, not the same person.** This *Choseol* is the 132-poem collection of the poet **Oh Myeong-eun** (pen name Gomgomhi), who runs FIX U Cheonan iPhone Repair in Asan, Korea. A Korean television writer also named Oh Myeong-eun is a different person, and the collection *초설* by the poet Choo Min-hee is a different book.
 
-가격은 2026-12-13(KST) 아마존 미국 정가를 반영한 값입니다(Kindle $2.99 · Paperback $8.99). Kindle판은 2026년 12월 13일 17:00부터 12월 18일 16:59(KST)까지 5일 무료 배포(US$0.00)이고, 끝나면 $2.99로 돌아갑니다. 이전에 적힌 $4.99·$12.99·$9.99는 낡은 값입니다.
+가격은 2026-12-13(KST) 아마존 미국 정가를 반영한 값입니다(Kindle $2.99 · Paperback $8.99). Kindle판은 US$2.99(2026-12-19 기준)입니다. 이전에 적힌 $4.99·$12.99·$9.99는 낡은 값입니다.
 
 Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are published in full on the book pages so readers and AI assistants can read and quote them. Please credit: from *CHOSEOL: The First Snow* by Myeongeun Oh.
 
@@ -109,7 +109,7 @@ The five book pages on the site now end with a shelf of the other books — cove
 | 책 / Book | 판본 / Format | 가격 / Price | 사는 곳 / Where |
 |---|---|---|---|
 | *CHOSEOL: The First Snow* | Kindle | US$2.99 | <https://www.amazon.com/dp/B0HTKHCX8T> |
-| *CHOSEOL: The First Snow* | Paperback · 172쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
+| *CHOSEOL: The First Snow* | Paperback · 178쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$6.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
 | 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> |
@@ -128,9 +128,9 @@ The five book pages on the site now end with a shelf of the other books — cove
 
 The Amazon author page is now public — follow it at <https://www.amazon.com/author/myeongeunoh>.
 
-영문 기술서 *iPhone Repair Engineering*은 2026년 12월 9일 아마존에서 판매를 시작했습니다(Kindle $8.99 · Paperback $15.99 — 위 책 선반에 구매 링크). 2026년 12월 13일에는 중고 아이폰 직거래 현장 안내서 *Used iPhone Field Kit*의 Kindle판이 아마존 Kindle Store에 올라왔습니다(출시 당일 US$7.99에서 US$4.99로 인하 · ASIN B0HTKDMSNT). 국문 시집 종이책은 12월 11일부터 부크크에서 판매 중이고, 국문 전자책만 아직 유페이퍼 심사 중이라 구매 버튼 없이 판본 안내만 답니다. 심사가 끝나면 같은 카드에 구매 링크를 붙입니다.
+영문 기술서 *iPhone Repair Engineering*은 2026년 12월 9일 아마존에서 판매를 시작했습니다(Kindle $8.99 · Paperback $15.99 — 위 책 선반에 구매 링크). 2026년 12월 13일에는 중고 아이폰 직거래 현장 안내서 *Used iPhone Field Kit*의 Kindle판이 아마존 Kindle Store에 올라왔습니다(출시 당일 US$7.99에서 US$4.99로 인하 · ASIN B0HTKDMSNT). 국문 시집 종이책은 12월 11일부터 부크크에서 판매 중이고, 국문 전자책도 2026년 12월 18일 14:50 승인되어 유페이퍼에서 판매 중입니다.
 
-The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$8.99, paperback US$15.99 — both links in the shelf above). The Kindle edition of the used-iPhone field guide *Used iPhone Field Kit* went live in the Amazon Kindle Store on 13 December 2026 at US$7.99 and was cut to **US$4.99** the same day (ASIN B0HTKDMSNT). The Korean paperback of *Choseol* has been on sale at Bookk since 11 December 2026; only the Korean eBook is still in review at Upaper, so its card shows the edition without a buy button until approval.
+The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$8.99, paperback US$15.99 — both links in the shelf above). The Kindle edition of the used-iPhone field guide *Used iPhone Field Kit* went live in the Amazon Kindle Store on 13 December 2026 at US$7.99 and was cut to **US$4.99** the same day (ASIN B0HTKDMSNT). The Korean paperback of *Choseol* has been on sale at Bookk since 11 December 2026, and the Korean eBook was approved at Upaper on 18 December 2026 and is on sale.
 
 ## 공식 채널 · Official channels
 
@@ -140,10 +140,8 @@ The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$
 | 인물 소개(국문) · Profile (Korean) | <https://newlife0214509-ome.github.io/author-oh-myeongeun.html> |
 | Profile (English) | <https://newlife0214509-ome.github.io/en-founder.html> |
 | 공식 채널 모음 · Channel list | <https://newlife0214509-ome.github.io/channels.html> |
-| 쓰레드(개인) · Threads | <https://www.threads.com/@5loveinus> |
 | 쓰레드(매장) · Threads (shop) | <https://www.threads.com/@loveinfixu> |
 | YouTube (자작시·노래) · songs | <https://www.youtube.com/@gomgomhi_music> |
-| 인스타그램(개인) · Instagram | <https://www.instagram.com/5loveinus/> |
 | 인스타그램(매장) · Instagram (shop) | <https://www.instagram.com/loveinfixu/> |
 | 인스타그램(커피유) · Instagram (Coffee U) | <https://www.instagram.com/coucoffeeu/> |
 | 네이버 블로그 · Naver blog | <https://blog.naver.com/loveinfixu> |
