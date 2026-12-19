@@ -163,6 +163,24 @@ Twelve digital sticker packs built on COU Panda: the 38-sticker Digital Sticker 
 
 Payhip에는 12종 모두 라이브, Gumroad에는 10종이 라이브이며 겨울·군대 2종은 2026-12-20 12:10·12:15 KST 자동 출간 예약입니다. 같은 16종 에디션 11종은 2026-12-19 LINE 크리에이터스 마켓 스티커샵 심사를 요청해 심사 중(審査待ち)입니다. 공식 쇼케이스: <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs>
 
+## 쿠우 디지털 팩 신규 · 픽스유 감별 체크리스트 · Redbubble (2026-12-19)
+
+2026년 12월 19일 저녁 Payhip에 새로 올라온 쿠우 디지털 상품 세 가지와 픽스유 중고폰·중고 맥북 감별 체크리스트 두 종입니다. 크몽 심사요청 두 건과 Redbubble 계정 심사도 함께 진행 중입니다.
+
+| 상품 / Product | 내용 / What's inside | 가격 · 코드 / Price · code | 구매 / Buy |
+|---|---|---|---|
+| 쿠우 올인원 메가 번들 · Cou Panda All-in-One Mega Bundle | 56쪽 하이퍼링크 2027 플래너 + 데코 스티커 24종(48 PNG) + 22쪽 색칠·한글 샘플북 + 테마 스티커 3팩(96 PNG) · ZIP 17.5MB · 스티커 72종 144 PNG | US$9.99 · `MEGA399` → US$3.99 | [Payhip](https://payhip.com/b/1quLU) |
+| 쿠우 배경화면 30종 팩 · Cou Panda Aesthetic Wallpapers 30-Pack | iPhone 1290×2796 10장 · iPad 2048×2732 10장 · 데스크톱 4K 3840×2160 10장 · ZIP 16MB | US$2.99 · `WALL99` → US$0.99 | [Payhip](https://payhip.com/b/E76AB) |
+| 2027 쿠우 판다 디지털 플래너 & 시 다이어리 · 2027 Cou Panda Digital Planner & Poem Diary | 56쪽 A4 하이퍼링크 플래너(링크 643개) + 데코 스티커 24종 · ZIP 9MB | US$6.99 · `PLAN2027` → US$2.99 | [Payhip](https://payhip.com/b/w6rWK) |
+| 중고 아이폰 30초 불량 감별 체크리스트 · Used iPhone 30-Second Defect Check | 국·영문 12쪽 PDF + 노션 템플릿 + 24열 CSV 트래커 · ZIP 439KB | US$3.99 · `CHECK99` → US$0.99 | [Payhip](https://payhip.com/b/SE69R) |
+| 중고 맥북·아이패드 불량 감별 키트 · MacBook & iPad Used Buyer Field Kit | 국·영문 18쪽 PDF + 노션 DB + CSV 트래커 · 점검 11 · 빨간불 10 · ZIP 831KB | US$1.99 | [Payhip](https://payhip.com/b/l27Wb) |
+
+- 크몽 심사요청 2건(2026-12-19 · 0원 심사요청 · 영업일 7일 이내 · 승인 전 비공개): `#952958` 『픽스유 중고 아이폰 30초 불량 감별 체크리스트』 15,000원 · `#953315` 『중고 맥북·아이패드 불량 감별 키트』 19,000원
+- Redbubble · gomgomhi 샵 <https://gomgomhi.redbubble.com>: 쿠우 무재고 굿즈 10종 업로드(PayPal 연결 · 휴대폰 인증 완료). 계정 분류 심사(최대 영업일 5일) 중이라 아직 샵에 보이지 않습니다.
+- 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html#cou-digital-packs-1219> · <https://newlife0214509-ome.github.io/books.html#cou-digital-packs-1219> · <https://newlife0214509-ome.github.io/en-books.html#cou-digital-packs-1219>
+- 이쪽 브라우저 실측 2026-12-19 21:10 KST. 가격·코드는 Payhip 상품 페이지 표시 기준입니다.
+
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
