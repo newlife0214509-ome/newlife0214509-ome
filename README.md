@@ -140,6 +140,29 @@ Korean ebooks are also sold through Upaper (12 titles: the two books above, the 
 
 The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$8.99, paperback US$15.99 — both links in the shelf above). The Kindle edition of the used-iPhone field guide *Used iPhone Field Kit* went live in the Amazon Kindle Store on 13 December 2026 at US$7.99 and was cut to **US$4.99** the same day (ASIN B0HTKDMSNT). The Korean paperback of *Choseol* has been on sale at Bookk since 11 December 2026, and the Korean eBook was approved at Upaper on 18 December 2026 and is on sale.
 
+## 쿠우 디지털 스티커팩 · COU Panda digital sticker packs (2026-12-19)
+
+판다 캐릭터 **쿠우(COU Panda)**의 AI 일러스트를 굿노트·아이패드·메신저용 투명 PNG 스티커로 묶었습니다. 38종 기본팩 1종과 절기·테마 16종 에디션 11종(크리스마스 · 오쇼가쓰 · 회사생활·야근·화장실 · 편의점·일상 · 춘절·설 · 추석 한가위 · 봄·벚꽃 피크닉 · 여름·바다 바캉스 · 가을·단풍·독서 · 겨울·눈·온천·힐링 · 군대·충성) — 모두 **US$2.99**, 결제 화면에 런칭 코드를 넣으면 **US$0.99**(선착순 100명). 1024×1024 px 투명 PNG(300 dpi)와 512 px 흰 테두리 다이컷 세트를 ZIP 하나로 담았고, 스티커에 글자가 없어 모든 언어권에서 쓸 수 있습니다(그림은 AI 생성).
+
+Twelve digital sticker packs built on COU Panda: the 38-sticker Digital Sticker Pack plus eleven 16-sticker editions — Christmas, Oshogatsu, Office & Toilet reactions, Convenience Store & Daily, Lunar New Year & Seollal, Chuseok, Spring Sakura Picnic, Summer Beach & Fireworks, Autumn Maple & Reading, Winter Snow & Onsen and Military & Salute. US$2.99 each; the launch code at checkout takes it to US$0.99 (first 100 orders). 1024 px transparent PNG stickers with a 512 px white-border die-cut set, no text on the stickers, AI-generated art.
+
+| 스티커팩 / Pack | Payhip · Gumroad | 런칭 코드 / Code |
+|---|---|---|
+| 쿠우 38종 · Digital Sticker Pack (38) | [Payhip](https://payhip.com/b/snRYM) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-digital-sticker-pack) | `STICKER99` → US$0.99 |
+| 크리스마스 16종 · Christmas | [Payhip](https://payhip.com/b/JUiy1) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-christmas-sticker-pack) | `XMAS99` → US$0.99 |
+| 오쇼가쓰(일본 신년) 16종 · Oshogatsu | [Payhip](https://payhip.com/b/HMI8Q) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-oshogatsu-sticker-pack) | `NEWYEAR99` → US$0.99 |
+| 회사생활·야근·화장실 16종 · Office & Toilet Reaction | [Payhip](https://payhip.com/b/4Mu39) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-office-reaction-sticker-pack) | `OFFICE99` → US$0.99 |
+| 편의점·일상 16종 · Convenience Store & Daily | [Payhip](https://payhip.com/b/f6TJe) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-convenience-daily-sticker-pack) | `DAILY99` → US$0.99 |
+| 춘절·설 16종 · Lunar New Year & Seollal | [Payhip](https://payhip.com/b/ZCl8B) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-lunar-new-year-sticker-pack) | `LUNAR99` → US$0.99 |
+| 추석 한가위 16종 · Chuseok | [Payhip](https://payhip.com/b/1EF3m) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-chuseok-sticker-pack) | `MOON99` → US$0.99 |
+| 봄·벚꽃 피크닉 16종 · Spring & Sakura Picnic | [Payhip](https://payhip.com/b/3a7Uf) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-spring-sakura-picnic-sticker-pack) | `SPRING99` → US$0.99 |
+| 여름·바다 바캉스 16종 · Summer & Beach Vacation | [Payhip](https://payhip.com/b/A6spm) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-summer-beach-fireworks-sticker-pack) | `SUMMER99` → US$0.99 |
+| 가을·단풍·독서 16종 · Autumn Maple & Reading | [Payhip](https://payhip.com/b/QIR8P) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-autumn-maple-reading-sticker-pack) | `AUTUMN99` → US$0.99 |
+| 겨울·눈·온천·힐링 16종 · Winter Snow & Onsen | [Payhip](https://payhip.com/b/AptBj) · Gumroad 2026-12-20 12:10 KST 예약 | `WINTER99` → US$0.99 |
+| 군대·충성 16종 · Military & Salute | [Payhip](https://payhip.com/b/9JMaV) · Gumroad 2026-12-20 12:15 KST 예약 | `MILITARY99` → US$0.99 |
+
+Payhip에는 12종 모두 라이브, Gumroad에는 10종이 라이브이며 겨울·군대 2종은 2026-12-20 12:10·12:15 KST 자동 출간 예약입니다. 같은 16종 에디션 11종은 2026-12-19 LINE 크리에이터스 마켓 스티커샵 심사를 요청해 심사 중(審査待ち)입니다. 공식 쇼케이스: <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs>
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
