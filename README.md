@@ -199,6 +199,27 @@ Payhip에는 12종 모두 라이브, Gumroad에는 10종이 라이브이며 겨�
 - 공식 사이트: <https://newlife0214509-ome.github.io/channels.html#sab-night-1219-2316> · <https://newlife0214509-ome.github.io/cou-stickers.html#cou-pins-1219-2316> · <https://newlife0214509-ome.github.io/book-choseol.html#ost-bgm-1219> · <https://newlife0214509-ome.github.io/en-choseol.html#ost-bgm-1219>
 
 
+## 야간 피크타임 S·A·B 6건 · 서평 채널 · 베트남 교실 팩 (2026-12-19 23:55 · 2026-12-20 00:27)
+
+2026-12-19 밤부터 자정을 넘겨 `@ome5` 비서가 올린 S·A·B 6건과 서평·작가 채널 3곳, 새로 만든 베트남 교사용 교실 라이선스 패키지입니다(이쪽 비로그인 curl 2026-12-20 04:02 KST · 브라우저 04:03 KST 확인).
+
+| 채널 / Channel | 내용 / What | 링크 / Link |
+|---|---|---|
+| Pinterest · CHOSEOL 킨들 2관왕 + Early Shelf 무료 리뷰 | 「Number one in Asian Poetry: a free review copy of CHOSEOL is open on The Early Shelf」 · 보드 Korean Poetry Books → amazon.com/dp/B0HTKHCX8T | <https://www.pinterest.com/pin/286823070015438001/> |
+| Pinterest · 쿠우 춘절·설 | 「Cou Panda Lunar New Year and Seollal sticker pack: 16 kawaii PNGs for US$0.99 with code LUNAR99」 → payhip.com/b/ZCl8B | <https://www.pinterest.com/pin/286823070015438041/> |
+| Pinterest · 쿠우 군대·충성 | 「Cou Panda Military and Salute sticker pack: 16 pastel army PNGs for US$0.99 with code MILITARY99」 → payhip.com/b/9JMaV | <https://www.pinterest.com/pin/286823070015438079/> |
+| Pinterest · 쿠우 추석 한가위 | 「Cou Panda Chuseok and Hangawi sticker pack: 16 harvest moon PNGs for US$0.99 with code MOON99」 → payhip.com/b/1EF3m | <https://www.pinterest.com/pin/286823070015438125/> |
+| note.com 제8기사 (일본어) | 「明日12月20日9時5分。『初雪』132篇のなかから二篇と『初雪 OST』と東京・京都のクウのステッカー」 · 2026-12-19 23:43 KST | <https://note.com/gomgomhi/n/n35f292c4c3de> |
+| dev.to · 배터리 성능 85%와 사이클 수 | 「iPhone and MacBook Battery Health vs Cycle Count: Why 85% Health Still Shuts Down Under Load」 · 2026-12-19 23:52 KST · 태그 iphone · macbook · battery · hardware | <https://dev.to/gomgomhi/iphone-and-macbook-battery-health-vs-cycle-count-why-85-health-still-shuts-down-under-load-5f32> |
+| BookBub 무료 작가 프로필 | Myeongeun Oh · 도서 3종 연결 · Pending Approval (최대 1주) | (승인 후 공개) |
+| BookSirens 무료 영구 DIY 플랜 | 『CHOSEOL』 20부 무료 ARC 캠페인 제출 완료 (24시간 내 처리) | (제출 완료) |
+| The Early Shelf · CHOSEOL | CHOSEOL: The First Snow · 0 of 20 spots claimed · 20 left · Review by 19 Mar 2027 | <https://theearlyshelf.com/book/choseol-the-first-snow-9mum> |
+
+**쿠우 한글 워크시트 교실 라이선스 패키지 · 베트남어판** · Cou Panda Hangul Classroom Pack | 42p Student Worksheets + Teacher Guide | Vietnamese Edition · 42쪽 A4(학생용 32쪽 + 교사용·정답 10쪽) · 무료 5쪽 샘플 · 교실 라이선스 포함 · Payhip <https://payhip.com/b/wmyIf> · 정가 US$14.99 · 런칭 코드 `VNCLASS99` → **US$9.99**(선착순 100명) · ZIP 3MB.
+
+- 공식 사이트: <https://newlife0214509-ome.github.io/channels.html#sab-night-1219-2355> · <https://newlife0214509-ome.github.io/cou-stickers.html#cou-pins-1219-2355> · <https://newlife0214509-ome.github.io/books.html#cou-vn-classroom-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-vn-classroom-1220>
+
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
