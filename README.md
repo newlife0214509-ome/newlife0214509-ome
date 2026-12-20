@@ -410,6 +410,26 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#cou-sticker-reviews-1219>
 
+## 스티커 심사 현황 (2026-12-20 21:30) — Stipop 45팩 Reviewing(정지 41 + 애니메이션 4 · 43~45차 31685·31696·31704 추가) · OGQ Vol.1~30 심사중 30팩(720종 · 반려 0건)
+
+2026-12-20 21:30 누락·구멍 회차에서 Stipop 애니메이션 스티커 3팩(43~45차 · Paid US$1.99 · Reviewing) 심사 제출분과, OGQ 마켓 Vol.28~30 애니메이션 3종(회원님 20:05 KST PC 업로드 완료)을 공식 사이트·프로필에 동기화했습니다.
+
+**Stipop Studio — 45팩 Reviewing (정지 41 + 애니메이션 4 · 승인 0)**
+
+- 43차 **31685** Cou Sprout Reaction Anim (Animated GIF 16종 · Paid US$1.99 · English · 20:00 KST)
+- 44차 **31696** Cou Sprout Romance Anim (Animated GIF 16종 · Paid US$1.99 · English · 20:09 KST)
+- 45차 **31704** Cou Sprout Greeting Anim (Animated GIF 16종 · Paid US$1.99 · English · 20:17 KST)
+- 기존 42팩 목록에 애니메이션 1호 30373 Cou Panda Animated Everyday(GIF 16 · US$1.99)가 이미 포함되어 있어, 3팩 추가 후 총 45팩(정지 41 + 애니메이션 4)입니다.
+
+**NAVER OGQ Market — Vol.1~30 발송·업로드 완료 · 심사중 30팩 (각 24종 · 누적 720종 · 반려 0건 · 승인 0)**
+
+- Vol.28 새싹 쿠우 일상·리액션 애니메이션 24종 · 19:41 KST · fulab@naver.com INBOX uid 2117
+- Vol.29 새싹 쿠우 심쿵·로맨스 애니메이션 24종 · 19:43 KST · INBOX uid 2118
+- Vol.30 새싹 쿠우 인사·굿모닝·굿나잇 애니메이션 24종 · 19:46 KST · INBOX uid 2120
+- 회원님이 20:05 KST PC에서 OGQ 마켓에 업로드 완료 → 정지 27팩 + 애니메이션 3팩 = 30팩(720종) 심사중 · 반려 0건
+
+- 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#cou-sticker-reviews-1219>
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
