@@ -391,6 +391,25 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#cou-sticker-reviews-1219> · <https://newlife0214509-ome.github.io/feed.xml>
 
+## 스티커 심사 현황 (2026-12-20 17:40) — Stipop 42팩 Reviewing(36~42차 7팩 추가 · 31370·31383 보충)
+
+2026-12-20 17:40 회차에서 Stipop 36~42차 제출분(7팩)을 공식 사이트·프로필에 동기화했습니다. 목록에 빠져 있던 21차 31370 · 22차 31383도 함께 보충해 42개 Pack ID를 모두 표기합니다.
+
+**Stipop Studio — 42팩 Reviewing (각 16종 700×700 PNG · Paid US$0.99 · English · 승인 0)**
+
+- 36차 **31529** Cou Sprout Yes, No & Okay (Yes·No·Okay 리액션 · 16:34 KST)
+- 37차 **31538** Cou Sprout Sorry & Apology (미안해·사과 · 16:43 KST)
+- 38차 **31546** Cou Sprout Angry & Grumpy (삐짐·화남 · 16:53 KST)
+- 39차 **31556** Cou Sprout Crying & Emotional (오열·눈물 · 17:04 KST)
+- 40차 **31564** Cou Sprout Sleepy & Good Night (굿모닝·굿나잇 · 17:13 KST)
+- 41차 **31571** Cou Sprout Shy & Thank You (수줍·고마워 · 17:22 KST)
+- 42차 **31578** Cou Sprout Stock & Crypto (주식·코인 · 17:32 KST)
+- 목록 보충: 21차 **31370** Cou Sprout Pet Butler (반려동물 집사 · 13:56 KST) · 22차 **31383** Cou Sprout Deep Sleep Calm (힐링·딥슬립 · 14:05 KST)
+
+**NAVER OGQ Market — Vol.1~27 발송 완료 (각 24종 · 누적 648종) · 승인된 팩 0**
+
+- 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#cou-sticker-reviews-1219>
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
