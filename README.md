@@ -368,6 +368,29 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs-1220> · <https://newlife0214509-ome.github.io/channels.html#sab-1220-morning>
 
+## 스티커 심사 현황 (2026-12-20 16:30) — Stipop 35팩 Reviewing · OGQ Vol.1~27 발송 완료(누적 648종) · feed.xml·교차 CTA 보강
+
+2026-12-20 16:30 누락·구멍 회차에서 Stipop 31~35차 제출분과 OGQ Vol.27 발송분을 공식 사이트·프로필에 동기화했습니다.
+
+**Stipop Studio — 35팩 Reviewing (각 16종 700×700 PNG · Paid US$0.99 · English · 승인 0)**
+
+- 31차 **31480** Cou Sprout Flight & Duty Free (해외여행·공항 · 15:37 KST)
+- 32차 **31487** Cou Sprout Church & Blessing (교회·기독교 안부 · 15:45 KST)
+- 33차 **31499** Cou Sprout Catholic & Rosary (성당·묵주 · 16:01 KST)
+- 34차 **31508** Cou Sprout Temple & Lotus (사찰·연꽃 · 16:11 KST)
+- 35차 **31517** Cou Sprout Peace & Comfort (평화·안부 · 16:21 KST)
+
+**NAVER OGQ Market — Vol.1~27 발송 완료 (각 24종 · 누적 648종)**
+
+- Vol.27 성당·사찰·평화 24종(성당 8 · 사찰 8 · 평화 안부 8) · 2026-12-20 15:40 KST 발송 · fulab@naver.com INBOX uid 2116 · 승인된 팩 0
+
+**feed.xml · 교차 추천 CTA 보강**
+
+- feed.xml RSS item 11건 추가(lastBuildDate 2026-12-20 16:40 KST): KDP Live 3종(初雪 B0HV2Z85FP · MacBook & iPad Used Buyer Field Kit B0HTQT9R3Y · Hangul Warm-Ups B0HWZNKHXS) · Gumroad 신작 8종(WALL99 · CHECK99 · VNCLASS99 · PLAN2027 · MILITARY99 · MEGA399 · BGM499 · WINTER99)
+- 교차 추천 CTA: book-choseol·en-choseol 일본어판 初雪(B0HV2Z85FP) · book-iphone-repair MacBook Field Kit Kindle(B0HTQT9R3Y)+Gumroad CHECK99 · en-iphone-repair(B0HTQT9R3Y) · hanok-mornings·en-hanok-mornings Hangul Warm-Ups(B0HWZNKHXS)
+
+- 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#cou-sticker-reviews-1219> · <https://newlife0214509-ome.github.io/feed.xml>
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
