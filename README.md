@@ -45,6 +45,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 |---|---|
 | Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $8.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
+| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · ¥680 · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099) |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
 | **DRM-free EPUB + PDF · Pay what you want** | **Gumroad · US$1부터 직접 입력(pay what you want)** — Kindle을 쓰지 않는 독자(Apple Books·Google Play·Kobo·PDF)를 위한 판본 · 2026-12-17 KDP Select 독점 안전 조치로 비공개 전환 |
@@ -252,6 +253,31 @@ Payhip에는 12종 모두 라이브, Gumroad에는 10종이 라이브이며 겨�
 - MacBook & iPad Used Buyer Field Kit · Kindle eBook · **$3.99** · 70% 인세 $2.77 · KDP Select 미가입(비독점) · Title ID `A2RR7445OEFFK0`
 - Hangul Warm-Ups · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · **$12.99** · 60% 인세 $4.95 · Title ID `0796NTK99EQ`
 - K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99** · 60% 인세 $4.95 · Title ID `85K9AQNCX11`
+
+- 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html#cou> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#sab-1220-morning> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs-1220>
+
+## KDP Live 2종 · Payhip 3종 · 스티커 현황 (2026-12-20 11:55)
+
+2026-12-20 오전~오후 새로 확정된 Amazon KDP 라이브 2종, Payhip에 새로 라이브된 쿠우 스티커팩 3종, 스티커·이모티콘 심사 현황입니다(이쪽 reader 11:55 KST 200 · KDP 자동메일 11:12:45·11:42:45 KST 확인 · 주간 출간 한도 100% 소진).
+
+**KDP Live 2종 · In review 2종**
+
+- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp **¥680** · 70% 인세 · **KDP Select 등록 확정** · **Live** (2026-12-20 11:12:45 KST KDP 「Your book is available in the Kindle Store!」 메일 · Naver Mail uid 2099) · Title ID `A3M06XH7ATK2IU`
+- MacBook & iPad Used Buyer Field Kit · Kindle eBook · **$3.99** · 70% 인세 $2.77 · KDP Select 미가입(비독점) · **Live** (2026-12-20 11:42:45 KST KDP 메일 · Naver Mail uid 2102) · Title ID `A2RR7445OEFFK0`
+- Hangul Warm-Ups · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · **$12.99** · 60% 인세 $4.95 · In review · Title ID `0796NTK99EQ`
+- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99** · 60% 인세 $4.95 · In review · Title ID `85K9AQNCX11`
+
+| 스티커팩 / Pack | 가격 · 런칭 코드 / Price · launch code | 링크 / Link |
+|---|---|---|
+| 멕시코 타코·마리아치·피에스타 16종 (Cou Panda Mexico Taco Mariachi and Fiesta Edition) | `MEXICO99` → US$0.99 | <https://payhip.com/b/XC6VB> |
+| 새싹 쿠우 글로벌 유머·텐션 폭발 16종 (Cou Sprout: Global Humor &amp; High-Tension Reaction) | `HUMOR99` → US$0.99 | <https://payhip.com/b/lhRuK> |
+| 쿠우 203040 남성·회식·헬스·아재개그 16종 (Cou Panda 203040 Men's Hoesik Gym &amp; Dad Joke) | `MEN99` → US$0.99 | <https://payhip.com/b/uqTjQ> |
+
+**스티커·이모티콘 심사 현황 (2026-12-20 11:55 기준)**
+
+- LINE Creators Market: **39팩 심사 대기**(審査待ち) · 37~39호(1020 Z세대 50372563 · 게이머 50372779 · 쇼핑 50373015) 추가 · 40~44호(반려동물·힐링·Yes/No·Sorry·Angry) 제출 진행 중
+- Stipop Studio: **14팩 Reviewing** (30321 · 30346 · 30373 · 31101 · 31109 · 31133 · 31158 · 31168 · 31182 · 31191 · 31205 · 31213 · 31223 · 31248) · 15~16차 멕시코·새싹 유머·텐션 제출 진행 중
+- NAVER OGQ Market: **Vol.1~17 발송 완료**(각 24종 · Vol.18 사과·반려동물 24종은 Gmail 발송 승인 대기) · 승인된 팩 0
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html#cou> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#sab-1220-morning> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs-1220>
 
