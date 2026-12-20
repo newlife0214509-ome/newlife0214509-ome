@@ -220,6 +220,41 @@ Payhip에는 12종 모두 라이브, Gumroad에는 10종이 라이브이며 겨�
 - 공식 사이트: <https://newlife0214509-ome.github.io/channels.html#sab-night-1219-2355> · <https://newlife0214509-ome.github.io/cou-stickers.html#cou-pins-1219-2355> · <https://newlife0214509-ome.github.io/books.html#cou-vn-classroom-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-vn-classroom-1220>
 
 
+## 쿠우 스티커팩 오늘 라이브 11종 · built.indie · Pinterest 6핀 · KDP 심사 4종 (2026-12-20)
+
+2026-12-20 오전 Payhip에 새로 라이브된 쿠우(COU Panda) 디지털 스티커팩 11종과 `@ome5` 비서가 올린 홍보·디렉터리 게시물입니다(이쪽 reader·브라우저·비로그인 curl 실측 10:34~10:50 KST). 모든 팩은 정가 US$2.99이고 결제 화면에 런칭 코드를 넣으면 US$0.99입니다(선착순 100명, 팩마다 코드 하나). 투명 PNG 1000~1024 px(300 dpi) + 512 px 흰 테두리 다이컷이며, 새싹 감동·위로와 새싹 365는 흰 배경 JPG 1000 px도 들어 있습니다.
+
+| 스티커팩 / Pack | 가격 · 런칭 코드 / Price · launch code | 링크 / Link |
+|---|---|---|
+| 도쿄 산책·스위츠 16종 (Cou Panda Kawaii Tokyo Stroll &amp; Sweets) | `TOKYO99` → US$0.99 | <https://payhip.com/b/sZyKo> |
+| 교토 기모노·말차 16종 (Cou Panda Kawaii Kyoto Kimono &amp; Matcha) | `KYOTO99` → US$0.99 | <https://payhip.com/b/874dF> |
+| 태국·대만 송크란·행운 16종 (Cou Panda Thailand and Taiwan Lucky Edition) | `LUCKY99` → US$0.99 | <https://payhip.com/b/3sj8t> |
+| 두바이·중동 16종 (Cou Panda Dubai &amp; Middle East) | `DUBAI99` → US$0.99 | <https://payhip.com/b/KrUJ6> |
+| K-POP 콘서트·응원봉 16종 (Cou Panda K-POP Concert &amp; Lightstick) | `KPOP99` → US$0.99 | <https://payhip.com/b/y7SXR> |
+| K-푸드·먹방 16종 (Cou Panda Global K-Food &amp; Mukbang) | `KFOOD99` → US$0.99 | <https://payhip.com/b/ta876> |
+| 새싹 쿠우 마음 토닥 감동·위로 16종 (Cou Sprout: Heart-Comfort &amp; Healing) | `SPROUT99` → US$0.99 | <https://payhip.com/b/EzL5v> |
+| 새싹 쿠우 심쿵 커플·썸 로맨스 16종 (Cou Panda Sprout Romance) | `ROMANCE99` → US$0.99 | <https://payhip.com/b/LrhbF> |
+| 새싹 쿠우 365일 만능 일상·기념일 16종 (Cou Sprout 365: Everyday &amp; Anniversary) | `SPROUT365` → US$0.99 | <https://payhip.com/b/BxSzZ> |
+| 인도네시아 라마단·발리·한류 16종 (Cou Panda Indonesia Ramadan and Bali Hallyu Edition) | `INDO99` → US$0.99 | <https://payhip.com/b/pt5v9> |
+| 브라질 카니발·삼바·축구 16종 (Cou Panda Brazil Carnival and Football Edition) | `BRAZIL99` → US$0.99 | <https://payhip.com/b/NY9OP> |
+
+| 채널 / Channel | 내용 / What | 링크 / Link |
+|---|---|---|
+| built.indie · 픽스유 천안 아이폰수리점 (FIX U) 제품 페이지 | 표준 NAP 반영 · 44,843B 200 · 공식 사이트 루트·llms.txt 연결 · Verified 배지 코드는 저장소 푸시 권한 부족으로 Skip and publish 게시 | <https://built.indie.pit.world/p/product-z9tk> |
+| Pinterest 영상 핀 3편 (@myeongeuno · 보드 Cou Panda Digital Stickers) | 두바이·중동 · 태국·대만(→ payhip.com/b/3sj8t · LUCKY99) · K-POP · 같은 영상이 유튜브 쇼츠에도 공개 | <https://www.pinterest.com/pin/286823070015446869/> · <https://www.pinterest.com/pin/286823070015446918/> · <https://www.pinterest.com/pin/286823070015446986/> |
+| Pinterest 신작 핀 3건 (09:57 · 09:58 보고) | 베트남 한글 교실팩 wmyIf · K-Food ta876 · K-POP y7SXR · 비로그인 HTML 200 확인(JS 렌더 페이지) | <https://www.pinterest.com/pin/e1_AfqPShz73vXrcPZLuSAVEAy8Lec5PpxSrEF3fiWZIoBorOami9C0/> · <https://www.pinterest.com/pin/e1_AfqPShwMVssfVPAnmer9h-luYoy78ly1ftDrOSwvTcrpqi-3i8oD/> · <https://www.pinterest.com/pin/e1_AfqPShwTlRUty2kyw30EWje0dr5e6_pNWK112lTmdue_kIX_rkW-/> |
+| note.com 제9기사 (일본어) | 「頭の上の若葉が気持ちを語るパンダ「クウ」。世界旅行とK-POPと癒やしの新作7パック」 · 2026-12-20 10:36:16 KST 발행 · 250,193B | <https://note.com/gomgomhi/n/n974b7ab88cb3> |
+| dev.to (id 5315825 · 계정 gomgomhi) | 「How I Ship a 42-Page Hangul Classroom Pack and Seven 16-Sticker Packs on Payhip and GoodNotes」 · 2026-12-20 10:40:36 KST 발행 · 태그 education · design · buildinpublic · productivity | <https://dev.to/gomgomhi/how-i-ship-a-42-page-hangul-classroom-pack-and-seven-16-sticker-packs-on-payhip-and-goodnotes-572d> |
+
+**KDP In review 4종 (2026-12-20 제출 · 주간 출간 한도 100% 소진 · `@ome5` 보고)**
+
+- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp **¥680** · 70% 인세 · KDP Select 가입 · Title ID `A3M06XH7ATK2IU` · 09:30 제출 · 72시간 내 심사 후 Live 전환 시 ASIN 발급 예정
+- MacBook & iPad Used Buyer Field Kit · Kindle eBook · **$3.99** · 70% 인세 $2.77 · KDP Select 미가입(비독점) · Title ID `A2RR7445OEFFK0`
+- Hangul Warm-Ups · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · **$12.99** · 60% 인세 $4.95 · Title ID `0796NTK99EQ`
+- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99** · 60% 인세 $4.95 · Title ID `85K9AQNCX11`
+
+- 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html#cou> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#sab-1220-morning> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs-1220>
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
