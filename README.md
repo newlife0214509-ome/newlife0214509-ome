@@ -334,7 +334,7 @@ Payhip·Gumroad 모두 12종 라이브입니다(겨울·온천 2026-12-20 12:20 
 
 - LINE Creators Market: **50팩 심사 대기**(審査待ち) · 12월 20일 35~50호 추가(35호 2030 여성 직장인 50371503 · 36호 405060 가족 50371901 · 37호 1020 Z세대 50372563 · 38호 게이머 50372779 · 39호 쇼핑 50373015 · 40호 반려동물 집사 50373434 · 41호 힐링·딥슬립 50373656 · 42호 예스·노 50373871 · 43호 미안해·사과 50374106 · 44호 삐짐·화남 50374383 · 45호 오열·눈물 50374895 · 46호 굿모닝·굿나잇 50375144 · 47호 수줍·고마워 50375363 · 48호 주식·코인 50376824 · 49호 병원·검진 50377253 · 50호 드라이브·주차 50377477) · 오늘 30/30회 한도 소진 · 51호부터 12-21 00:00 리셋 뒤
 - Stipop Studio: **26팩 Reviewing** (30321 · 30346 · 30373 · 31101 · 31109 · 31133 · 31158 · 31168 · 31182 · 31191 · 31205 · 31213 · 31223 · 31248 · 31266 Mexico · 31279 Sprout Humor · 31289 203040 Men · 31301 Office Woman · 31332 405060 Family · 31341 1020 Gen Z · 31397 Clinic & Recovery(23차 14:16) · 31408 Drive & Parking(24차 14:25) · 31424 World Food Tour(25차 14:35) · 31433 Dessert & Eats(26차 14:43))
-- NAVER OGQ Market: **Vol.1~24 발송 완료 · Vol.25 발송 진행 중**(각 24종 · Vol.25 개발자·IT 12 + 자취·집안일·분리수거 12 = 24종) · 승인된 팩 0
+- NAVER OGQ Market: **Vol.1~25 발송 완료**(각 24종 · 누적 600종 · Vol.25 개발자·IT 12 + 자취·집안일·분리수거 12 = 24종 · 14:51 KST uid 2114) · 승인된 팩 0
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/books.html#cou-digital-packs-1219> · <https://newlife0214509-ome.github.io/en-books.html#cou-digital-packs-1219> · <https://newlife0214509-ome.github.io/books.html#cou-vn-classroom-1220> · <https://newlife0214509-ome.github.io/books.html#fixu-checklists-1219> · <https://newlife0214509-ome.github.io/channels.html#sab-1220-morning>
 
