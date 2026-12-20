@@ -281,6 +281,43 @@ Payhip에는 12종 모두 라이브, Gumroad에는 10종이 라이브이며 겨�
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html#cou> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#sab-1220-morning> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs-1220>
 
+## Payhip 쿠우 스티커팩 17종 · Gumroad 3종 · KDP Live 3종 · 스티커 현황 (2026-12-20 14:05)
+
+2026-12-20 낮에 새로 라이브된 Payhip 쿠우 스티커팩 3종(누적 29팩), Gumroad 3종, Amazon KDP 종이책 1종 라이브, 스티커·이모티콘 심사 현황입니다(이쪽 브라우저 14:05 KST 실측 200 · Gumroad curl 200 · KDP 자동메일 12:17:15 KST 확인).
+
+**Payhip 쿠우 스티커팩 신규 3종 (정가 US$2.99 · 런칭 코드 → US$0.99 · 선착순 100명)**
+
+| 스티커팩 / Pack | 가격 · 런칭 코드 / Price · launch code | 링크 / Link |
+|---|---|---|
+| 👩 새싹 쿠우: 2030 여성 직장인·갓생·칼퇴 16종 (Cou Sprout: 2030 Office Woman & Gatsaeng) | `OFFICE2030` → US$0.99 | <https://payhip.com/b/5c4HU> |
+| 👨‍👩‍👧 쿠우 405060 가족 단톡방·안부·효도 16종 (Cou Panda: 405060 Family Group Chat & Filial Love) | `FAMILY99` → US$0.99 | <https://payhip.com/b/0dqo7> |
+| 🎓 쿠우 1020 Z세대·시험·알바·밈 16종 (Cou Panda: 1020 Gen Z Exam & Part-Time & Meme) | `GENZ99` → US$0.99 | <https://payhip.com/b/5asRL> |
+
+- 쿠우 스티커팩 누적 **29팩** — <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou>
+
+**Gumroad 신규 라이브 3종 (공개 HTML is_published:true · 이쪽 curl 200)**
+
+| 상품 / Product | 가격 · 할인 / Price · code | 링크 / Link |
+|---|---|---|
+| 🎁 쿠우 올인원 메가 번들: 2027 디지털 플래너 + 색칠·한글 샘플러 + 스티커 3팩 (96 PNG) | 정가 $9.99 → `MEGA399` 자동 적용 **$3.99** ($6 off · 첫 100명) · 13:50 KST | <https://gomgomhimusic.gumroad.com/l/cou-panda-all-in-one-mega-bundle> |
+| 🎵 초설 OST 상업용 BGM 팩 (9곡 · MP3 320kbps · 로열티프리 크리에이터 라이선스 · 12파일 74.4MB) | 정가 $9.99 → `BGM499` 자동 적용 **$4.99** ($5 off · 첫 100명) · 13:22 KST | <https://gomgomhimusic.gumroad.com/l/choseol-ost-commercial-bgm-pack> |
+| ❄️ 쿠우 겨울·눈·온천·힐링 16종 (Cou Panda Cozy Winter Snow & Onsen) | 정가 $2.99 → `WINTER99` 자동 적용 **$0.99** ($2 off · 첫 100명) · 12:20 KST | <https://gomgomhimusic.gumroad.com/l/cou-panda-winter-snow-onsen-sticker-pack> |
+
+**Amazon KDP Live 3종 · In review 1종**
+
+- 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp **¥680** · 70% 인세 · KDP Select 등록 확정 · **Live** (11:12:45 KST · Naver Mail uid 2099) · Title ID `A3M06XH7ATK2IU`
+- MacBook & iPad Used Buyer Field Kit · Kindle eBook · **$3.99** · 70% 인세 $2.77 · KDP Select 미가입(비독점) · **Live** (11:42:45 KST · uid 2102) · Title ID `A2RR7445OEFFK0`
+- 『Hangul Warm-Ups』 · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · **$12.99** · 60% 인세 $4.95 · **Live** (12:17:15 KST KDP 「Your paperback book has been published!」 메일 · uid 2109 · Amazon.com 재고 표시까지 최대 3일) · Title ID `0796NTK99EQ`
+- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99** · 60% 인세 $4.95 · In review · Title ID `85K9AQNCX11`
+
+**스티커·이모티콘 심사 현황 (2026-12-20 14:05 기준)**
+
+- LINE Creators Market: **50팩 심사 대기**(審査待ち) · 12월 20일 35~50호 추가(35호 2030 여성 직장인 50371503 · 36호 405060 가족 50371901 · 37호 1020 Z세대 50372563 · 38호 게이머 50372779 · 39호 쇼핑 50373015 · 40호 반려동물 집사 50373434 · 41호 힐링·딥슬립 50373656 · 42호 예스·노 50373871 · 43호 미안해·사과 50374106 · 44호 삐짐·화남 50374383 · 45호 오열·눈물 50374895 · 46호 굿모닝·굿나잇 50375144 · 47호 수줍·고마워 50375363 · 48호 주식·코인 50376824 · 49호 병원·검진 50377253 · 50호 드라이브·주차 50377477) · 오늘 30/30회 한도 소진 · 51호부터 12-21 00:00 리셋 뒤
+- Stipop Studio: **20팩 Reviewing** (30321 · 30346 · 30373 · 31101 · 31109 · 31133 · 31158 · 31168 · 31182 · 31191 · 31205 · 31213 · 31223 · 31248 · 31266 Mexico · 31279 Sprout Humor · 31289 203040 Men · 31301 Office Woman · 31332 405060 Family · 31341 1020 Gen Z) · 21~22차 반려동물·힐링 제출 진행 중
+- NAVER OGQ Market: **Vol.1~24 발송 완료**(각 24종 · Vol.23 월드푸드·카페디저트 13:45 KST uid 2112 · Vol.24 생활케어·문화·우주 13:53 KST uid 2113) · 승인된 팩 0
+
+- 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html#cou> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/book-choseol.html#ost-bgm-1219> · <https://newlife0214509-ome.github.io/en-choseol.html#ost-bgm-1219> · <https://newlife0214509-ome.github.io/channels.html#sab-1220-morning> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs-1220>
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
