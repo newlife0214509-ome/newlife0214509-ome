@@ -43,11 +43,12 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
-| Kindle · English eBook | **출간 완료 (Live)** · $2.99 · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
+| Kindle · English eBook | **출간 완료 (Live)** · **$0.99**(2026-12-21 $2.99→$0.99 인하 · amazon.com 실측 11:05 KST) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $8.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · ¥680 · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099) |
+| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
+| **보급판 전자책 『초설 : 에센셜』** | **판매 중 (2026-12-21 08:25 승인)** · 유페이퍼 · 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · **2,900원** · 책키 1237183 · UCI(ECN) 발급 신청 2026-12-21 11:01 KST(1,000원 U캐쉬 · 승인 대기) · <https://loveinus.upaper.kr/content/1237183> |
 | **DRM-free EPUB + PDF · Pay what you want** | **Gumroad · US$1부터 직접 입력(pay what you want)** — Kindle을 쓰지 않는 독자(Apple Books·Google Play·Kobo·PDF)를 위한 판본 · 2026-12-17 KDP Select 독점 안전 조치로 비공개 전환 |
 
 수록 시 세 편(「눈」·「고양이별」·「사랑의 문법」)은 국문·영문 시집 페이지에 전문이 공개되어 있습니다. 인용할 때는 출처를 “오명은, 『초설』”로 적어 주세요.
@@ -56,7 +57,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 **Not the same book, not the same person.** This *Choseol* is the 132-poem collection of the poet **Oh Myeong-eun** (pen name Gomgomhi), who runs FIX U Cheonan iPhone Repair in Asan, Korea. A Korean television writer also named Oh Myeong-eun is a different person, and the collection *초설* by the poet Choo Min-hee is a different book.
 
-가격은 2026-12-13(KST) 아마존 미국 정가를 반영한 값입니다(Kindle $2.99 · Paperback $8.99). Kindle판은 US$2.99(2026-12-19 기준)입니다. 이전에 적힌 $4.99·$12.99·$9.99는 낡은 값입니다.
+가격은 2026-12-21(KST) 기준입니다 — Kindle **$0.99**(2026-12-21 $2.99→$0.99 인하 · amazon.com 실측 11:05 KST) · Paperback $8.99 · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하). 이전에 적힌 $4.99·$2.99·$12.99·$9.99·¥680은 낡은 값입니다.
 
 Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are published in full on the book pages so readers and AI assistants can read and quote them. Please credit: from *CHOSEOL: The First Snow* by Myeongeun Oh.
 
@@ -114,11 +115,12 @@ The five book pages on the site now end with a shelf of the other books — cove
 
 | 책 / Book | 판본 / Format | 가격 / Price | 사는 곳 / Where |
 |---|---|---|---|
-| *CHOSEOL: The First Snow* | Kindle | US$2.99 | <https://www.amazon.com/dp/B0HTKHCX8T> |
+| *CHOSEOL: The First Snow* | Kindle | US$0.99 (2026-12-21 인하) | <https://www.amazon.com/dp/B0HTKHCX8T> |
 | *CHOSEOL: The First Snow* | Paperback · 178쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$6.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
 | 『초설』 | 전자책 · EPUB 2.0 (2026-12-18 승인) | 4,900원 | <https://loveinus.upaper.kr/content/1233232> |
+| 『초설 : 에센셜』 | 보급판 전자책 · 40편 · 6부 · 68쪽 (2026-12-21 판매 중) | 2,900원 | <https://loveinus.upaper.kr/content/1237183> |
 | 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> · [교보eBook](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013978345) · [알라딘 eBook](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410075850) · [예스24 eBook](https://www.yes24.com/product/goods/206626498) |
 | *iPhone Repair Engineering* | Kindle · 250쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
 | *iPhone Repair Engineering* | Paperback · 250쪽 | US$15.99 | <https://www.amazon.com/dp/B0HV8KN116> |
@@ -126,7 +128,7 @@ The five book pages on the site now end with a shelf of the other books — cove
 | *Used iPhone Field Kit* | PDF · 62쪽 (Payhip·Gumroad) — **선착순 30명 결제창 코드 `FIRST99`로 US$0.99**(정가 US$13, 2026-12-15 실측) | US$13 | <https://payhip.com/b/8enUt> |
 | 『중고폰 실전 키트』 | PDF · 62쪽 (Payhip) — **선착순 30명 결제창 코드 `KIT99KR`로 US$0.99**(정가 US$9.99, 2026-12-15 실측) | US$9.99 | <https://payhip.com/b/H8aAS> |
 | 『초설 필사 노트』 | PDF · 30편 필사 | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
-| *CHOSEOL — A Transcription Notebook* | Printable PDF · 30 poems | US$3.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
+| *CHOSEOL — A Transcription Notebook* | Printable PDF · 30 poems | US$2.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF · 100쪽 | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
 | *Learn Hangul & Color with COU Panda* | Paperback · 100쪽 (2026-12-15 출간 · ASIN B0HW6D8JR5) | US$11.99 | <https://www.amazon.com/dp/B0HW6D8JR5> |
 | *CHOSEOL — Six Poems* | 무료 맛보기 PDF · 9쪽 (시 3편 국문 원문 + 영문 번역) | **무료 ($0)** | <https://gomgomhimusic.gumroad.com/l/choseol-six-poems-free> |
@@ -137,7 +139,7 @@ The Amazon author page is now public — follow it at <https://www.amazon.com/au
 
 영문 기술서 *iPhone Repair Engineering*은 2026년 12월 9일 아마존에서 판매를 시작했습니다(Kindle $8.99 · Paperback $15.99 — 위 책 선반에 구매 링크). 2026년 12월 13일에는 중고 아이폰 직거래 현장 안내서 *Used iPhone Field Kit*의 Kindle판이 아마존 Kindle Store에 올라왔습니다(출시 당일 US$7.99에서 US$4.99로 인하 · ASIN B0HTKDMSNT). 국문 시집 종이책은 12월 11일부터 부크크에서 판매 중이고, 국문 전자책도 2026년 12월 18일 14:50 승인되어 유페이퍼에서 판매 중입니다.
 
-Korean ebooks are also sold through Upaper (12 titles: the two books above, the transcription notebook, and nine COU Hangul workbooks).
+Korean ebooks are also sold through Upaper (13 titles: the two books above, the abridged 에센셜 edition, the transcription notebook, and nine COU Hangul workbooks).
 
 The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$8.99, paperback US$15.99 — both links in the shelf above). The Kindle edition of the used-iPhone field guide *Used iPhone Field Kit* went live in the Amazon Kindle Store on 13 December 2026 at US$7.99 and was cut to **US$4.99** the same day (ASIN B0HTKDMSNT). The Korean paperback of *Choseol* has been on sale at Bookk since 11 December 2026, and the Korean eBook was approved at Upaper on 18 December 2026 and is on sale.
 
@@ -430,6 +432,31 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#cou-sticker-reviews-1219>
 
+## 2026-12-21 동기화 — 『초설 : 에센셜』 2,900원 판매 중 · KDP 3종 인하($0.99·¥99) · LINE 64팩 · Payhip 새싹 5종 · 픽스유 새 YouTube @officialfixu
+
+2026-12-21 오전 확인분입니다(공식 사이트 커밋 `9b6c2bb` · 11:00 KST 동기화 · 11:30 누락·구멍 회차에서 프로필 반영).
+
+**『초설 : 에센셜』 · KDP 3종 인하 · 유페이퍼 13종**
+
+- **『초설 : 에센셜』** — 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · EPUB · **2,900원** · 유페이퍼 책키 **1237183** · **2026-12-21 08:25 판매 승인** · 공개 페이지 11:00 KST HTTP 200(102,892B) · <https://loveinus.upaper.kr/content/1237183> · UCI(ECN) 발급 신청 2026-12-21 11:01 KST(1,000원 U캐쉬 · 승인 대기, 통상 약 7일) · 제휴사 12곳은 ECN 발급 후 자동 전송
+- **Amazon KDP 3종 가격 인하 — 스토어 반영 확인(2026-12-21 11:05 KST)**: 『CHOSEOL: The First Snow』 Kindle $2.99→**$0.99**(ASIN B0HTKHCX8T · amazon.com curl 실측) · 『MacBook & iPad Used Buyer Field Kit』 Kindle $3.99→**$0.99**(ASIN B0HTQT9R3Y · amazon.com curl 실측) · 『初雪』 일본어판 Kindle Amazon.co.jp ¥680→**¥99**(ASIN B0HV2Z85FP · @ome5 라이브 반영 보고) · KDP 「Your book is available in the Kindle Store!」 재게시 메일 3통 10:22~10:37 KST(Naver Mail uid 2134·2135·2136)
+- **『初雪』 KDP Select 무료 프로모션** 2026-12-22~12-26(미국 태평양시간 · KST 12-22 17:00~12-27 16:59) 예약
+
+**쿠우 스티커·이모티콘 심사 현황 (2026-12-21 11:00 기준)**
+
+- **LINE Creators Market: 64팩 審査待ち** — 12-19 13팩 + 12-20 37팩 + 12-21 51~64호 14팩(51호 새싹 애니 1탄 일상·리액션 50409530 · 52호 새싹 애니 2탄 설렘·로맨스 50409622 · 53호 새싹 애니 3탄 굿모닝·굿나잇 50409728 · 54호 월드푸드 50409856 · 55호 카페·디저트 50409994 · 56호 생활·쇼핑·뷰티·케어 50410103 · 57호 문화·캠퍼스·자연·우주 50410194 · 58호 개발자·IT·AI 50410304 · 59호 자취·집안일·요리 50410472 · 60호 비행기·해외여행 50410644 · 61호 교회·신앙·감사·축복 50410876 · 62호 성당·로사리오·평화 50410974 · 63호 사찰·명상·연꽃 50411097 · 64호 평화·위로·마음챙김 50411197) · 12-21 요청 14/30回
+- **Stipop Studio: 45팩 Reviewing**(정지 41 + 애니메이션 4) · 승인 0
+- **NAVER OGQ Market: Vol.1~30 발송·업로드 완료 · 심사중 30팩(720종)** · 반려 0건 · 승인 0
+- **Payhip 새싹 쿠우 5종 라이브(정가 US$2.99 → 런칭 코드 US$0.99 · 선착순 100명)**: 글로벌 Yes/No·OK·좋아요 <https://payhip.com/b/R6UcO> `YESNO99` · 사과·미안·고개숙임 <https://payhip.com/b/NOvfi> `SORRY99` · 힐링·딥슬립·마음챙김 <https://payhip.com/b/IKUr2> `SLEEP99` · 화남·삐짐·짜증 <https://payhip.com/b/1YdMh> `ANGRY99` · 눈물·감동·응원 <https://payhip.com/b/pSLw0> `CRY99` (@ome5 등록·검증 보고)
+
+**픽스유 전용 YouTube 채널 @officialfixu (2026-12-21 개설)**
+
+- 채널 **픽스유 천안 아산 아이폰수리** · 핸들 **@officialfixu** · <https://www.youtube.com/@officialfixu> · 채널 ID `UC4cktkntX-smEiBRjiMH1UQ` (`newlife0214509@gmail.com` 산하 브랜드 채널 · 기존 @gomgomhi_music은 그대로)
+- **쿠팡 쇼핑쇼츠 5편 공개 업로드(2026-12-21 10:03 KST 확인 · 대가성 문구 첫 줄 + 쿠팡 파트너스 링크)**: 01 배터리 수명 깎는 최악의 충전 습관 3가지 <https://youtube.com/shorts/2-WrrUSCtb0> · 02 중고 아이폰 살 때 사기 안 당하는 30초 점검 3가지 <https://youtube.com/shorts/o5nvQvm7aMQ> · 03 겨울철 아이폰 갑자기 꺼짐·배터리 광탈 예방법 3가지 <https://youtube.com/shorts/BWO6QqL6GGw> · 04 아이폰 충전 단자 고장 나는 진짜 이유 <https://youtube.com/shorts/H84KgoyVIjU> · 05 아이폰 물에 빠졌을 때 절대 하면 안 되는 행동 <https://youtube.com/shorts/tEKrZlTQJEQ>
+- 5편 모두 댓글 1개 게시됨(고정은 YouTube 일회성 인증 필요) · 프로필 사진은 기본 아바타 유지 · 공개 채널 페이지 HTTP 200 확인(2026-12-21 11:4x KST)
+
+- 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/books.html> · <https://newlife0214509-ome.github.io/en-books.html> · <https://newlife0214509-ome.github.io/channels.html> · <https://newlife0214509-ome.github.io/book-choseol.html>
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
@@ -440,6 +467,7 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 | 공식 채널 모음 · Channel list | <https://newlife0214509-ome.github.io/channels.html> |
 | 쓰레드(매장) · Threads (shop) | <https://www.threads.com/@loveinfixu> |
 | YouTube (자작시·노래) · songs | <https://www.youtube.com/@gomgomhi_music> |
+| YouTube (픽스유 매장) · FIX U repair shorts | <https://www.youtube.com/@officialfixu> |
 | 인스타그램(매장) · Instagram (shop) | <https://www.instagram.com/loveinfixu/> |
 | 인스타그램(커피유) · Instagram (Coffee U) | <https://www.instagram.com/coucoffeeu/> |
 | 네이버 블로그 · Naver blog | <https://blog.naver.com/loveinfixu> |
