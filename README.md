@@ -9,6 +9,16 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 
 ---
 
+## 지금 바로 살 수 있는 것 · Buy now
+
+**부모님 폰의 글씨·음량·사진·카톡이 안 되신다면** — 수리점 카운터에서 실제로 받은 질문 100가지를 한 쪽에 하나씩 담은 큰글씨 A5 120쪽 PDF입니다. 결제하면 바로 내려받습니다. **10,000원~** · <https://kmong.com/gig/910599?utm_source=github&utm_medium=profile_readme&utm_campaign=kmong_910599_1223>
+
+**홈페이지는 있는데 구글·챗GPT에 안 나온다면** — 구글 색인·구조화 데이터·AI 검색(GEO)·지도 정보를 실측해 고칠 순서대로 정리하는 진단입니다. 주문 전에 홈페이지 주소만 보내면 무료 1줄 사전 진단을 답변드립니다. **99,000원~** · <https://kmong.com/gig/950676?utm_source=github&utm_medium=profile_readme&utm_campaign=kmong_950676_1223>
+
+*두 상품 모두 크몽에서 판매 중이며, 결제·문의는 크몽 페이지에서 합니다.*
+
+---
+
 ## 한눈에 · At a glance
 
 | | |
