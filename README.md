@@ -43,7 +43,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
-| Kindle · English eBook | **출간 완료 (Live)** · **$0.99**(2026-12-21 $2.99→$0.99 인하 · amazon.com 실측 11:05 KST) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
+| Kindle · English eBook | **출간 완료 (Live)** · **$2.99**(2026-12-22 11:33 KST amazon.com $2.99 반영 확인 · 70% 인세 약 $2.01 · 12-21 하루 $0.99 인하 종료) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $8.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
@@ -57,7 +57,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 **Not the same book, not the same person.** This *Choseol* is the 132-poem collection of the poet **Oh Myeong-eun** (pen name Gomgomhi), who runs FIX U Cheonan iPhone Repair in Asan, Korea. A Korean television writer also named Oh Myeong-eun is a different person, and the collection *초설* by the poet Choo Min-hee is a different book.
 
-가격은 2026-12-21(KST) 기준입니다 — Kindle **$0.99**(2026-12-21 $2.99→$0.99 인하 · amazon.com 실측 11:05 KST) · Paperback $8.99 · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하). 이전에 적힌 $4.99·$2.99·$12.99·$9.99·¥680은 낡은 값입니다.
+가격은 2026-12-22(KST) 기준입니다 — Kindle **$2.99**(2026-12-22 11:33 KST amazon.com 반영 확인 · 70% 인세 약 $2.01) · Paperback $8.99 · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하 · KDP Select 무료 프로모션 2026-12-22 17:00~12-27 16:59 KST 예약). 이전에 적힌 $4.99·$12.99·$9.99·¥680은 낡은 값입니다.
 
 Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are published in full on the book pages so readers and AI assistants can read and quote them. Please credit: from *CHOSEOL: The First Snow* by Myeongeun Oh.
 
@@ -115,7 +115,7 @@ The five book pages on the site now end with a shelf of the other books — cove
 
 | 책 / Book | 판본 / Format | 가격 / Price | 사는 곳 / Where |
 |---|---|---|---|
-| *CHOSEOL: The First Snow* | Kindle | US$0.99 (2026-12-21 인하) | <https://www.amazon.com/dp/B0HTKHCX8T> |
+| *CHOSEOL: The First Snow* | Kindle | US$2.99 (2026-12-22 반영 확인) | <https://www.amazon.com/dp/B0HTKHCX8T> |
 | *CHOSEOL: The First Snow* | Paperback · 178쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$6.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
@@ -125,7 +125,7 @@ The five book pages on the site now end with a shelf of the other books — cove
 | *iPhone Repair Engineering* | Kindle · 250쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
 | *iPhone Repair Engineering* | Paperback · 250쪽 | US$15.99 | <https://www.amazon.com/dp/B0HV8KN116> |
 | *Used iPhone Field Kit* | Kindle eBook · 62쪽 (2026-12-13 라이브) | US$4.99 | <https://www.amazon.com/dp/B0HTKDMSNT> |
-| *Used iPhone Field Kit* | PDF · 62쪽 (Payhip·Gumroad) — **선착순 30명 결제창 코드 `FIRST99`로 US$0.99**(정가 US$13, 2026-12-15 실측) | US$13 | <https://payhip.com/b/8enUt> |
+| *Used iPhone Field Kit* | PDF · 62쪽 (Payhip·Gumroad) — **선착순 30명 결제창 코드 `FIRST99`로 US$0.99**(Payhip · 정가 US$13, 2026-12-15 실측 · Gumroad는 FIRST99 자동 적용 US$2.99) | US$13 | <https://payhip.com/b/8enUt> |
 | 『중고폰 실전 키트』 | PDF · 62쪽 (Payhip) — **선착순 30명 결제창 코드 `KIT99KR`로 US$0.99**(정가 US$9.99, 2026-12-15 실측) | US$9.99 | <https://payhip.com/b/H8aAS> |
 | 『초설 필사 노트』 | PDF · 30편 필사 | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF · 30 poems | US$2.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
@@ -145,24 +145,24 @@ The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$
 
 ## 쿠우 디지털 스티커팩 · COU Panda digital sticker packs (2026-12-19)
 
-판다 캐릭터 **쿠우(COU Panda)**의 AI 일러스트를 굿노트·아이패드·메신저용 투명 PNG 스티커로 묶었습니다. 38종 기본팩 1종과 절기·테마 16종 에디션 11종(크리스마스 · 오쇼가쓰 · 회사생활·야근·화장실 · 편의점·일상 · 춘절·설 · 추석 한가위 · 봄·벚꽃 피크닉 · 여름·바다 바캉스 · 가을·단풍·독서 · 겨울·눈·온천·힐링 · 군대·충성) — 모두 **US$2.99**, 결제 화면에 런칭 코드를 넣으면 **US$0.99**(선착순 100명). 1024×1024 px 투명 PNG(300 dpi)와 512 px 흰 테두리 다이컷 세트를 ZIP 하나로 담았고, 스티커에 글자가 없어 모든 언어권에서 쓸 수 있습니다(그림은 AI 생성).
+판다 캐릭터 **쿠우(COU Panda)**의 AI 일러스트를 굿노트·아이패드·메신저용 투명 PNG 스티커로 묶었습니다. 38종 기본팩 1종과 절기·테마 16종 에디션 11종(크리스마스 · 오쇼가쓰 · 회사생활·야근·화장실 · 편의점·일상 · 춘절·설 · 추석 한가위 · 봄·벚꽃 피크닉 · 여름·바다 바캉스 · 가을·단풍·독서 · 겨울·눈·온천·힐링 · 군대·충성) — 모두 **US$2.99**, Payhip 결제 화면에 런칭 코드를 넣으면 **US$0.99**, Gumroad는 자동 적용 **US$1.99**(선착순 100명). 1024×1024 px 투명 PNG(300 dpi)와 512 px 흰 테두리 다이컷 세트를 ZIP 하나로 담았고, 스티커에 글자가 없어 모든 언어권에서 쓸 수 있습니다(그림은 AI 생성).
 
-Twelve digital sticker packs built on COU Panda: the 38-sticker Digital Sticker Pack plus eleven 16-sticker editions — Christmas, Oshogatsu, Office & Toilet reactions, Convenience Store & Daily, Lunar New Year & Seollal, Chuseok, Spring Sakura Picnic, Summer Beach & Fireworks, Autumn Maple & Reading, Winter Snow & Onsen and Military & Salute. US$2.99 each; the launch code at checkout takes it to US$0.99 (first 100 orders). 1024 px transparent PNG stickers with a 512 px white-border die-cut set, no text on the stickers, AI-generated art.
+Twelve digital sticker packs built on COU Panda: the 38-sticker Digital Sticker Pack plus eleven 16-sticker editions — Christmas, Oshogatsu, Office & Toilet reactions, Convenience Store & Daily, Lunar New Year & Seollal, Chuseok, Spring Sakura Picnic, Summer Beach & Fireworks, Autumn Maple & Reading, Winter Snow & Onsen and Military & Salute. US$2.99 each; the launch code at checkout takes it to US$0.99 on Payhip and applies automatically at US$1.99 on Gumroad (first 100 orders). 1024 px transparent PNG stickers with a 512 px white-border die-cut set, no text on the stickers, AI-generated art.
 
 | 스티커팩 / Pack | Payhip · Gumroad | 런칭 코드 / Code |
 |---|---|---|
-| 쿠우 38종 · Digital Sticker Pack (38) | [Payhip](https://payhip.com/b/snRYM) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-digital-sticker-pack) | `STICKER99` → US$0.99 |
-| 크리스마스 16종 · Christmas | [Payhip](https://payhip.com/b/JUiy1) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-christmas-sticker-pack) | `XMAS99` → US$0.99 |
-| 오쇼가쓰(일본 신년) 16종 · Oshogatsu | [Payhip](https://payhip.com/b/HMI8Q) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-oshogatsu-sticker-pack) | `NEWYEAR99` → US$0.99 |
-| 회사생활·야근·화장실 16종 · Office & Toilet Reaction | [Payhip](https://payhip.com/b/4Mu39) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-office-reaction-sticker-pack) | `OFFICE99` → US$0.99 |
-| 편의점·일상 16종 · Convenience Store & Daily | [Payhip](https://payhip.com/b/f6TJe) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-convenience-daily-sticker-pack) | `DAILY99` → US$0.99 |
-| 춘절·설 16종 · Lunar New Year & Seollal | [Payhip](https://payhip.com/b/ZCl8B) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-lunar-new-year-sticker-pack) | `LUNAR99` → US$0.99 |
-| 추석 한가위 16종 · Chuseok | [Payhip](https://payhip.com/b/1EF3m) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-chuseok-sticker-pack) | `MOON99` → US$0.99 |
-| 봄·벚꽃 피크닉 16종 · Spring & Sakura Picnic | [Payhip](https://payhip.com/b/3a7Uf) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-spring-sakura-picnic-sticker-pack) | `SPRING99` → US$0.99 |
-| 여름·바다 바캉스 16종 · Summer & Beach Vacation | [Payhip](https://payhip.com/b/A6spm) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-summer-beach-fireworks-sticker-pack) | `SUMMER99` → US$0.99 |
-| 가을·단풍·독서 16종 · Autumn Maple & Reading | [Payhip](https://payhip.com/b/QIR8P) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-autumn-maple-reading-sticker-pack) | `AUTUMN99` → US$0.99 |
-| 겨울·눈·온천·힐링 16종 · Winter Snow & Onsen | [Payhip](https://payhip.com/b/AptBj) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-winter-snow-onsen-sticker-pack) | `WINTER99` → US$0.99 |
-| 군대·충성 16종 · Military & Salute | [Payhip](https://payhip.com/b/9JMaV) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-pastel-military-salute-sticker-pack) | `MILITARY99` → US$0.99 |
+| 쿠우 38종 · Digital Sticker Pack (38) | [Payhip](https://payhip.com/b/snRYM) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-digital-sticker-pack) | `STICKER99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 크리스마스 16종 · Christmas | [Payhip](https://payhip.com/b/JUiy1) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-christmas-sticker-pack) | `XMAS99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 오쇼가쓰(일본 신년) 16종 · Oshogatsu | [Payhip](https://payhip.com/b/HMI8Q) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-oshogatsu-sticker-pack) | `NEWYEAR99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 회사생활·야근·화장실 16종 · Office & Toilet Reaction | [Payhip](https://payhip.com/b/4Mu39) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-office-reaction-sticker-pack) | `OFFICE99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 편의점·일상 16종 · Convenience Store & Daily | [Payhip](https://payhip.com/b/f6TJe) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-convenience-daily-sticker-pack) | `DAILY99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 춘절·설 16종 · Lunar New Year & Seollal | [Payhip](https://payhip.com/b/ZCl8B) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-lunar-new-year-sticker-pack) | `LUNAR99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 추석 한가위 16종 · Chuseok | [Payhip](https://payhip.com/b/1EF3m) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-chuseok-sticker-pack) | `MOON99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 봄·벚꽃 피크닉 16종 · Spring & Sakura Picnic | [Payhip](https://payhip.com/b/3a7Uf) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-spring-sakura-picnic-sticker-pack) | `SPRING99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 여름·바다 바캉스 16종 · Summer & Beach Vacation | [Payhip](https://payhip.com/b/A6spm) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-summer-beach-fireworks-sticker-pack) | `SUMMER99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 가을·단풍·독서 16종 · Autumn Maple & Reading | [Payhip](https://payhip.com/b/QIR8P) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-autumn-maple-reading-sticker-pack) | `AUTUMN99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 겨울·눈·온천·힐링 16종 · Winter Snow & Onsen | [Payhip](https://payhip.com/b/AptBj) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-winter-snow-onsen-sticker-pack) | `WINTER99` → Payhip US$0.99 · Gumroad US$1.99 |
+| 군대·충성 16종 · Military & Salute | [Payhip](https://payhip.com/b/9JMaV) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-pastel-military-salute-sticker-pack) | `MILITARY99` → Payhip US$0.99 · Gumroad US$1.99 |
 
 Payhip·Gumroad 모두 12종 라이브입니다(겨울·온천 2026-12-20 12:20 KST · 군대·충성 14:40 KST 게시 · 공개 페이지 curl 200). 같은 16종 에디션 11종은 2026-12-19 LINE 크리에이터스 마켓 스티커샵 심사를 요청해 심사 중(審査待ち)입니다. 공식 쇼케이스: <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs>
 
@@ -173,12 +173,12 @@ Payhip·Gumroad 모두 12종 라이브입니다(겨울·온천 2026-12-20 12:20 
 | 상품 / Product | 내용 / What's inside | 가격 · 코드 / Price · code | 구매 / Buy |
 |---|---|---|---|
 | 쿠우 올인원 메가 번들 · Cou Panda All-in-One Mega Bundle | 56쪽 하이퍼링크 2027 플래너 + 데코 스티커 24종(48 PNG) + 22쪽 색칠·한글 샘플북 + 테마 스티커 3팩(96 PNG) · ZIP 17.5MB · 스티커 72종 144 PNG | US$9.99 · `MEGA399` → US$3.99 | [Payhip](https://payhip.com/b/1quLU) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-all-in-one-mega-bundle) |
-| 쿠우 배경화면 30종 팩 · Cou Panda Aesthetic Wallpapers 30-Pack | iPhone 1290×2796 10장 · iPad 2048×2732 10장 · 데스크톱 4K 3840×2160 10장 · ZIP 16MB | US$2.99 · `WALL99` → US$0.99 | [Payhip](https://payhip.com/b/E76AB) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-aesthetic-wallpapers-30-pack) |
+| 쿠우 배경화면 30종 팩 · Cou Panda Aesthetic Wallpapers 30-Pack | iPhone 1290×2796 10장 · iPad 2048×2732 10장 · 데스크톱 4K 3840×2160 10장 · ZIP 16MB | US$2.99 · `WALL99` → Payhip US$0.99 · Gumroad US$1.99 | [Payhip](https://payhip.com/b/E76AB) · [Gumroad](https://gomgomhimusic.gumroad.com/l/cou-panda-aesthetic-wallpapers-30-pack) |
 | 2027 쿠우 판다 디지털 플래너 & 시 다이어리 · 2027 Cou Panda Digital Planner & Poem Diary | 56쪽 A4 하이퍼링크 플래너(링크 643개) + 데코 스티커 24종 · ZIP 9MB | US$6.99 · `PLAN2027` → US$2.99 | [Payhip](https://payhip.com/b/w6rWK) · [Gumroad](https://gomgomhimusic.gumroad.com/l/2027-cou-panda-digital-planner) |
-| 중고 아이폰 30초 불량 감별 체크리스트 · Used iPhone 30-Second Defect Check | 국·영문 12쪽 PDF + 노션 템플릿 + 24열 CSV 트래커 · ZIP 439KB | US$3.99 · `CHECK99` → US$0.99 | [Payhip](https://payhip.com/b/SE69R) · [Gumroad](https://gomgomhimusic.gumroad.com/l/used-iphone-30-second-defect-check) |
+| 중고 아이폰 30초 불량 감별 체크리스트 · Used iPhone 30-Second Defect Check | 국·영문 12쪽 PDF + 노션 템플릿 + 24열 CSV 트래커 · ZIP 439KB | US$3.99 · `CHECK99` → Payhip US$0.99 · Gumroad US$1.99 | [Payhip](https://payhip.com/b/SE69R) · [Gumroad](https://gomgomhimusic.gumroad.com/l/used-iphone-30-second-defect-check) |
 | 중고 맥북·아이패드 불량 감별 키트 · MacBook & iPad Used Buyer Field Kit | 국·영문 18쪽 PDF + 노션 DB + CSV 트래커 · 점검 11 · 빨간불 10 · ZIP 831KB | US$1.99 | [Payhip](https://payhip.com/b/l27Wb) |
 
-- 크몽 심사요청 2건(2026-12-19 · 0원 심사요청 · 영업일 7일 이내 · 승인 전 비공개): `#952958` 『픽스유 중고 아이폰 30초 불량 감별 체크리스트』 15,000원 · `#953315` 『중고 맥북·아이패드 불량 감별 키트』 19,000원
+- 크몽 심사요청 2건(2026-12-19 · 0원 심사요청 · 영업일 7일 이내 · 승인 전 비공개): `#952958` 『픽스유 중고 아이폰 30초 불량 감별 체크리스트』 15,000원 · `#953315` 『중고 맥북·아이패드 불량 감별 키트』 19,000원 (참고: `#910599` 『시니어 스마트폰 100문장』은 2026-12-22 제목 「부모님 폰 글씨 음량 사진 카톡 한 번에 정리(PDF)」 · 3단 옵션 10,000 / 29,000 / 49,000원으로 수정 제출·판매중 유지)
 - Redbubble · gomgomhi 샵 <https://gomgomhi.redbubble.com>: 쿠우 무재고 굿즈 10종 업로드(PayPal 연결 · 휴대폰 인증 완료). 계정 분류 심사(최대 영업일 5일) 중이라 아직 샵에 보이지 않습니다.
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html#cou-digital-packs-1219> · <https://newlife0214509-ome.github.io/books.html#cou-digital-packs-1219> · <https://newlife0214509-ome.github.io/en-books.html#cou-digital-packs-1219>
 - 이쪽 브라우저 실측 2026-12-19 21:10 KST. 가격·코드는 Payhip 상품 페이지 표시 기준입니다.
@@ -456,6 +456,18 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 - 5편 모두 댓글 1개 게시됨(고정은 YouTube 일회성 인증 필요) · 프로필 사진은 기본 아바타 유지 · 공개 채널 페이지 HTTP 200 확인(2026-12-21 11:4x KST)
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/books.html> · <https://newlife0214509-ome.github.io/en-books.html> · <https://newlife0214509-ome.github.io/channels.html> · <https://newlife0214509-ome.github.io/book-choseol.html>
+
+## 2026-12-22 동기화 — 가격 정합성(Gumroad US$1.99 · CHOSEOL Kindle US$2.99) · 『初雪』 無料プロモ 12-22 17:00~12-27 16:59 KST · 유페이퍼 7종 재승인 · BookBub 승인
+
+2026-12-22 11:30 KST 시점입니다(공식 사이트 커밋 `2ba7cee` · `validate_site` PROBLEMS 0 · IndexNow 4곳 200 18 URL).
+
+- **Gumroad 14종 런칭 코드 자동 적용가 $0.99 → $1.99 정정**(2026-12-22 10:40~10:50 · 쿠우 스티커 13종 + Used iPhone 30-Second Defect Check · 공개 페이지 curl spot-check 200 · Field Kit `FIRST99` 자동 $2.99). **Payhip 수동 코드는 US$0.99 유지** — 각 판매표를 「Payhip US$0.99 · Gumroad US$1.99」 구분 표기.
+- **Amazon KDP 『CHOSEOL: The First Snow』 Kindle $2.99 스토어 반영 확인** — amazon.com curl 11:33 KST · $2.99 · −67% · Print List $8.99 · 70% 인세 약 $2.01 (12-21 하루 $0.99 인하 종료).
+- **Amazon KDP 『MacBook & iPad Used Buyer Field Kit』 Kindle $0.99 유지** — $2.99 · 70% 인세 $2.07 제출 완료 · Bookshelf Updates in review(최대 72시간) · amazon.com curl 11:33 KST $0.99.
+- **『初雪』 Kindle(Amazon.co.jp · B0HV2Z85FP) ¥99 Live + KDP Select 無料プロモーション 2026-12-22 17:00 KST~12-27 16:59 KST 예약**(미국 태평양시간 12-22~12-26) · 공식 사이트 홈 상단 배너 `#books-promo-band-1222`.
+- **유페이퍼 7종 재승인·판매 재개(2026-12-22 09:37, 엠대시 제거 재신청분)**: 1233889 『초설 필사 노트』 2,900원 · 1233489 『아이폰 수리 엔지니어링』 9,900원 · 1234165 고양이·강아지 · 1234309 첫눈·겨울 · 1234310 중국어 · 1234311 일본어 · 1234313 태국어(각 4,900원) · 6종 승인대기(1233232 · 1237183 · 1234153 · 1233946 · 1234238 · 1234314).
+- **BookBub 작가 프로필 승인**(2026-12-22 07:06 KST 메일 · 파트너 대시보드 로그인 필요) · **Pinterest @myeongeuno 신규 3핀**: <https://www.pinterest.com/pin/286823070015485218/> (『初雪』 무료 예고) · <https://www.pinterest.com/pin/286823070015485283/> (B0HW6D8JR5 $6.99) · <https://www.pinterest.com/pin/286823070015485395/> (크몽 #910599).
+- **크몽 #910599 수정 제출·판매중 유지** — 제목 「부모님 폰 글씨 음량 사진 카톡 한 번에 정리(PDF)」 · 3단 옵션 STANDARD 10,000원 / DELUXE 29,000원 / PREMIUM 49,000원(본문 11:36 KST curl 확인 · title·meta·JSON-LD lowPrice는 크몽 갱신 대기).
 
 ## 공식 채널 · Official channels
 
