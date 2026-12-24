@@ -54,7 +54,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 | 판본 / Edition | 내용 / Details |
 |---|---|
 | Kindle · English eBook | **출간 완료 (Live)** · **$2.99**(2026-12-22 11:33 KST amazon.com $2.99 반영 확인 · 70% 인세 약 $2.01 · 12-21 하루 $0.99 인하 종료) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
-| Paperback · English | **출간 완료 (Live)** · $8.99 · 172쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
+| Paperback · English | **출간 완료 (Live)** · $9.99 · 178쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
@@ -67,7 +67,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 **Not the same book, not the same person.** This *Choseol* is the 132-poem collection of the poet **Oh Myeong-eun** (pen name Gomgomhi), who runs FIX U Cheonan iPhone Repair in Asan, Korea. A Korean television writer also named Oh Myeong-eun is a different person, and the collection *초설* by the poet Choo Min-hee is a different book.
 
-가격은 2026-12-22(KST) 기준입니다 — Kindle **$2.99**(2026-12-22 11:33 KST amazon.com 반영 확인 · 70% 인세 약 $2.01) · Paperback $8.99 · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하 · KDP Select 무료 프로모션 2026-12-22 17:00~12-27 16:59 KST 예약). 이전에 적힌 $4.99·$12.99·$9.99·¥680은 낡은 값입니다.
+가격은 2026-12-24(KST) 기준입니다 — Kindle **$2.99**(2026-12-22 11:33 KST amazon.com 반영 확인 · 70% 인세 약 $2.01) · Paperback **$9.99**(2026-12-24 amazon.com 실측 · 178쪽) · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하 · KDP Select 무료 프로모션 2026-12-22 17:00~12-27 16:59 KST 예약). 이전에 적힌 $4.99·$12.99·$8.99(종이책 12-12~12-23 값)·¥680은 낡은 값입니다.
 
 Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are published in full on the book pages so readers and AI assistants can read and quote them. Please credit: from *CHOSEOL: The First Snow* by Myeongeun Oh.
 
@@ -111,7 +111,7 @@ A Korean coloring book for adults and teens: 48 bold and easy scenes of hanok al
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
-| Paperback · English | **출간 완료 (Live) · 재고 있음** · $8.99 · 108쪽 · ISBN 979-8-14981-591-3 · ASIN B0HV5G8HG6 · <https://www.amazon.com/dp/B0HV5G8HG6> |
+| Paperback · English | **출간 완료 (Live) · 재고 있음** · $8.99 · 108쪽 · ISBN 979-8-14981-591-3 · ASIN B0HV5G8HG6 · <https://www.amazon.com/dp/B0HV5G8HG6> · 2026-12-24 `cheonnum → cheonnun` 표기 정정 재출간(19:22 KST) |
 | Amazon UK | Paperback · 재고 있음 · <https://www.amazon.co.uk/dp/B0HV5G8HG6> |
 
 - 컬러링북 페이지 · Book page — <https://newlife0214509-ome.github.io/en-hanok-mornings.html>
@@ -126,7 +126,7 @@ The five book pages on the site now end with a shelf of the other books — cove
 | 책 / Book | 판본 / Format | 가격 / Price | 사는 곳 / Where |
 |---|---|---|---|
 | *CHOSEOL: The First Snow* | Kindle | US$2.99 (2026-12-22 반영 확인) | <https://www.amazon.com/dp/B0HTKHCX8T> |
-| *CHOSEOL: The First Snow* | Paperback · 178쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV2M4N6R> |
+| *CHOSEOL: The First Snow* | Paperback · 178쪽 | US$9.99 (2026-12-24 실측) | <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$6.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
 | 『초설』 | 전자책 · EPUB 2.0 (2026-12-18 승인) | 4,900원 | <https://loveinus.upaper.kr/content/1233232> |
@@ -140,7 +140,7 @@ The five book pages on the site now end with a shelf of the other books — cove
 | 『초설 필사 노트』 | PDF · 30편 필사 | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF · 30 poems | US$2.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF · 100쪽 | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
-| *Learn Hangul & Color with COU Panda* | Paperback · 100쪽 (2026-12-15 출간 · ASIN B0HW6D8JR5) | US$11.99 | <https://www.amazon.com/dp/B0HW6D8JR5> |
+| *Learn Hangul & Color with COU Panda* | Paperback · 100쪽 (2026-12-15 출간 · ASIN B0HW6D8JR5) | US$6.99 | <https://www.amazon.com/dp/B0HW6D8JR5> |
 | *CHOSEOL — Six Poems* | 무료 맛보기 PDF · 9쪽 (시 3편 국문 원문 + 영문 번역) | **무료 ($0)** | <https://gomgomhimusic.gumroad.com/l/choseol-six-poems-free> |
 
 아마존 지은이 페이지가 공개되었습니다 — <https://www.amazon.com/author/myeongeunoh> (팔로우하면 새 책이 나올 때 아마존이 알려 줍니다).
@@ -478,6 +478,27 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 - **유페이퍼 7종 재승인·판매 재개(2026-12-22 09:37, 엠대시 제거 재신청분)**: 1233889 『초설 필사 노트』 2,900원 · 1233489 『아이폰 수리 엔지니어링』 9,900원 · 1234165 고양이·강아지 · 1234309 첫눈·겨울 · 1234310 중국어 · 1234311 일본어 · 1234313 태국어(각 4,900원) · 6종 승인대기(1233232 · 1237183 · 1234153 · 1233946 · 1234238 · 1234314).
 - **BookBub 작가 프로필 승인**(2026-12-22 07:06 KST 메일 · 파트너 대시보드 로그인 필요) · **Pinterest @myeongeuno 신규 3핀**: <https://www.pinterest.com/pin/286823070015485218/> (『初雪』 무료 예고) · <https://www.pinterest.com/pin/286823070015485283/> (B0HW6D8JR5 $6.99) · <https://www.pinterest.com/pin/286823070015485395/> (크몽 #910599).
 - **크몽 #910599 수정 제출·판매중 유지** — 제목 「부모님 폰 글씨 음량 사진 카톡 한 번에 정리(PDF)」 · 3단 옵션 STANDARD 10,000원 / DELUXE 29,000원 / PREMIUM 49,000원(본문 11:36 KST curl 확인 · title·meta·JSON-LD lowPrice는 크몽 갱신 대기).
+
+## 2026-12-24 동기화 — 알라딘 eBook 판매 개시 2종(쿠우 중국어·태국어 · 4,900원) · CHOSEOL Paperback US$9.99 · Hanok Mornings `cheonnun` 재출간
+
+2026-12-24 20:30 KST 시점입니다(공식 사이트 커밋 `4c91c1c` 뒤 12-24 야간 동기화 · `validate_site` PROBLEMS 0).
+
+**알라딘 eBook 판매 개시 2종 — 2026-12-24 16:53 KST(유페이퍼 상용화 메일 uid 2215)**
+
+| 책 / Book | 판본 / Format | 가격 / Price | 사는 곳 / Where |
+|---|---|---|---|
+| 『쿠우와 함께하는 중국어 첫 한글 + 한국생활 색칠』 | 전자책 PDF · 100쪽 · ECN I410-111-26-02-098001740 | 4,900원 | <https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410921321> |
+| 『쿠우와 함께하는 태국어 첫 한글 + 한국생활 색칠』 | 전자책 PDF · 100쪽 · ECN I410-111-26-02-098001759 | 4,900원 | <https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410921454> |
+
+- 알라딘 지은이 검색(오명은) — <https://www.aladin.co.kr/Search/wSearchResult.aspx?AuthorSearch=%EC%98%A4%EB%AA%85%EC%9D%80@10821192&BranchType=9> · 12-18 상용화된 『아이폰 수리 엔지니어링』(ItemId 410075850, 9,900원)과 함께 알라딘 3종.
+- 두 책 모두 유페이퍼 도서번호 1234310(중국어)·1234313(태국어) · Gumroad·Payhip US$3.99도 판매 중.
+
+**정정·동기화**
+
+- **CHOSEOL: The First Snow Paperback US$9.99** — amazon.com 실측 $9.99(2026-12-24) 기준으로 공식 사이트 전 페이지 동기화(커밋 `65b3d4d`·`395cf54`·`4c91c1c` · 현재가 $8.99 잔존 0건). 이 프로필의 Paperback 표기도 $9.99·178쪽으로 정정했습니다.
+- **Hanok Mornings 종이책(ASIN B0HV5G8HG6)** — 단어 표기 `cheonnum → cheonnun` 정정 재출간 완료(2026-12-24 19:22 KST KDP 메일 uid 2218) · 공식 사이트 cheonnum 잔존 0건.
+- **KDP 오타·불일치 3건**: A+ 2건 Approved·Published(2026.12.24) · CHOSEOL Kindle 설명 `178 print / 171 Kindle` 구분 심사 중 · Author Central `forty-five` 반영 대기(3~5영업일).
+- **겨울 한파 FAQ** — 공식 사이트 visit·faq·iphone-screen·index에 한파 아이폰 배터리 급방전·전원 꺼짐 FAQ 추가(FAQPage JSON-LD 동기화) · <https://newlife0214509-ome.github.io/winter-year-end.html>
 
 ## 공식 채널 · Official channels
 
