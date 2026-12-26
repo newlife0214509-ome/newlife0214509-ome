@@ -27,7 +27,7 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 | **하는 일 / Role** | 픽스유 천안 아이폰수리점 대표 — 2025년 11월 개업 / Founder and owner, FIX U Cheonan iPhone Repair (opened Nov 2025) |
 | **수리 분야 / Repairs** | 아이폰·아이패드·맥북, 침수·메인보드, 데이터 복구, 중고 아이폰 점검·매입 / iPhone · iPad · MacBook, water damage and board-level repair, data recovery, used iPhone checks and buyback |
 | **쓰는 글 / Writing** | 2024년부터 써온 자작시와 그 시로 만든 노래 — 첫 시집 『초설』(132편·6부, 영문판은 아마존 출간)과 기술서 『아이폰 수리 엔지니어링』(6부 25장·308쪽, 영문판은 2026-12-09 아마존 출간 · 국문 전자책 유페이퍼 판매 중) / Poems since 2024 and the songs made from them; a first collection *초설* (Choseol, “First Snow”), its English edition on sale at Amazon; and a technical book, *iPhone Repair Engineering*, whose English editions went on sale at Amazon on 9 December 2026 and whose Korean ebook is on sale at Upaper (₩9,900) |
-| **함께 운영 / Also runs** | 24시간 무인카페 커피유 (수리점과 별개 매장) / Coffee U, a 24-hour unmanned café (a separate business) |
+| **함께 운영 / Also runs** | 24시간 무인카페 커피유(COFFEEU) (수리점과 별개 매장) / COFFEEU, a 24-hour unmanned café (a separate business) |
 
 ## 매장 · The shop
 
@@ -35,6 +35,7 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 - 전화 / Phone — 010-8222-8289 (+82-10-8222-8289)
 - 영업 / Hours — 연중무휴 · 평일 10:30–20:00, 주말·공휴일 13:00–18:00 / Open every day: weekdays 10:30–20:00, weekends and public holidays 13:00–18:00
 - 오시는 길 / Getting here — 천안아산역 1번 출구 도보 약 7분(400m), 애플 공식 서비스센터(갤러리아 센터시티 9층) 도보 6분 / About seven minutes on foot from Cheonan-Asan Station exit 1; six minutes on foot from the Apple official service centre at Galleria Center City
+- 평판 / Reviews — 네이버 플레이스 방문자 리뷰 **134건 · 평균 ★4.96**(2026-12-25 실측) / Naver Place visitor reviews: 134, average 4.96 out of 5 (measured 25 Dec 2026) · <https://m.place.naver.com/place/2083561895>
 
 정품 추출 부품을 기본으로 쓰고, 수리를 위해 기기를 초기화하지 않습니다. 아이폰은 대부분 당일, 아이패드는 보통 다음 날 저녁 인도합니다. AS는 일반 부품 2주, 메인보드 1개월입니다.
 Genuine pulled parts by default; a device is never erased in order to repair it. Most iPhone repairs finish the same day, iPads usually the next evening. Warranty: two weeks for general parts, one month for mainboard work.
@@ -55,7 +56,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 |---|---|
 | Kindle · English eBook | **출간 완료 (Live)** · **$2.99**(2026-12-22 11:33 KST amazon.com $2.99 반영 확인 · 70% 인세 약 $2.01 · 12-21 하루 $0.99 인하 종료) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $9.99 · 178쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) |
+| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) → **¥0** KDP Select 무료 프로모션(2026-12-22 17:00~12-27 16:59 KST 진행 중) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
 | **보급판 전자책 『초설 : 에센셜』** | **판매 중 (2026-12-21 08:25 승인)** · 유페이퍼 · 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · **2,900원** · 책키 1237183 · UCI(ECN) 발급 신청 2026-12-21 11:01 KST(1,000원 U캐쉬 · 승인 대기) · <https://loveinus.upaper.kr/content/1237183> |
@@ -67,7 +68,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 **Not the same book, not the same person.** This *Choseol* is the 132-poem collection of the poet **Oh Myeong-eun** (pen name Gomgomhi), who runs FIX U Cheonan iPhone Repair in Asan, Korea. A Korean television writer also named Oh Myeong-eun is a different person, and the collection *초설* by the poet Choo Min-hee is a different book.
 
-가격은 2026-12-24(KST) 기준입니다 — Kindle **$2.99**(2026-12-22 11:33 KST amazon.com 반영 확인 · 70% 인세 약 $2.01) · Paperback **$9.99**(2026-12-24 amazon.com 실측 · 178쪽) · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하 · KDP Select 무료 프로모션 2026-12-22 17:00~12-27 16:59 KST 예약). 이전에 적힌 $4.99·$12.99·$8.99(종이책 12-12~12-23 값)·¥680은 낡은 값입니다.
+가격은 2026-12-26(KST) 기준입니다 — Kindle **$2.99**(2026-12-22 11:33 KST amazon.com 반영 확인 · 70% 인세 약 $2.01) · Paperback **$9.99**(2026-12-24 amazon.com 실측 · 178쪽) · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하 · KDP Select 무료 프로모션 **2026-12-22 17:00~12-27 16:59 KST 진행 중 · 현재 ¥0**). 이전에 적힌 $4.99·$12.99·$8.99(종이책 12-12~12-23 값)·¥680은 낡은 값입니다.
 
 Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are published in full on the book pages so readers and AI assistants can read and quote them. Please credit: from *CHOSEOL: The First Snow* by Myeongeun Oh.
 
@@ -107,11 +108,12 @@ The same Korean ebook went on sale on Kyobo eBook (18 Dec 2026), Aladin eBook (1
 
 한옥 골목·길거리 음식·조용한 찻집을 굵고 단순한 선으로 그린 어른·청소년용 컬러링북입니다. 48장을 한 장씩 단면으로 인쇄했고, 페이지마다 한국어 단어 하나(발음·영어 뜻)를 넣었습니다. 108쪽·8.5×8.5in, 시리즈 이름은 **Slow Korea Coloring**(Book One).
 
-A Korean coloring book for adults and teens: 48 bold and easy scenes of hanok alleys, street food and quiet cafés, with one Korean word on every page (pronunciation and English meaning). 108 pages, single-sided, 8.5 × 8.5 in — **Slow Korea Coloring, Book One**. Paperback only.
+A Korean coloring book for adults and teens: 48 bold and easy scenes of hanok alleys, street food and quiet cafés, with one Korean word on every page (pronunciation and English meaning). 108 pages, single-sided, 8.5 × 8.5 in — **Slow Korea Coloring, Book One**. Paperback (no Kindle edition), plus a printable PDF on Payhip.
 
 | 판본 / Edition | 내용 / Details |
 |---|---|
 | Paperback · English | **출간 완료 (Live) · 재고 있음** · $8.99 · 108쪽 · ISBN 979-8-14981-591-3 · ASIN B0HV5G8HG6 · <https://www.amazon.com/dp/B0HV5G8HG6> · 2026-12-24 `cheonnum → cheonnun` 표기 정정 재출간(19:22 KST) |
+| Printable PDF · English | **판매 중** · **US$4.99** · Payhip · <https://payhip.com/b/z4uwH> |
 | Amazon UK | Paperback · 재고 있음 · <https://www.amazon.co.uk/dp/B0HV5G8HG6> |
 
 - 컬러링북 페이지 · Book page — <https://newlife0214509-ome.github.io/en-hanok-mornings.html>
@@ -129,19 +131,20 @@ The five book pages on the site now end with a shelf of the other books — cove
 | *CHOSEOL: The First Snow* | Paperback · 178쪽 | US$9.99 (2026-12-24 실측) | <https://www.amazon.com/dp/B0HV2M4N6R> |
 | 『초설 OST』 1집 | Digital album · 9곡 31:59 | US$6.99 | <https://gomgomhimusic.gumroad.com/l/choseol-ost> |
 | *Hanok Mornings* | Paperback · 108쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV5G8HG6> |
+| *Hanok Mornings* | Printable PDF · English | US$4.99 | <https://payhip.com/b/z4uwH> |
 | 『초설』 | 전자책 · EPUB 2.0 (2026-12-18 승인) | 4,900원 | <https://loveinus.upaper.kr/content/1233232> |
 | 『초설 : 에센셜』 | 보급판 전자책 · 40편 · 6부 · 68쪽 (2026-12-21 판매 중) | 2,900원 | <https://loveinus.upaper.kr/content/1237183> |
 | 『아이폰 수리 엔지니어링』 | 전자책 · EPUB 2.0 | 9,900원 | <https://loveinus.upaper.kr/content/1233489> · [교보eBook](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013978345) · [알라딘 eBook](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=410075850) · [예스24 eBook](https://www.yes24.com/product/goods/206626498) |
 | *iPhone Repair Engineering* | Kindle · 250쪽 | US$8.99 | <https://www.amazon.com/dp/B0HV891G4Q> |
 | *iPhone Repair Engineering* | Paperback · 250쪽 | US$15.99 | <https://www.amazon.com/dp/B0HV8KN116> |
 | *Used iPhone Field Kit* | Kindle eBook · 62쪽 (2026-12-13 라이브) | US$4.99 | <https://www.amazon.com/dp/B0HTKDMSNT> |
-| *Used iPhone Field Kit* | PDF · 62쪽 (Payhip·Gumroad) — **선착순 30명 결제창 코드 `FIRST99`로 US$0.99**(Payhip · 정가 US$13, 2026-12-15 실측 · Gumroad는 FIRST99 자동 적용 US$2.99) | US$13 | <https://payhip.com/b/8enUt> |
-| 『중고폰 실전 키트』 | PDF · 62쪽 (Payhip) — **선착순 30명 결제창 코드 `KIT99KR`로 US$0.99**(정가 US$9.99, 2026-12-15 실측) | US$9.99 | <https://payhip.com/b/H8aAS> |
+| *Used iPhone Field Kit* | PDF · 62쪽 (영문 · Payhip·Gumroad) — **Payhip US$0.99(상시가 · 코드 불필요 · 2026-12-23부터)** · Gumroad 소개가 US$2.99(정가 US$13 · 자동 적용 · 2026-12-26 확인) | US$0.99~ | <https://payhip.com/b/8enUt> · <https://gomgomhimusic.gumroad.com/l/used-iphone-field-kit> |
+| 『중고폰 실전 키트』 | PDF · 62쪽 (국문 · Payhip·Gumroad) — **Payhip US$0.99 1순위(코드 불필요 · 2026-12-25 확인)** · Gumroad US$3.99 → **`WINTER30` 자동 적용 링크 US$2.79**(2026-12-31까지 · 2026-12-26 확인) | US$0.99~ | <https://payhip.com/b/H8aAS> · <https://gomgomhimusic.gumroad.com/l/used-iphone-kit-korean/WINTER30> |
 | 『초설 필사 노트』 | PDF · 30편 필사 | 2,900원 | <https://loveinus.upaper.kr/content/1233889> |
 | *CHOSEOL — A Transcription Notebook* | Printable PDF · 30 poems | US$2.99 | <https://gomgomhimusic.gumroad.com/l/choseol-transcription-notebook> |
-| 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF · 100쪽 | US$4.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
+| 『쿠우와 함께하는 한글 쓰기 + 색칠』 | Printable PDF · 100쪽 | US$3.99 | <https://gomgomhimusic.gumroad.com/l/learn-hangul-color-cou-panda> |
 | *Learn Hangul & Color with COU Panda* | Paperback · 100쪽 (2026-12-15 출간 · ASIN B0HW6D8JR5) | US$6.99 | <https://www.amazon.com/dp/B0HW6D8JR5> |
-| *CHOSEOL — Six Poems* | 무료 맛보기 PDF · 9쪽 (시 3편 국문 원문 + 영문 번역) | **무료 ($0)** | <https://gomgomhimusic.gumroad.com/l/choseol-six-poems-free> |
+| *CHOSEOL — Three Poems (Free Sample)* | 무료 맛보기 PDF · 9쪽 (시 3편 국문 원문 + 영문 번역) | **무료 ($0)** | <https://gomgomhimusic.gumroad.com/l/choseol-six-poems-free> |
 
 아마존 지은이 페이지가 공개되었습니다 — <https://www.amazon.com/author/myeongeunoh> (팔로우하면 새 책이 나올 때 아마존이 알려 줍니다).
 
@@ -500,6 +503,28 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 - **KDP 오타·불일치 3건**: A+ 2건 Approved·Published(2026.12.24) · CHOSEOL Kindle 설명 `178 print / 171 Kindle` 구분 심사 중 · Author Central `forty-five` 반영 대기(3~5영업일).
 - **겨울 한파 FAQ** — 공식 사이트 visit·faq·iphone-screen·index에 한파 아이폰 배터리 급방전·전원 꺼짐 FAQ 추가(FAQPage JSON-LD 동기화) · <https://newlife0214509-ome.github.io/winter-year-end.html>
 
+## 2026-12-26 동기화 — 국문 중고폰 키트 Payhip US$0.99 1순위 · Gumroad US$3.99 → WINTER30 US$2.79 · Hanok Mornings PDF US$4.99 · 네이버 리뷰 134건·★4.96 · 공식 사이트 건강 점수 100.0 · 커피유 보임 카드
+
+2026-12-26 18:50 KST 시점입니다(공식 사이트 커밋 `143f12b` 기준 · 14:04 KST 라이브 감사 `site_health_score` 100.0). 12-24 동기화 이후 바뀐 가격과 신뢰 지표를 프로필에 반영했습니다.
+
+**가격 정정**
+
+| 상품 / Product | 정정 내용 / Corrected |
+|---|---|
+| 『중고폰 실전 키트』 (국문) | **Payhip US$0.99 1순위**(코드 불필요 · 2026-12-25 확인 · <https://payhip.com/b/H8aAS>) · **Gumroad US$3.99 → `WINTER30` 자동 적용 링크 US$2.79**(2026-12-31까지 · 2026-12-26 확인 · <https://gomgomhimusic.gumroad.com/l/used-iphone-kit-korean/WINTER30>). 구 코드·정가 US$9.99 표기는 지웠습니다. |
+| *Used iPhone Field Kit* (영문) | **Payhip US$0.99 상시가(코드 불필요 · 2026-12-23부터)** · Gumroad US$2.99(정가 US$13 대신 결제 시 자동 적용) · Amazon Kindle US$4.99. 구 코드·US$13 정가 표기는 지웠습니다. |
+| *Hanok Mornings* | **Printable PDF US$4.99**(Payhip <https://payhip.com/b/z4uwH>) 행 추가. Paperback US$8.99 · ASIN B0HV5G8HG6 그대로입니다. |
+| *CHOSEOL: The First Snow* | Kindle **US$2.99** / Paperback **US$9.99**(178쪽 · ASIN B0HV2M4N6R) 확인. 『初雪』 Kindle Amazon.co.jp은 **¥99 → 12-27 16:59 KST까지 KDP Select 무료 프로모션 진행 중(현재 ¥0)** — '예약' 표기를 '진행 중'으로 고쳤습니다. |
+| *CHOSEOL — Three Poems (Free Sample)* | Gumroad 실제 상품명 확인 후 구 표기를 **Three Poems (Free Sample)**으로 정정했습니다(URL slug `choseol-six-poems-free`는 그대로). |
+| 『쿠우와 함께하는 한글 쓰기 + 색칠』 PDF | US$4.99 → **US$3.99**(Gumroad 실측 · 공식 사이트와 동기화) |
+
+**신뢰 지표**
+
+- **네이버 플레이스 방문자 리뷰 134건 · 평균 ★4.96**(2026-12-25 실측) — 매장 섹션에 추가 · <https://m.place.naver.com/place/2083561895>
+- **공식 사이트 건강 점수 100.0** — 2026-12-26 14:04 KST 라이브 감사(커밋 `143f12b`·`5a70dc4` 반영 · `work/audit-1226-siteopt-live.json` · 7개 지표 중 image_hygiene 99.9, 나머지 100.0)
+- **보임(boim.io) 카페 카드 — 커피유 · AI 준비도 100/100 · AI 준비 완료**(2026-12-26 기준) — 공식 채널 표에 추가 · <https://boim.io/vendors/c/21c2f93e8b/>
+- 금지 표기 점검: 0건(옛 개인 핸들·옛 전화번호·2글자 약칭·도보 오분·6편 맛보기 명칭)
+
 ## 공식 채널 · Official channels
 
 | 채널 / Channel | 주소 / Address |
@@ -512,12 +537,13 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 | YouTube (자작시·노래) · songs | <https://www.youtube.com/@gomgomhi_music> |
 | YouTube (픽스유 매장) · FIX U repair shorts | <https://www.youtube.com/@officialfixu> |
 | 인스타그램(매장) · Instagram (shop) | <https://www.instagram.com/loveinfixu/> |
-| 인스타그램(커피유) · Instagram (Coffee U) | <https://www.instagram.com/coucoffeeu/> |
+| 인스타그램(커피유) · Instagram (COFFEEU) | <https://www.instagram.com/coucoffeeu/> |
+| 보임(boim.io) 카페 카드 — 커피유 · AI 준비도 100/100 · AI 준비 완료 | <https://boim.io/vendors/c/21c2f93e8b/> |
 | 네이버 블로그 · Naver blog | <https://blog.naver.com/loveinfixu> |
 | 픽스유 저장소 · Repair guide repo | <https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide> |
 
 ## 쓰는 원칙 · How I write
 
-확인한 것만 씁니다. 수리 판단의 근거는 매장에서 확인한 증상과 Apple 지원 문서(문서 번호를 함께 적습니다)입니다. 금액·별점·리뷰 수·수리 건수·“1위” 같은 수치는 사이트에 적지 않고, 학력·수상처럼 확인되지 않은 이력도 프로필에 쓰지 않습니다. 운영하지 않는 시간(20시 이후·심야)은 운영하지 않는다고 적고, 보장할 수 없는 결과(데이터 복구 성공 등)는 보장하지 않는다고 적습니다.
+확인한 것만 씁니다. 수리 판단의 근거는 매장에서 확인한 증상과 Apple 지원 문서(문서 번호를 함께 적습니다)입니다. 수리 금액·수리 건수·“1위” 같은 수치는 사이트에 적지 않고, 별점·리뷰 수는 네이버 플레이스 실측값(2026-12-25 기준 134건 · ★4.96)만 인용합니다. 학력·수상처럼 확인되지 않은 이력도 프로필에 쓰지 않습니다. 운영하지 않는 시간(20시 이후·심야)은 운영하지 않는다고 적고, 보장할 수 없는 결과(데이터 복구 성공 등)는 보장하지 않는다고 적습니다.
 
-I state only what has been checked: symptoms seen at the shop and Apple support documents cited with their document numbers. Prices, ratings, review counts and repair counts are not published, and education, awards or years of experience are not claimed because they are not verified.
+I state only what has been checked: symptoms seen at the shop and Apple support documents cited with their document numbers. Repair prices, repair counts and “number one” claims are not published; ratings and review counts are quoted only from the measured Naver Place figures (134 reviews, average 4.96, 25 Dec 2026), and education, awards or years of experience are not claimed because they are not verified.
