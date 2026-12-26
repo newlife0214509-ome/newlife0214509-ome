@@ -42,7 +42,7 @@ Genuine pulled parts by default; a device is never erased in order to repair it.
 
 ## 곰곰히 · Gomgomhi
 
-유튜브 [@gomgomhi_music](https://www.youtube.com/@gomgomhi_music)은 채널 소개에 **“2024년부터 써온 자작시를 노래로 만듭니다.”**라고 적힌 음악 채널입니다. 직접 쓴 시로 가사를 쓰고 그 가사로 곡을 만듭니다. 「시간의 수제선」「개밥바라기별」「고양이별」「우중유리」「물비늘처럼」「너의 자리」「뿌리부터」「소비기한」 같은 곡이 자작시로 만든 노래입니다.
+유튜브 [@gomgomhi_music](https://www.youtube.com/@gomgomhi_music)은 채널 소개에 **“2024년부터 써온 자작시를 노래로 만듭니다.”**라고 적힌 음악 채널입니다. 직접 쓴 시로 가사를 쓰고 그 가사로 곡을 만듭니다. 「시간의 수제선」「개밥바라기별」「고양이별」「우중유리」「물비늘처럼」「너의 자리」「뿌리부터」「소비기한」, 2026-12-26 공개한 「고기압 (6,900원어치 맑음)」 같은 곡이 자작시로 만든 노래입니다.
 
 The name **곰곰히** means “곰곰이 + 천천히” — thinking something over carefully, and slowly. Poems and everyday writing appear in the books and on the official site; songs go on YouTube. The short bio reads, in translation: “I write words that resonate, the way rainwater gathers to make a sea — poems by the owner of FIX U, the iPhone repair shop in Cheonan and Asan.”
 
@@ -267,7 +267,7 @@ Payhip·Gumroad 모두 12종 라이브입니다(겨울·온천 2026-12-20 12:20 
 - 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp **¥680** · 70% 인세 · KDP Select 가입 · Title ID `A3M06XH7ATK2IU` · 09:30 제출 · 72시간 내 심사 후 Live 전환 시 ASIN 발급 예정
 - MacBook & iPad Used Buyer Field Kit · Kindle eBook · **$3.99** · 70% 인세 $2.77 · KDP Select 미가입(비독점) · Title ID `A2RR7445OEFFK0`
 - Hangul Warm-Ups · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · **$12.99** · 60% 인세 $4.95 · Title ID `0796NTK99EQ`
-- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99** · 60% 인세 $4.95 · Title ID `85K9AQNCX11`
+- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99**(2026-12-20 당시 가격 · 현재 **US$9.99** · 2026-12-24 amazon.com 실측 · ASIN B0HX87M1MJ) · 60% 인세 $4.95 · Title ID `85K9AQNCX11`
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html#cou> · <https://newlife0214509-ome.github.io/#cou> · <https://newlife0214509-ome.github.io/channels.html#sab-1220-morning> · <https://newlife0214509-ome.github.io/books.html#cou-sticker-packs-1220> · <https://newlife0214509-ome.github.io/en-books.html#cou-sticker-packs-1220>
 
@@ -280,7 +280,7 @@ Payhip·Gumroad 모두 12종 라이브입니다(겨울·온천 2026-12-20 12:20 
 - 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp **¥680** · 70% 인세 · **KDP Select 등록 확정** · **Live** (2026-12-20 11:12:45 KST KDP 「Your book is available in the Kindle Store!」 메일 · Naver Mail uid 2099) · Title ID `A3M06XH7ATK2IU`
 - MacBook & iPad Used Buyer Field Kit · Kindle eBook · **$3.99** · 70% 인세 $2.77 · KDP Select 미가입(비독점) · **Live** (2026-12-20 11:42:45 KST KDP 메일 · Naver Mail uid 2102) · Title ID `A2RR7445OEFFK0`
 - Hangul Warm-Ups · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · **$12.99** · 60% 인세 $4.95 · In review · Title ID `0796NTK99EQ`
-- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99** · 60% 인세 $4.95 · In review · Title ID `85K9AQNCX11`
+- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99**(2026-12-20 당시 가격 · 현재 **US$9.99** · 2026-12-24 amazon.com 실측 · ASIN B0HX87M1MJ) · 60% 인세 $4.95 · In review · Title ID `85K9AQNCX11`
 
 | 스티커팩 / Pack | 가격 · 런칭 코드 / Price · launch code | 링크 / Link |
 |---|---|---|
@@ -323,7 +323,7 @@ Payhip·Gumroad 모두 12종 라이브입니다(겨울·온천 2026-12-20 12:20 
 - 『초설(初雪)』 한일대역 일본어판 · Kindle · Amazon.co.jp **¥680** · 70% 인세 · KDP Select 등록 확정 · **Live** (11:12:45 KST · Naver Mail uid 2099) · Title ID `A3M06XH7ATK2IU` · ASIN **B0HV2Z85FP**
 - MacBook & iPad Used Buyer Field Kit · Kindle eBook · **$3.99** · 70% 인세 $2.77 · KDP Select 미가입(비독점) · **Live** (11:42:45 KST · uid 2102) · Title ID `A2RR7445OEFFK0` · ASIN **B0HTQT9R3Y**
 - 『Hangul Warm-Ups』 · Paperback 8.5×11 110쪽 · ISBN 9798154427736 · **$12.99** · 60% 인세 $4.95 · **Live** (12:17:15 KST KDP 「Your paperback book has been published!」 메일 · uid 2109 · Amazon.com 재고 표시까지 최대 3일) · Title ID `0796NTK99EQ` · ASIN **B0HWZNKHXS**
-- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99** · 60% 인세 $4.95 · In review · Title ID `85K9AQNCX11`
+- K-Culture Calm · Paperback 8.5×8.5 108쪽 · ISBN 9798154433881 · **$12.99**(2026-12-20 당시 가격 · 현재 **US$9.99** · 2026-12-24 amazon.com 실측 · ASIN B0HX87M1MJ) · 60% 인세 $4.95 · In review · Title ID `85K9AQNCX11`
 
 **스티커·이모티콘 심사 현황 (2026-12-20 14:05 기준)**
 
@@ -524,6 +524,46 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 - **공식 사이트 건강 점수 100.0** — 2026-12-26 14:04 KST 라이브 감사(커밋 `143f12b`·`5a70dc4` 반영 · `work/audit-1226-siteopt-live.json` · 7개 지표 중 image_hygiene 99.9, 나머지 100.0)
 - **보임(boim.io) 카페 카드 — 커피유 · AI 준비도 100/100 · AI 준비 완료**(2026-12-26 기준) — 공식 채널 표에 추가 · <https://boim.io/vendors/c/21c2f93e8b/>
 - 금지 표기 점검: 0건(옛 개인 핸들·옛 전화번호·2글자 약칭·도보 오분·6편 맛보기 명칭)
+
+## 2026-12-27 동기화 — 〈고기압 (6,900원어치 맑음)〉 YouTube 2편 공개 · 뮤즈플랫폼 #23695 · RouteNote 심사 중 · FirstIndexed 프로필 라이브 · 공식 사이트 건강 점수 100.0
+
+2026-12-27 08:30 KST 시점입니다(공식 사이트 커밋 `c8b5bfe`, 직전 커밋 `a207ce6` 〈고기압〉 패치 · 라이브 감사 `SITE HEALTH SCORE 100.0` · `work/2026-12-27-loop/audit-0830-after.json`).
+
+**〈고기압 (6,900원어치 맑음)〉 — 2026-12-26 유튜브 공개 2편**
+
+시집 『초설』 5부 「고기압」(136쪽)을 노래로 만든 곡입니다. 오명은이 Suno(유료 구독 V6 Pro)로 직접 만들어 2026-12-26 밤에 유튜브 `@gomgomhi_music`에 올렸습니다.
+
+| 구분 / Format | 링크 / Link | 내용 / Details |
+|---|---|---|
+| Shorts | <https://www.youtube.com/shorts/2TaQZKOtZGs> | 2026-12-26 23:03 KST 공개 · 179초 · 1080×1920 · 제목의 엠대시를 파이프 기호로 정정(12-27 00:25) |
+| 전곡 (Full Ver.) | <https://www.youtube.com/watch?v=OX7t4-NfXx8> | 2026-12-26 23:06 KST 공개 · 180초 · 1920×1080 |
+
+- 공식 사이트: `index.html`·`author-oh-myeongeun.html`·`book-choseol.html`·`en-choseol.html` 4페이지에 「♪ 고기압」 미니 BGM 버튼(기본 OFF · preload=none · 볼륨 0.3, 커밋 `9b71fc3`)을 붙였고, 12-27 커밋 `a207ce6`으로 `book-choseol.html`·`en-choseol.html`의 곡 목록과 `author-oh-myeongeun.html`의 곡 목록·공식 채널 표, `llms.txt`·`llms-full.txt`에 두 링크를 넣었습니다.
+
+**스트리밍 유통 접수 (0원 플랜만 · 지출 0원)**
+
+| 유통사 / Distributor | 상태 / Status | 앨범 번호 · 코드 / ID | 발매 예정 / Release | 비고 / Notes |
+|---|---|---|---|---|
+| 뮤즈플랫폼 (국내) | BASIC 0원 · **접수 완료(결제완료 · 심사 대기)** | 앨범 `#23695` · UPC `8800438298534` · ISRC `KRA592631499` | 2027-02-07 | 1곡(180초) · 국내 전용 · 수수료 20% |
+| RouteNote (해외) | Free 0원 · **In Review (심사 중)** | UPC `5064221616193` · ISRC `GXM2X2603589` | 2027-02-05 | 29개 스토어(Spotify·Apple Music·YouTube Music 등) · YouTube Content ID·Amazon·Meta·TikTok 등 11곳 제외 |
+
+**등재·색인**
+
+- **FirstIndexed 프로필 라이브** — <https://firstindexed.com/site/newlife0214509-ome.github.io> (비로그인 HTTP 200 · 2026-12-26 프로필 생성) · 공식 사이트 `index.html`·`book-choseol.html`의 `#fixu` LocalBusiness `sameAs`에 추가(12-27 커밋 `a207ce6`) · 소유확인 메타 `firstindexed-verify`는 12-25부터 반영.
+- **Active Search Results** 재제출 확인 메일(naver mail uid 2251) — 상태 `Indexed In Search Engine`. 공개 목록 URL은 확인되지 않아 링크·sameAs에는 넣지 않았습니다.
+- **Cafeography Cheonan — 커피유(COFFEEU) 리스팅 라이브** — <https://www.cafeography.com/south-korea/cheonan#coffeeu> (비로그인 HTTP 200 · 2026-12-27 08:10 KST 확인). 커피유는 수리점과 별개 매장이라 공식 사이트 sameAs에는 넣지 않았습니다.
+- **Beansider — 커피유 무료 등재 승인** (매장 사진 1장 첨부 대기).
+- 공식 사이트 `channels.html`에 12-26~27 〈고기압〉·유통 접수·등재 섹션 추가(커밋 `a207ce6`).
+
+**가격 정정**
+
+- **K-Culture Calm Paperback** — 12-20 스냅샷의 `$12.99`는 In review 당시 가격입니다. 현재는 **US$9.99** (2026-12-24 amazon.com 실측 · ASIN B0HX87M1MJ · 8.5×8.5 108쪽 · ISBN 9798154433881). 위 12-20 섹션 3곳에 당시 가격임을 표시했습니다.
+
+**사이트 점검 (2026-12-27 08:10 KST)**
+
+- 공식 사이트 건강 점수 **100.0** (`work/audit_site_daily.py` LIVE · 커밋 `c8b5bfe` 기준 · 08:30 KST 재감사 · 7개 지표 중 image_hygiene 99.9, 나머지 100.0).
+- `validate_site.py` PROBLEMS 0 · 금지 표기(옛 개인 핸들·옛 전화번호·2글자 약칭·도보 오분) 0건 · IndexNow 4곳 200(7 URL).
+- `『初雪』 ¥0` 무료 프로모션 문구는 12-27 16:59 KST까지 유지(치환 패치는 17:00 G2 게이트 통과 시 적용 예정, `work/2026-12-27-loop/post_promo_patch.py`).
 
 ## 공식 채널 · Official channels
 
