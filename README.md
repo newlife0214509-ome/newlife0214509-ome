@@ -557,12 +557,12 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 **가격 정정**
 
-- **K-Culture Calm Paperback** — 12-20 스냅샷의 `$12.99`는 In review 당시 가격입니다. 현재는 **US$9.99** (2026-12-24 amazon.com 실측 · ASIN B0HX87M1MJ · 8.5×8.5 108쪽 · ISBN 9798154433881). 위 12-20 섹션 3곳에 당시 가격임을 표시했습니다.
+- **K-Culture Calm Paperback** — 12-20 스냅샷의 `$12.99`는 In review 당시 가격입니다. 현재는 **US$9.99** (2026-12-24 amazon.com 실측 · ASIN B0HX87M1MJ · 8.5×8.5 108쪽 · ISBN 9798154433881). 위 12-20 섹션 3곳과 공식 사이트 `books.html`·`channels.html`·`en-books.html` 6곳에 당시 가격임을 표시했습니다(사이트 커밋 `d03870d`).
 
 **사이트 점검 (2026-12-27 08:10 KST)**
 
 - 공식 사이트 건강 점수 **100.0** (`work/audit_site_daily.py` LIVE · 커밋 `c8b5bfe` 기준 · 08:30 KST 재감사 · 7개 지표 중 image_hygiene 99.9, 나머지 100.0).
-- `validate_site.py` PROBLEMS 0 · 금지 표기(옛 개인 핸들·옛 전화번호·2글자 약칭·도보 오분) 0건 · IndexNow 4곳 200(7 URL).
+- `validate_site.py` PROBLEMS 0 · 금지 표기(옛 개인 핸들·옛 전화번호·2글자 약칭·도보 오분) 0건 · IndexNow 4곳 200(2회 · 7 URL + 3 URL).
 - `『初雪』 ¥0` 무료 프로모션 문구는 12-27 16:59 KST까지 유지(치환 패치는 17:00 G2 게이트 통과 시 적용 예정, `work/2026-12-27-loop/post_promo_patch.py`).
 
 ## 공식 채널 · Official channels
