@@ -42,7 +42,7 @@ Genuine pulled parts by default; a device is never erased in order to repair it.
 
 ## 곰곰히 · Gomgomhi
 
-유튜브 [@gomgomhi_music](https://www.youtube.com/@gomgomhi_music)은 채널 소개에 **“2024년부터 써온 자작시를 노래로 만듭니다.”**라고 적힌 음악 채널입니다. 직접 쓴 시로 가사를 쓰고 그 가사로 곡을 만듭니다. 「시간의 수제선」「개밥바라기별」「고양이별」「우중유리」「물비늘처럼」「너의 자리」「뿌리부터」「소비기한」, 2026-12-26 공개한 「고기압 (6,900원어치 맑음)」 같은 곡이 자작시로 만든 노래입니다.
+유튜브 [@gomgomhi_music](https://www.youtube.com/@gomgomhi_music)은 채널 소개에 **“2024년부터 써온 자작시를 노래로 만듭니다.”**라고 적힌 음악 채널입니다. 직접 쓴 시로 가사를 쓰고 그 가사로 곡을 만듭니다. 「시간의 수제선」「개밥바라기별」「고양이별」「우중유리」「물비늘처럼」「너의 자리」「뿌리부터」「소비기한」, 2026-12-26 공개한 「고기압 (6,900원어치 맑음)」 같은 곡이 자작시로 만든 노래입니다. 일본어로는 **詩人・オ・ミョンウン本人の自作詩から生まれた歌**（自作詩そのままを歌詞にした歌）、영어로는 **original songs set to the poet's own original poems**로 소개합니다.
 
 The name **곰곰히** means “곰곰이 + 천천히” — thinking something over carefully, and slowly. Poems and everyday writing appear in the books and on the official site; songs go on YouTube. The short bio reads, in translation: “I write words that resonate, the way rainwater gathers to make a sea — poems by the owner of FIX U, the iPhone repair shop in Cheonan and Asan.”
 
@@ -56,7 +56,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 |---|---|
 | Kindle · English eBook | **출간 완료 (Live)** · **$2.99**(2026-12-22 11:33 KST amazon.com $2.99 반영 확인 · 70% 인세 약 $2.01 · 12-21 하루 $0.99 인하 종료) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $9.99 · 178쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) → **¥0** KDP Select 무료 프로모션(2026-12-22 17:00~12-27 16:59 KST 진행 중) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) |
+| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) → **¥0** KDP Select 무료 프로모션(2026-12-22 17:00~12-27 16:59 KST 진행 중) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) · **Amazon.co.jp 詩歌部門 無料タイトル 5位**(2026-12-27 08:20 KST 실측 · 自作詩から生まれた歌) |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
 | **보급판 전자책 『초설 : 에센셜』** | **판매 중 (2026-12-21 08:25 승인)** · 유페이퍼 · 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · **2,900원** · 책키 1237183 · UCI(ECN) 발급 신청 2026-12-21 11:01 KST(1,000원 U캐쉬 · 승인 대기) · <https://loveinus.upaper.kr/content/1237183> |
@@ -539,6 +539,14 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 | 전곡 (Full Ver.) | <https://www.youtube.com/watch?v=OX7t4-NfXx8> | 2026-12-26 23:06 KST 공개 · 180초 · 1920×1080 |
 
 - 공식 사이트: `index.html`·`author-oh-myeongeun.html`·`book-choseol.html`·`en-choseol.html` 4페이지에 「♪ 고기압」 미니 BGM 버튼(기본 OFF · preload=none · 볼륨 0.3, 커밋 `9b71fc3`)을 붙였고, 12-27 커밋 `a207ce6`으로 `book-choseol.html`·`en-choseol.html`의 곡 목록과 `author-oh-myeongeun.html`의 곡 목록·공식 채널 표, `llms.txt`·`llms-full.txt`에 두 링크를 넣었습니다.
+
+**🇯🇵 日本スポットライト · Amazon.co.jp 『初雪』 詩歌部門 無料タイトル 5位（2026-12-27 08:20 KST 時点 · @ome5 24차 실측）**
+
+- **詩人・オ・ミョンウン本人の自作詩から生まれた歌** · 『初雪』に収めた自作詩 132篇のうち9篇が歌詞になり『初雪 OST』9曲になりました（歌詞は自作詩そのまま、または歌に合わせて整えたもの · 31:59 · Gumroad US$6.99 · WINTER30 코드로 US$4.89、2026-12-31まで）。曲と編曲は Suno AI で、作詞はオ・ミョンウン本人の自作詩です。
+- 新曲 **「高気圧（6,900ウォン分の晴れ）」** · 第5部136ページの自作詩「고기압」の原文をそのまま歌詞にした明るく軽やかなインディポップ · 2026-12-26 YouTube 公開 · Shorts <https://www.youtube.com/shorts/2TaQZKOtZGs> · フルバージョン <https://www.youtube.com/watch?v=OX7t4-NfXx8> · カバーは朝の窓辺の食卓（目玉焼きをのせたご飯と水のグラス）
+- 공식 사이트 12-27 커밋 **`7810603`** (`work/gh-deploy` · 라이브 감사 **100.0** · `validate_site.py` PROBLEMS 0 · IndexNow 4곳 200 · 8 URL · 16:59 KST 전 `¥0` 프로모 문구 무변경): `book-choseol.html#jp-spotlight-1227` · `en-choseol.html#jp-spotlight-1227` · `index.html#jp-spotlight-1227` · `author-oh-myeongeun.html` · `books.html` · `channels.html` · `llms.txt`(16,373 B) · `llms-full.txt` 에 日本向けスポットライト 추가 · 커버 WebP 2종 `images/gogiab-cover.webp`(768px 55.5KB) · `images/gogiab-cover-480w.webp`(480px 28.6KB)
+- 日本語コピー팩 `work/2026-12-27-jp-push/`: `01-note-jp-article.md`(note 記事 완고) · `02-sns-and-community-copy.md`(X · Threads · YouTube 커뮤니티 카드 3종) · `03-jp-music-promo-checklist.md`(무료 홍보 체크리스트 · 지출 0원) · `patch_site_jp_1227.py` · `audit-after-7810603.json`
+- `17:00 KST` 포스트 프로모 호환: `work/2026-12-27-loop/post_promo_patch.py` 잔존 검사에서 랭킹 라벨 「無料タイトル」만 예외로 두고 dry-run 51 edits · residual 0 · `validate_site.py` PROBLEMS 0 확인(12-27 10:28 KST)
 
 **스트리밍 유통 접수 (0원 플랜만 · 지출 0원)**
 
