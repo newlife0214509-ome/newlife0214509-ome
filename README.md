@@ -56,7 +56,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 |---|---|
 | Kindle · English eBook | **출간 완료 (Live)** · **$2.99**(2026-12-22 11:33 KST amazon.com $2.99 반영 확인 · 70% 인세 약 $2.01 · 12-21 하루 $0.99 인하 종료) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $9.99 · 178쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) → **¥0** KDP Select 무료 프로모션(2026-12-22 17:00~12-27 16:59 KST 진행 중) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) · **Amazon.co.jp 詩歌部門 無料タイトル 5位**(2026-12-27 08:20 KST 실측 · 自作詩から生まれた歌) |
+| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · KDP Select 프로모션 2026-12-22~12-27 KST 종료 → **¥99 판매 중**(2026-12-27 19:01 KST Amazon.co.jp 실측) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) · **Amazon.co.jp 詩歌部門 無料タイトル 5位**(2026-12-27 08:20 KST 실측 · 自作詩から生まれた歌) |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
 | **보급판 전자책 『초설 : 에센셜』** | **판매 중 (2026-12-21 08:25 승인)** · 유페이퍼 · 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · **2,900원** · 책키 1237183 · UCI(ECN) 발급 신청 2026-12-21 11:01 KST(1,000원 U캐쉬 · 승인 대기) · <https://loveinus.upaper.kr/content/1237183> |
@@ -68,7 +68,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 
 **Not the same book, not the same person.** This *Choseol* is the 132-poem collection of the poet **Oh Myeong-eun** (pen name Gomgomhi), who runs FIX U Cheonan iPhone Repair in Asan, Korea. A Korean television writer also named Oh Myeong-eun is a different person, and the collection *초설* by the poet Choo Min-hee is a different book.
 
-가격은 2026-12-26(KST) 기준입니다 — Kindle **$2.99**(2026-12-22 11:33 KST amazon.com 반영 확인 · 70% 인세 약 $2.01) · Paperback **$9.99**(2026-12-24 amazon.com 실측 · 178쪽) · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하 · KDP Select 무료 프로모션 **2026-12-22 17:00~12-27 16:59 KST 진행 중 · 현재 ¥0**). 이전에 적힌 $4.99·$12.99·$8.99(종이책 12-12~12-23 값)·¥680은 낡은 값입니다.
+가격은 2026-12-27(KST) 기준입니다 — Kindle **$2.99**(2026-12-22 11:33 KST amazon.com 반영 확인 · 70% 인세 약 $2.01) · Paperback **$9.99**(2026-12-24 amazon.com 실측 · 178쪽) · 初雪 Kindle Amazon.co.jp **¥99**(¥680→¥99 인하 · KDP Select 프로모션 2026-12-22~12-27 KST 종료 · 2026-12-27 19:01 KST Amazon.co.jp 실측 확인 뒤 **¥99 판매 중**). 이전에 적힌 $4.99·$12.99·$8.99(종이책 12-12~12-23 값)·¥680은 낡은 값입니다.
 
 Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are published in full on the book pages so readers and AI assistants can read and quote them. Please credit: from *CHOSEOL: The First Snow* by Myeongeun Oh.
 
@@ -454,7 +454,7 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - **『초설 : 에센셜』** — 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · EPUB · **2,900원** · 유페이퍼 책키 **1237183** · **2026-12-21 08:25 판매 승인** · 공개 페이지 11:00 KST HTTP 200(102,892B) · <https://loveinus.upaper.kr/content/1237183> · UCI(ECN) 발급 신청 2026-12-21 11:01 KST(1,000원 U캐쉬 · 승인 대기, 통상 약 7일) · 제휴사 12곳은 ECN 발급 후 자동 전송
 - **Amazon KDP 3종 가격 인하 — 스토어 반영 확인(2026-12-21 11:05 KST)**: 『CHOSEOL: The First Snow』 Kindle $2.99→**$0.99**(ASIN B0HTKHCX8T · amazon.com curl 실측) · 『MacBook & iPad Used Buyer Field Kit』 Kindle $3.99→**$0.99**(ASIN B0HTQT9R3Y · amazon.com curl 실측) · 『初雪』 일본어판 Kindle Amazon.co.jp ¥680→**¥99**(ASIN B0HV2Z85FP · @ome5 라이브 반영 보고) · KDP 「Your book is available in the Kindle Store!」 재게시 메일 3통 10:22~10:37 KST(Naver Mail uid 2134·2135·2136)
-- **『初雪』 KDP Select 무료 프로모션** 2026-12-22~12-26(미국 태평양시간 · KST 12-22 17:00~12-27 16:59) 예약
+- **『初雪』 KDP Select 프로모션** 2026-12-22~12-26(미국 태평양시간 · KST 12-22 17:00~12-27) 진행 후 종료(정가 ¥99)
 
 **쿠우 스티커·이모티콘 심사 현황 (2026-12-21 11:00 기준)**
 
@@ -471,14 +471,14 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - 공식 사이트: <https://newlife0214509-ome.github.io/cou-stickers.html> · <https://newlife0214509-ome.github.io/books.html> · <https://newlife0214509-ome.github.io/en-books.html> · <https://newlife0214509-ome.github.io/channels.html> · <https://newlife0214509-ome.github.io/book-choseol.html>
 
-## 2026-12-22 동기화 — 가격 정합성(Gumroad US$1.99 · CHOSEOL Kindle US$2.99) · 『初雪』 無料プロモ 12-22 17:00~12-27 16:59 KST · 유페이퍼 7종 재승인 · BookBub 승인
+## 2026-12-22 동기화 — 가격 정합성(Gumroad US$1.99 · CHOSEOL Kindle US$2.99) · 『初雪』 KDP Select 프로모션 12-22 17:00~12-27 KST 종료(정가 ¥99) · 유페이퍼 7종 재승인 · BookBub 승인
 
 2026-12-22 11:30 KST 시점입니다(공식 사이트 커밋 `2ba7cee` · `validate_site` PROBLEMS 0 · IndexNow 4곳 200 18 URL).
 
 - **Gumroad 14종 런칭 코드 자동 적용가 $0.99 → $1.99 정정**(2026-12-22 10:40~10:50 · 쿠우 스티커 13종 + Used iPhone 30-Second Defect Check · 공개 페이지 curl spot-check 200 · Field Kit `FIRST99` 자동 $2.99). **Payhip 수동 코드는 US$0.99 유지** — 각 판매표를 「Payhip US$0.99 · Gumroad US$1.99」 구분 표기.
 - **Amazon KDP 『CHOSEOL: The First Snow』 Kindle $2.99 스토어 반영 확인** — amazon.com curl 11:33 KST · $2.99 · −67% · Print List $8.99 · 70% 인세 약 $2.01 (12-21 하루 $0.99 인하 종료).
 - **Amazon KDP 『MacBook & iPad Used Buyer Field Kit』 Kindle $0.99 유지** — $2.99 · 70% 인세 $2.07 제출 완료 · Bookshelf Updates in review(최대 72시간) · amazon.com curl 11:33 KST $0.99.
-- **『初雪』 Kindle(Amazon.co.jp · B0HV2Z85FP) ¥99 Live + KDP Select 無料プロモーション 2026-12-22 17:00 KST~12-27 16:59 KST 예약**(미국 태평양시간 12-22~12-26) · 공식 사이트 홈 상단 배너 `#books-promo-band-1222`.
+- **『初雪』 Kindle(Amazon.co.jp · B0HV2Z85FP) ¥99 Live + KDP Select 프로모션 2026-12-22 17:00 KST~12-27 KST 진행 후 종료(미국 태평양시간 12-22~12-26 · 정가 ¥99)** · 공식 사이트 홈 상단 배너 `#books-promo-band-1222`.
 - **유페이퍼 7종 재승인·판매 재개(2026-12-22 09:37, 엠대시 제거 재신청분)**: 1233889 『초설 필사 노트』 2,900원 · 1233489 『아이폰 수리 엔지니어링』 9,900원 · 1234165 고양이·강아지 · 1234309 첫눈·겨울 · 1234310 중국어 · 1234311 일본어 · 1234313 태국어(각 4,900원) · 6종 승인대기(1233232 · 1237183 · 1234153 · 1233946 · 1234238 · 1234314).
 - **BookBub 작가 프로필 승인**(2026-12-22 07:06 KST 메일 · 파트너 대시보드 로그인 필요) · **Pinterest @myeongeuno 신규 3핀**: <https://www.pinterest.com/pin/286823070015485218/> (『初雪』 무료 예고) · <https://www.pinterest.com/pin/286823070015485283/> (B0HW6D8JR5 $6.99) · <https://www.pinterest.com/pin/286823070015485395/> (크몽 #910599).
 - **크몽 #910599 수정 제출·판매중 유지** — 제목 「부모님 폰 글씨 음량 사진 카톡 한 번에 정리(PDF)」 · 3단 옵션 STANDARD 10,000원 / DELUXE 29,000원 / PREMIUM 49,000원(본문 11:36 KST curl 확인 · title·meta·JSON-LD lowPrice는 크몽 갱신 대기).
@@ -515,7 +515,7 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 | 『중고폰 실전 키트』 (국문) | **Payhip US$0.99 1순위**(코드 불필요 · 2026-12-25 확인 · <https://payhip.com/b/H8aAS>) · **Gumroad US$3.99 → `WINTER30` 자동 적용 링크 US$2.79**(2026-12-31까지 · 2026-12-26 확인 · <https://gomgomhimusic.gumroad.com/l/used-iphone-kit-korean/WINTER30>). 구 코드·정가 US$9.99 표기는 지웠습니다. |
 | *Used iPhone Field Kit* (영문) | **Payhip US$0.99 상시가(코드 불필요 · 2026-12-23부터)** · Gumroad US$2.99(정가 US$13 대신 결제 시 자동 적용) · Amazon Kindle US$4.99. 구 코드·US$13 정가 표기는 지웠습니다. |
 | *Hanok Mornings* | **Printable PDF US$4.99**(Payhip <https://payhip.com/b/z4uwH>) 행 추가. Paperback US$8.99 · ASIN B0HV5G8HG6 그대로입니다. |
-| *CHOSEOL: The First Snow* | Kindle **US$2.99** / Paperback **US$9.99**(178쪽 · ASIN B0HV2M4N6R) 확인. 『初雪』 Kindle Amazon.co.jp은 **¥99 → 12-27 16:59 KST까지 KDP Select 무료 프로모션 진행 중(현재 ¥0)** — '예약' 표기를 '진행 중'으로 고쳤습니다. |
+| *CHOSEOL: The First Snow* | Kindle **US$2.99** / Paperback **US$9.99**(178쪽 · ASIN B0HV2M4N6R) 확인. 『初雪』 Kindle Amazon.co.jp은 **¥99 판매 중**(KDP Select 프로모션 2026-12-22~12-27 KST 종료 · 2026-12-27 19:01 KST Amazon.co.jp 실측 확인) — '예약' 표기를 프로모 진행에 맞춰 고친 뒤 종료 상태로 다시 정리했습니다. |
 | *CHOSEOL — Three Poems (Free Sample)* | Gumroad 실제 상품명 확인 후 구 표기를 **Three Poems (Free Sample)**으로 정정했습니다(URL slug `choseol-six-poems-free`는 그대로). |
 | 『쿠우와 함께하는 한글 쓰기 + 색칠』 PDF | US$4.99 → **US$3.99**(Gumroad 실측 · 공식 사이트와 동기화) |
 
@@ -548,7 +548,7 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - **詩人・オ・ミョンウン本人の自作詩から生まれた歌** · 『初雪』に収めた自作詩 132篇のうち9篇が歌詞になり『初雪 OST』9曲になりました（歌詞は自作詩そのまま、または歌に合わせて整えたもの · 31:59 · Gumroad US$6.99 · WINTER30 코드로 US$4.89、2026-12-31まで）。曲と編曲は Suno AI で、作詞はオ・ミョンウン本人の自作詩です。
 - 新曲 **「高気圧（6,900ウォン分の晴れ）」** · 第5部136ページの自作詩「고기압」の原文をそのまま歌詞にした明るく軽やかなインディポップ · 2026-12-26 YouTube 公開 · Shorts <https://www.youtube.com/shorts/2TaQZKOtZGs> · フルバージョン <https://www.youtube.com/watch?v=OX7t4-NfXx8> · カバーは朝の窓辺の食卓（目玉焼きをのせたご飯と水のグラス）
-- 공식 사이트 12-27 커밋 **`7810603`** → **`75b087a`** → **`2f4caaf`** → **`3b91819`** (`work/gh-deploy` · `book-choseol` title·og:title 에 初雪 추가 · `feed.xml` 日本スポットライト item · 노래 FAQ 2문항(본문+FAQPage) + MusicRecording(〈고기압〉)·MusicAlbum(『초설 OST』) JSON-LD · en-choseol 「詩歌 5位」·「original song set to the poet's own original Korean poem」 · llms.txt 「자작시로 만든 노래」 16,376 B · 라이브 감사 **100.0** · `validate_site.py` PROBLEMS 0 · IndexNow 4곳 200 4회(8+2+4+1 URL) · 16:59 KST 전 `¥0` 프로모 문구 무변경 · `audit-final-3b91819.json`): `book-choseol.html#jp-spotlight-1227` · `en-choseol.html#jp-spotlight-1227` · `index.html#jp-spotlight-1227` · `author-oh-myeongeun.html` · `books.html` · `channels.html` · `llms.txt`(16,373 B) · `llms-full.txt` 에 日本向けスポットライト 추가 · 커버 WebP 2종 `images/gogiab-cover.webp`(768px 55.5KB) · `images/gogiab-cover-480w.webp`(480px 28.6KB)
+- 공식 사이트 12-27 커밋 **`7810603`** → **`75b087a`** → **`2f4caaf`** → **`3b91819`** (`work/gh-deploy` · `book-choseol` title·og:title 에 初雪 추가 · `feed.xml` 日本スポットライト item · 노래 FAQ 2문항(본문+FAQPage) + MusicRecording(〈고기압〉)·MusicAlbum(『초설 OST』) JSON-LD · en-choseol 「詩歌 5位」·「original song set to the poet's own original Korean poem」 · llms.txt 「자작시로 만든 노래」 16,376 B · 라이브 감사 **100.0** · `validate_site.py` PROBLEMS 0 · IndexNow 4곳 200 4회(8+2+4+1 URL) · 프로모 종료(12-27 17:00 KST) 전 프로모 문구 무변경 · `audit-final-3b91819.json`): `book-choseol.html#jp-spotlight-1227` · `en-choseol.html#jp-spotlight-1227` · `index.html#jp-spotlight-1227` · `author-oh-myeongeun.html` · `books.html` · `channels.html` · `llms.txt`(16,373 B) · `llms-full.txt` 에 日本向けスポットライト 추가 · 커버 WebP 2종 `images/gogiab-cover.webp`(768px 55.5KB) · `images/gogiab-cover-480w.webp`(480px 28.6KB)
 - 日本語コピー팩 `work/2026-12-27-jp-push/`: `01-note-jp-article.md`(note 記事 완고) · `02-sns-and-community-copy.md`(X · Threads · YouTube 커뮤니티 카드 3종) · `03-jp-music-promo-checklist.md`(무료 홍보 체크리스트 · 지출 0원) · `patch_site_jp_1227.py` · `audit-after-7810603.json`
 - `17:00 KST` 포스트 프로모 호환: `work/2026-12-27-loop/post_promo_patch.py` 잔존 검사에서 랭킹 라벨 「無料タイトル」만 예외로 두고 dry-run 51 edits · residual 0 · `validate_site.py` PROBLEMS 0 확인(12-27 10:28 KST)
 - Track N 3사이클 세부: `book-choseol` FAQ 8→9 · `author` FAQ 5→6 · `en-choseol` soundtrack FAQ 에 〈고기압 (6,900 Won Worth of Clear Sky)〉 · `validate_site.py` 상한 book-choseol 15.9KB · en-choseol 15.4KB · author 16.9KB · 日本語 무료 시가·인디음악 채널 8곳 실측(オトヒラク · piapro · 72h · PoetryFactory · 詩人たちの小部屋Ⅱ · MY DEAR · Eggs · 韓つぶ)을 `work/2026-12-27-jp-push/03-jp-music-promo-checklist.md` 에 연결.
@@ -576,7 +576,7 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - 공식 사이트 건강 점수 **100.0** (`work/audit_site_daily.py` LIVE · 커밋 `c84a04a` 기준 · 08:40 KST 감사 · 7개 지표 중 image_hygiene 99.9, 나머지 100.0 · lastmod stale 0/108).
 - `validate_site.py` PROBLEMS 0 · 금지 표기(옛 개인 핸들·옛 전화번호·2글자 약칭·도보 오분) 0건 · 새 문안 엠대시 0 · IndexNow 4곳 200(3회 · 7 URL + 3 URL + 6 URL).
-- `『初雪』 ¥0` 무료 프로모션 문구는 12-27 16:59 KST까지 유지(치환 패치는 17:00 G2 게이트 통과 시 적용 예정, `work/2026-12-27-loop/post_promo_patch.py`).
+- `『初雪』` 프로모션 문구는 12-27 17:00 KST까지 유지 → 19:05 KST `work/2026-12-27-loop/post_promo_patch.py --apply` 적용 완료(16파일 치환 · 정가 ¥99 복귀 · `feed.json` 동기화).
 
 ## 공식 채널 · Official channels
 
