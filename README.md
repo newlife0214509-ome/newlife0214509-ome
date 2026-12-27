@@ -78,6 +78,7 @@ Three poems — “Snow”, “Cat Star” and “The Grammar of Love” — are
 - 서지·도서 소개 채널 · catalogues and directories — [Open Library OL46814758W](https://openlibrary.org/works/OL46814758W) · [KNPLIV](https://www.knpliv.com/en/book/434) · [PanRank](https://www.panrank.com/item/choseol-choseol-the-first-snow) · [Debut Author Buzz](https://www.debutauthorbuzz.com/book/2456) · [Books Under $5](https://www.booksunder5.com/book/2456) · [The Positive Pen](https://thepositivepen.store/products/choseol-the-first-snow-a-collection-of-poems-by-myeongeun-oh) · [Motivated Savages 인디 작가 서점 (Poetry)](https://motivatedsavages.com/books-choseol-the-first-snow/) · [Goodreads 레코드 — Kindle판](https://www.goodreads.com/book/show/268520838) · [Goodreads 레코드 — Paperback](https://www.goodreads.com/book/show/268520104) · [Goodreads 작가 페이지](https://www.goodreads.com/author/show/74564527.Myeongeun_Oh)
 - 공개 보도자료 · press releases (free, December 2026) — [PressLiftoff](https://pressliftoff.com/press-release/korean-poet-publishes-choseol-the-first-snow-in-korean-and-english) · [SubmitPR](https://submitpr.org/press-release/choseolthefirstsnowkoreanpoetrybilingual)
 - 『초설 OST』 1집 · Original Poetry Soundtrack Vol. 1 — 9 songs, 31:59, MP3 320 kbps + liner notes, US$6.99 on Gumroad since 7 December 2026: <https://gomgomhimusic.gumroad.com/l/choseol-ost>
+- 〈고기압 (6,900원어치 맑음)〉 싱글 · 320kbps MP3 1곡(3:00) + 가사 텍스트 · US$1.99 on Payhip: <https://payhip.com/b/gNn6I> (2026-12-27 공개 확인)
 
 > “Snow does not fall on us. We fall into it.” — 「눈이 내리는 게 아니야」
 
@@ -533,10 +534,13 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 시집 『초설』 5부 「고기압」(136쪽)을 노래로 만든 곡입니다. 오명은이 Suno(유료 구독 V6 Pro)로 직접 만들어 2026-12-26 밤에 유튜브 `@gomgomhi_music`에 올렸습니다.
 
+**〈고기압〉 싱글 MP3 판매 (2026-12-27 공개 확인)** — Payhip <https://payhip.com/b/gNn6I> · **US$1.99** · MP3 320kbps 1곡(3:00) + 가사 텍스트. 가사는 오명은의 자작시 원문 그대로이고, 작곡·편곡·노래는 Suno AI로 만들었습니다.
+
 | 구분 / Format | 링크 / Link | 내용 / Details |
 |---|---|---|
 | Shorts | <https://www.youtube.com/shorts/2TaQZKOtZGs> | 2026-12-26 23:03 KST 공개 · 179초 · 1080×1920 · 제목의 엠대시를 파이프 기호로 정정(12-27 00:25) |
 | 전곡 (Full Ver.) | <https://www.youtube.com/watch?v=OX7t4-NfXx8> | 2026-12-26 23:06 KST 공개 · 180초 · 1920×1080 |
+| 〈고기압〉 싱글 MP3 · Payhip | <https://payhip.com/b/gNn6I> | **US$1.99** · MP3 320kbps 1곡(3:00) + 가사 텍스트 · 2026-12-27 공개 확인(브라우저 실측 US$1.99) |
 
 - 공식 사이트: `index.html`·`author-oh-myeongeun.html`·`book-choseol.html`·`en-choseol.html` 4페이지에 「♪ 고기압」 미니 BGM 버튼(기본 OFF · preload=none · 볼륨 0.3, 커밋 `9b71fc3`)을 붙였고, 12-27 커밋 `a207ce6`으로 `book-choseol.html`·`en-choseol.html`의 곡 목록과 `author-oh-myeongeun.html`의 곡 목록·공식 채널 표, `llms.txt`·`llms-full.txt`에 두 링크를 넣었습니다.
 
