@@ -56,7 +56,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 |---|---|
 | Kindle · English eBook | **출간 완료 (Live)** · **$2.99**(2026-12-22 11:33 KST amazon.com $2.99 반영 확인 · 70% 인세 약 $2.01 · 12-21 하루 $0.99 인하 종료) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $9.99 · 178쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · KDP Select 프로모션 2026-12-22~12-27 KST 종료 → **¥99 판매 중**(2026-12-27 19:01 KST Amazon.co.jp 실측) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) · **Amazon.co.jp 詩歌部門 無料タイトル 5位**(2026-12-27 08:20 KST 실측 · 무료 프로모 최고) → 현재 **¥99 유료 詩歌 185位**(2026-12-27 20:40 KST 실측 · Kindleストア 94,727位 · 小説・文芸 12,985位) · 自作詩から生まれた歌 |
+| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · KDP Select 프로모션 2026-12-22~12-27 KST 종료 → **¥99 판매 중**(2026-12-27 19:01 KST Amazon.co.jp 실측) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) · **Amazon.co.jp 詩歌部門 無料タイトル 5位**(2026-12-27 08:20 KST 실측 · 무료 프로모 최고) → 현재 **¥99 유료 詩歌 287位**(2026-12-28 20:30 KST 실측 · Kindleストア 132,731位) · 自作詩から生まれた歌 |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
 | **보급판 전자책 『초설 : 에센셜』** | **판매 중 (2026-12-21 08:25 승인)** · 유페이퍼 · 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · **2,900원** · 책키 1237183 · UCI(ECN) 발급 신청 2026-12-21 11:01 KST(1,000원 U캐쉬 · 승인 대기) · <https://loveinus.upaper.kr/content/1237183> |
@@ -544,7 +544,7 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - 공식 사이트: `index.html`·`author-oh-myeongeun.html`·`book-choseol.html`·`en-choseol.html` 4페이지에 「♪ 고기압」 미니 BGM 버튼(기본 OFF · preload=none · 볼륨 0.3, 커밋 `9b71fc3`)을 붙였고, 12-27 커밋 `a207ce6`으로 `book-choseol.html`·`en-choseol.html`의 곡 목록과 `author-oh-myeongeun.html`의 곡 목록·공식 채널 표, `llms.txt`·`llms-full.txt`에 두 링크를 넣었습니다.
 
-**🇯🇵 日本スポットライト · Amazon.co.jp 『初雪』 詩歌部門 無料タイトル 5位（2026-12-27 08:20 KST 時点 · @ome5 24차 실측） → 현재 ¥99 유료 詩歌 185位（2026-12-27 20:40 KST 실측 · @ome5 86회차 · Kindleストア 94,727位 · 小説・文芸 12,985位）**
+**🇯🇵 日本スポットライト · Amazon.co.jp 『初雪』 詩歌部門 無料タイトル 5位（2026-12-27 08:20 KST 時点 · @ome5 24차 실측） → 현재 ¥99 유료 詩歌 287位（2026-12-28 20:30 KST 실측 · @ome5 89회차 · Kindleストア 132,731位）**
 
 - **詩人・オ・ミョンウン本人の自作詩から生まれた歌** · 『初雪』に収めた自作詩 132篇のうち9篇が歌詞になり『初雪 OST』9曲になりました（歌詞は自作詩そのまま、または歌に合わせて整えたもの · 31:59 · Gumroad US$6.99 · WINTER30 코드로 US$4.89、2026-12-31まで）。曲と編曲は Suno AI で、作詞はオ・ミョンウン本人の自作詩です。
 - 新曲 **「高気圧（6,900ウォン分の晴れ）」** · 第5部136ページの自作詩「고기압」の原文をそのまま歌詞にした明るく軽やかなインディポップ · 2026-12-26 YouTube 公開 · Shorts <https://www.youtube.com/shorts/2TaQZKOtZGs> · フルバージョン <https://www.youtube.com/watch?v=OX7t4-NfXx8> · カバーは朝の窓辺の食卓（目玉焼きをのせたご飯と水のグラス）
@@ -586,13 +586,22 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 | 인물 소개(국문) · Profile (Korean) | <https://newlife0214509-ome.github.io/author-oh-myeongeun.html> |
 | Profile (English) | <https://newlife0214509-ome.github.io/en-founder.html> |
 | 공식 채널 모음 · Channel list | <https://newlife0214509-ome.github.io/channels.html> |
+| 책 전체 목록(도서·워크북) · Books | <https://newlife0214509-ome.github.io/books.html> |
+| 쿠우 디지털 스티커팩 37종 · COU Panda stickers | <https://newlife0214509-ome.github.io/cou-stickers.html> |
+| 오늘의 시 처방전 · Poem prescription | <https://newlife0214509-ome.github.io/poem-prescription.html> |
+| 오명은에게 묻다(AI 인용 허브) · Ask Ome | <https://newlife0214509-ome.github.io/ask-ome.html> |
 | 쓰레드(매장) · Threads (shop) | <https://www.threads.com/@loveinfixu> |
 | YouTube (자작시·노래) · songs | <https://www.youtube.com/@gomgomhi_music> |
 | YouTube (픽스유 매장) · FIX U repair shorts | <https://www.youtube.com/@officialfixu> |
 | 인스타그램(매장) · Instagram (shop) | <https://www.instagram.com/loveinfixu/> |
 | 인스타그램(커피유) · Instagram (COFFEEU) | <https://www.instagram.com/coucoffeeu/> |
+| 네이버 블로그(커피유) · COFFEEU blog | <https://blog.naver.com/loveincoffeeu> |
 | 보임(boim.io) 카페 카드 — 커피유 · AI 준비도 100/100 · AI 준비 완료 | <https://boim.io/vendors/c/21c2f93e8b/> |
 | 네이버 블로그 · Naver blog | <https://blog.naver.com/loveinfixu> |
+| Payhip 스토어(도서·스티커) · Payhip store | <https://payhip.com/gomgomhimusic> |
+| Gumroad 스토어(도서·스티커) · Gumroad store | <https://gomgomhimusic.gumroad.com/> |
+| BOOTH 숍(쿠우 디지털 굿즈) · BOOTH shop | <https://gomgomhistudio.booth.pm/> |
+| note(곰곰히 글) · note | <https://note.com/gomgomhi> |
 | 픽스유 저장소 · Repair guide repo | <https://github.com/newlife0214509-ome/cheonan-asan-iphone-repair-guide> |
 
 ## 쓰는 원칙 · How I write
