@@ -7,6 +7,8 @@ Founder of FIX U Cheonan iPhone Repair · poet & lyricist
 
 I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an independent iPhone, iPad and MacBook repair shop in Baebang-eup, Asan-si, Korea — about seven minutes on foot from Cheonan-Asan Station. Under the pen name **Gomgomhi** (곰곰히, GOMGOMHI) I write poems and turn them into songs.
 
+**2026-12-30 한 줄 요약** · 유페이퍼 전자책 13종 전량 판매 중(승인대기 0종 · 누적 조회 2,381회) · 첫 유료 판매 『쿠우와 함께하는 한글 쓰기 + 색칠』 예스24 1건(2,385원 정산대기) · 『初雪』 Amazon.co.jp ¥99 詩歌 432位 · YouTube @gomgomhi_music 누적 5,019회 · 공식 사이트 커밋 `213bfcb`.
+
 ---
 
 ## 지금 바로 살 수 있는 것 · Buy now
@@ -15,7 +17,9 @@ I run **FIX U Cheonan iPhone Repair** (픽스유 천안 아이폰수리점), an 
 
 **홈페이지는 있는데 구글·챗GPT에 안 나온다면** — 구글 색인·구조화 데이터·AI 검색(GEO)·지도 정보를 실측해 고칠 순서대로 정리하는 진단입니다. 주문 전에 홈페이지 주소만 보내면 무료 1줄 사전 진단을 답변드립니다. **99,000원~** · <https://kmong.com/gig/950676?utm_source=github&utm_medium=profile_readme&utm_campaign=kmong_950676_1223>
 
-*두 상품 모두 크몽에서 판매 중이며, 결제·문의는 크몽 페이지에서 합니다.*
+**겨울 방학 아이 한글 공책이 필요하다면** · 머리에 새싹이 난 판다 쿠우와 함께 자음 14자·모음 10자를 획순대로 쓰고 색칠하는 A4 100쪽 워크북입니다. 2026-12-29 첫 유료 판매가 나온 책이고 예스24에서 15,900원 무료배송으로 팝니다. **15,900원** · <https://www.yes24.com/product/goods/207203285>
+
+*세 상품의 결제·문의는 각 판매 페이지(크몽 · 예스24)에서 합니다.*
 
 ---
 
@@ -44,6 +48,8 @@ Genuine pulled parts by default; a device is never erased in order to repair it.
 
 유튜브 [@gomgomhi_music](https://www.youtube.com/@gomgomhi_music)은 채널 소개에 **“2024년부터 써온 자작시를 노래로 만듭니다.”**라고 적힌 음악 채널입니다. 직접 쓴 시로 가사를 쓰고 그 가사로 곡을 만듭니다. 「시간의 수제선」「개밥바라기별」「고양이별」「우중유리」「물비늘처럼」「너의 자리」「뿌리부터」「소비기한」, 2026-12-26 공개한 「고기압 (6,900원어치 맑음)」 같은 곡이 자작시로 만든 노래입니다. 일본어로는 **詩人・オ・ミョンウン本人の自作詩から生まれた歌**（自作詩そのままを歌詞にした歌）、영어로는 **original songs set to the poet's own original poems**로 소개합니다.
 
+2026-12-30 기준 이 채널의 누적 조회는 **5,019회** · 구독 40명 · 영상 57편입니다. 「눈」 작가 본인 육성 낭독 v6 Shorts 3편(`JoE9DQHeaJg` 한국어 · `EpGqWoyBCJk` 日本語 · `vXbQYLSZXx0` English)의 합이 101회이고, 주요 8편 설명란 맨 위에 첫 유료 판매 도서 『쿠우와 함께하는 한글 쓰기 + 색칠』 예스24 구매 링크를 넣었습니다.
+
 The name **곰곰히** means “곰곰이 + 천천히” — thinking something over carefully, and slowly. Poems and everyday writing appear in the books and on the official site; songs go on YouTube. The short bio reads, in translation: “I write words that resonate, the way rainwater gathers to make a sea — poems by the owner of FIX U, the iPhone repair shop in Cheonan and Asan.”
 
 ## 시집 『초설』 · CHOSEOL: The First Snow
@@ -56,7 +62,7 @@ The name **곰곰히** means “곰곰이 + 천천히” — thinking something 
 |---|---|
 | Kindle · English eBook | **출간 완료 (Live)** · **$2.99**(2026-12-22 11:33 KST amazon.com $2.99 반영 확인 · 70% 인세 약 $2.01 · 12-21 하루 $0.99 인하 종료) · ASIN B0HTKHCX8T · KDP Select · **132편 재번역 교체본 게시(2026-12-17 11:22 KST, 178쪽)** · <https://www.amazon.com/dp/B0HTKHCX8T> |
 | Paperback · English | **출간 완료 (Live)** · $9.99 · 178쪽 · ISBN 979-8-14872-663-0 · ASIN B0HV2M4N6R · <https://www.amazon.com/dp/B0HV2M4N6R> |
-| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · KDP Select 프로모션 2026-12-22~12-27 KST 종료 → **¥99 판매 중**(2026-12-27 19:01 KST Amazon.co.jp 실측) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) · **Amazon.co.jp 詩歌部門 無料タイトル 5位**(2026-12-27 08:20 KST 실측 · 무료 프로모 최고) → 현재 **¥99 유료 詩歌 334位**(2026-12-29 09:30 KST 실측 · Kindleストア 148,678位 · 小説・文芸 19,818位) · 自作詩から生まれた歌 |
+| 初雪 · Japanese–Korean bilingual Kindle | **출간 완료 (Live, 2026-12-20 11:12:45 KST)** · Amazon.co.jp · **¥680 → ¥99**(2026-12-21 인하 · @ome5 라이브 반영 확인) · KDP Select 프로모션 2026-12-22~12-27 KST 종료 → **¥99 판매 중**(2026-12-27 19:01 KST Amazon.co.jp 실측) · 70% 인세 · KDP Select 등록 · Title ID A3M06XH7ATK2IU · **ASIN B0HV2Z85FP** · KDP 「Your book is available in the Kindle Store!」 메일 확인(Naver Mail uid 2099 · 2026-12-21 10:37 KST 재게시 확인) · **Amazon.co.jp 詩歌部門 無料タイトル 5位**(2026-12-27 08:20 KST 실측 · 무료 프로모 최고) → 현재 **¥99 유료 詩歌 432位**(2026-12-30 09:42 KST 실측 · Kindleストア 176,187位 · 小説・文芸 23,217位) · 自作詩から生まれた歌 |
 | 종이책 · Korean paperback | **판매 중 (2026-12-11 개시)** · 부크크 POD · A5 160쪽 · 15,000원 · ISBN 979-11-12-39743-0 · <https://bookk.co.kr/bookStore/6b19126cedb44c26254bdd26> |
 | 전자책 · Korean eBook | **판매 중 (2026-12-18 14:50 승인)** · 유페이퍼 · EPUB 2.0 · 4,900원(12-13 6,500원에서 인하) · 책키 356229 · <https://loveinus.upaper.kr/content/1233232> |
 | **보급판 전자책 『초설 : 에센셜』** | **판매 중 (2026-12-21 08:25 승인)** · 유페이퍼 · 132편 중 가장 사랑받은 40편 · 6부 · 68쪽 · **2,900원** · 책키 1237183 · UCI(ECN) 발급 신청 2026-12-21 11:01 KST(1,000원 U캐쉬 · 승인 대기) · <https://loveinus.upaper.kr/content/1237183> |
@@ -153,7 +159,9 @@ The Amazon author page is now public — follow it at <https://www.amazon.com/au
 
 영문 기술서 *iPhone Repair Engineering*은 2026년 12월 9일 아마존에서 판매를 시작했습니다(Kindle $8.99 · Paperback $15.99 — 위 책 선반에 구매 링크). 2026년 12월 13일에는 중고 아이폰 직거래 현장 안내서 *Used iPhone Field Kit*의 Kindle판이 아마존 Kindle Store에 올라왔습니다(출시 당일 US$7.99에서 US$4.99로 인하 · ASIN B0HTKDMSNT). 국문 시집 종이책은 12월 11일부터 부크크에서 판매 중이고, 국문 전자책도 2026년 12월 18일 14:50 승인되어 유페이퍼에서 판매 중입니다.
 
-Korean ebooks are also sold through Upaper (13 titles: the two books above, the abridged 에센셜 edition, the transcription notebook, and nine COU Hangul workbooks).
+유페이퍼 전자책은 2026-12-30 10:54 KST 실측 기준 **13종 전량 판매 중 · 승인대기 0종 · 누적 조회 2,381회**입니다(13/13 구매 버튼 노출 · 신규 승인 6종 포함).
+
+Korean ebooks are also sold through Upaper: **13 titles, all on sale, none pending approval, 2,381 total views** (measured 30 Dec 2026) · the two books above, the abridged 에센셜 edition, the transcription notebook, and nine COU Hangul workbooks.
 
 The English technical book went on sale at Amazon on 9 December 2026 (Kindle US$8.99, paperback US$15.99 — both links in the shelf above). The Kindle edition of the used-iPhone field guide *Used iPhone Field Kit* went live in the Amazon Kindle Store on 13 December 2026 at US$7.99 and was cut to **US$4.99** the same day (ASIN B0HTKDMSNT). The Korean paperback of *Choseol* has been on sale at Bookk since 11 December 2026, and the Korean eBook was approved at Upaper on 18 December 2026 and is on sale.
 
@@ -544,7 +552,7 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 
 - 공식 사이트: `index.html`·`author-oh-myeongeun.html`·`book-choseol.html`·`en-choseol.html` 4페이지에 「♪ 고기압」 미니 BGM 버튼(기본 OFF · preload=none · 볼륨 0.3, 커밋 `9b71fc3`)을 붙였고, 12-27 커밋 `a207ce6`으로 `book-choseol.html`·`en-choseol.html`의 곡 목록과 `author-oh-myeongeun.html`의 곡 목록·공식 채널 표, `llms.txt`·`llms-full.txt`에 두 링크를 넣었습니다.
 
-**🇯🇵 日本スポットライト · Amazon.co.jp 『初雪』 詩歌部門 無料タイトル 5位（2026-12-27 08:20 KST 時点 · @ome5 24차 실측） → 현재 ¥99 유료 詩歌 334位（2026-12-29 09:30 KST 실측 · @ome5 90회차 · Kindleストア 148,678位 · 小説・文芸 19,818位）**
+**🇯🇵 日本スポットライト · Amazon.co.jp 『初雪』 詩歌部門 無料タイトル 5位（2026-12-27 08:20 KST 時点 · @ome5 24차 실측） → 현재 ¥99 유료 詩歌 432位（2026-12-30 09:42 KST 실측 · @ome5 93회차 · Kindleストア 176,187位 · 小説・文芸 23,217位）**
 
 - **詩人・オ・ミョンウン本人の自作詩から生まれた歌** · 『初雪』に収めた自作詩 132篇のうち9篇が歌詞になり『初雪 OST』9曲になりました（歌詞は自作詩そのまま、または歌に合わせて整えたもの · 31:59 · Gumroad US$6.99 · WINTER30 코드로 US$4.89、2026-12-31まで）。曲と編曲は Suno AI で、作詞はオ・ミョンウン本人の自作詩です。
 - 新曲 **「高気圧（6,900ウォン分の晴れ）」** · 第5部136ページの自作詩「고기압」の原文をそのまま歌詞にした明るく軽やかなインディポップ · 2026-12-26 YouTube 公開 · Shorts <https://www.youtube.com/shorts/2TaQZKOtZGs> · フルバージョン <https://www.youtube.com/watch?v=OX7t4-NfXx8> · カバーは朝の窓辺の食卓（目玉焼きをのせたご飯と水のグラス）
@@ -600,6 +608,55 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 - 공식 사이트 반영: `index.html` · `book-choseol.html` · `en-choseol.html` · `ja-choseol.html` · `ja-author.html` · `author-oh-myeongeun.html` · `books.html` · `channels.html` · `ask-ome.html` · `ai-citation-hub.json` · `llms.txt` · `llms-full.txt` · `feed.xml` · `feed.json`
 - 검증: `validate_site.py` PROBLEMS 0 · `site_guard.py` PASS · GitHub Pages build `built` · 라이브 SHA-256 일치 · IndexNow 4곳 200.
 
+## 2026-12-30 동기화 · 유페이퍼 13종 전량 판매 중 · 첫 유료 판매 `721192` · 『初雪』 詩歌 432位 · YouTube 5,019회 · Pinterest 2핀 · dev.to 1편 · 크몽 #1020532 · 부크크 726491
+
+2026-12-30 11:35 KST 시점입니다(공식 사이트 커밋 `213bfcb` · `r11` 라이브 11:14 KST · `validate_site.py` PROBLEMS 0 · `site_guard.py` PASS).
+
+**첫 유료 판매 (2026-12-29 15:40 KST)**
+
+- **`721192` 『쿠우와 함께하는 한글 쓰기 + 색칠』** · 부크크 종이책 · A4 100쪽 · 15,900원 · 예스24 상품 `207203285` **1건 · 2,385원 정산대기**(실입금 0원 · 2026-12-30 04:03 KST 재확인 · 추가 판매 0건) · <https://www.yes24.com/product/goods/207203285>
+- 교보문고 `S000222297965` · <https://product.kyobobook.co.kr/detail/S000222297965>
+
+**유페이퍼 · 13종 전량 판매 중 · 승인대기 0종 · 누적 조회 2,381회 (2026-12-30 10:54 KST 실측)**
+
+| 도서 / Book | 책키 · 가격 | 상태 |
+|---|---|---|
+| 『초설 : 에센셜』 | [1237183](https://loveinus.upaper.kr/content/1237183) · 2,900원 | 판매 중 (12-30 승인) |
+| 『쿠우와 함께하는 한글 쓰기 + 색칠』 | [1233946](https://loveinus.upaper.kr/content/1233946) · 4,900원 | 판매 중 (12-30 승인) |
+| 『초설』 | [1233232](https://loveinus.upaper.kr/content/1233232) · 4,900원 | 판매 중 (12-30 승인) |
+| 『쿠우와 함께하는 베트남어 첫 한글 + 한국생활 색칠』 | [1234238](https://loveinus.upaper.kr/content/1234238) · 4,900원 | 판매 중 (12-30 승인) |
+| 『쿠우와 함께하는 몽골어 첫 한글 + 한국생활 색칠』 | [1234314](https://loveinus.upaper.kr/content/1234314) · 4,900원 | 판매 중 (12-30 승인) |
+| 『쿠우와 함께하는 K-한류 크리스마스 한글 + 색칠』 | [1234153](https://loveinus.upaper.kr/content/1234153) · 4,900원 | 판매 중 (12-30 승인) |
+| 『아이폰 수리 엔지니어링』 · 『초설 필사 노트』 · 고양이·강아지 · 첫눈·겨울 · 중국어 · 일본어 · 태국어 | 1233489 · 1233889 · 1234165 · 1234309 · 1234310 · 1234311 · 1234313 | 기존 7종 판매 중 |
+
+- <https://loveinus.upaper.kr/> · 13/13 HTTP 200 · 구매 버튼 노출 확인
+
+**『初雪』 Amazon.co.jp 최신 순위 (93회차 · 2026-12-30 09:42 KST 순간값)**
+
+- **¥99 · 詩歌 432位** · Kindleストア 176,187位 · 小説・文芸 23,217位 · 리뷰 0 (2026-12-29 09:30 KST 334位에서 갱신 · 순간값). 과거 프로모션 최고 詩歌 5位(2026-12-27 08:20 KST) 기록은 이력으로 유지합니다.
+
+**YouTube @gomgomhi_music · 누적 조회 5,019회 돌파 (구독 40 · 영상 57 · 2026-12-30 09:42 KST 실측)**
+
+- 「눈」 작가 본인 육성 낭독 v6 Shorts 3편 합 **101회** (`JoE9DQHeaJg` 한국어 · `EpGqWoyBCJk` 日本語 · `vXbQYLSZXx0` English)
+- **주요 8편 설명란 맨 위에 `721192` 예스24 구매 링크 추가 완료**(8/8 · 2026-12-30 11:17 KST · 기존 제목·썸네일·본문 무변경): 「눈」 3개국어 Shorts 3편 · 〈고기압〉 2편(`yDxCmHK-86g` · `OX7t4-NfXx8`) · 조회수 상위 3편(`vih0xwUMrQ4` · `3Ij_D4SouDs` · `KtMQd5nRVCk`)
+
+**무료 확산 추가 (2026-12-30 · 지출 0원)**
+
+| 채널 / Channel | 내용 / What | 링크 / Link |
+|---|---|---|
+| Pinterest 핀 1 | 일본어판 체험 2쪽 → Payhip G9TtW (11:04 KST) | <https://www.pinterest.com/pin/286823070015612033/> |
+| Pinterest 핀 2 | `721192` → 예스24 `207203285` (11:09 KST) | <https://www.pinterest.com/pin/286823070015612081/> |
+| dev.to 글 1편 (id 5410222 · gomgomhi) | The First 24 Days of Hangul: 2 Sample Pages and a One-Page-a-Day Plan for Japanese and English (11:23 KST) | <https://dev.to/gomgomhi/the-first-24-days-of-hangul-2-sample-pages-and-a-one-page-a-day-plan-for-japanese-and-english-5c56> |
+
+**심사 접수 추가 (2026-12-30)**
+
+| 채널 / Channel | 내용 / What | 상태 / Status |
+|---|---|---|
+| 크몽 `#1020532` | 『쿠우와 함께하는 한글 쓰기 + 색칠』 100쪽 PDF 3단 · STANDARD 100쪽 10,000원 · DELUXE 600쪽 14,000원 · PREMIUM 642쪽 19,000원 | 심사 제출 (영업일 기준 7일 소요) · 승인 대기 |
+| 부크크 `726491` | 『쿠우와 함께하는 고양이·강아지 한글 + 색칠』 전자책 · 32쪽 · 4,900원 · 표지 2100×3000(300dpi) · 부크크 공식 로고(검정) 교체 | 심사요청 (2026-12-30 · 영업일 기준 2~3일 소요) |
+
+- 공식 사이트 반영: `213bfcb` (`r11` 유페이퍼 13종 동기화 9파일 · `r10` 93회차 실측 + 일본어 쿠우 무료 2쪽 체험 PDF CTA 16파일) · `llms.txt` 16,260B · IndexNow 4곳 200 · GitHub Pages build `built` · 라이브 SHA-256 일치
+
 
 ## 공식 채널 · Official channels
 
@@ -632,3 +689,5 @@ K-Culture Calm(Title ID 85K9AQNCX11)은 In review 유지.
 확인한 것만 씁니다. 수리 판단의 근거는 매장에서 확인한 증상과 Apple 지원 문서(문서 번호를 함께 적습니다)입니다. 수리 금액·수리 건수·“1위” 같은 수치는 사이트에 적지 않고, 별점·리뷰 수는 네이버 플레이스 실측값(2026-12-25 기준 134건 · ★4.96)만 인용합니다. 학력·수상처럼 확인되지 않은 이력도 프로필에 쓰지 않습니다. 운영하지 않는 시간(20시 이후·심야)은 운영하지 않는다고 적고, 보장할 수 없는 결과(데이터 복구 성공 등)는 보장하지 않는다고 적습니다.
 
 I state only what has been checked: symptoms seen at the shop and Apple support documents cited with their document numbers. Repair prices, repair counts and “number one” claims are not published; ratings and review counts are quoted only from the measured Naver Place figures (134 reviews, average 4.96, 25 Dec 2026), and education, awards or years of experience are not claimed because they are not verified.
+
+**2026-12-30 기준** · 유페이퍼 13종 전량 판매 중(승인대기 0종 · 누적 조회 2,381회) · 첫 유료 판매 `721192` 예스24 1건(2,385원 정산대기) · 『初雪』 Amazon.co.jp ¥99 詩歌 432位 · YouTube @gomgomhi_music 5,019회 · 공식 사이트 커밋 `213bfcb`.
